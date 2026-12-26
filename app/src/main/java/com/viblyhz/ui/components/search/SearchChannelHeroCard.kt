@@ -30,7 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
@@ -159,7 +159,7 @@ private fun ChannelIdentity(
                 style = MaterialTheme.typography.titleMedium,
                 color = tint.onContainer,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f, fill = false),
             )
             if (channel.isVerified) {
@@ -177,7 +177,7 @@ private fun ChannelIdentity(
                 style = MaterialTheme.typography.bodySmall,
                 color = tint.onContainer,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
@@ -221,7 +221,7 @@ private fun ChannelActions(
             Text(
                 text = stringResource(R.string.search_channel_go_to),
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
@@ -251,7 +251,7 @@ private fun LatestStrip(
                     style = MaterialTheme.typography.titleSmall,
                     color = tint.onContainer,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f, fill = false),
                 )
                 Icon(

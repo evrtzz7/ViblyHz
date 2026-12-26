@@ -28,7 +28,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
@@ -130,7 +130,7 @@ fun ViblyHzSheetHeader(
                     style = titleStyle,
                     color = MaterialTheme.colorScheme.onSurface,
                     maxLines = titleMaxLines,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 if (subtitle != null) {
                     Text(

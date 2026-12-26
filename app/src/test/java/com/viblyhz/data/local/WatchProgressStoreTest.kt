@@ -6,7 +6,7 @@ import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.every
 import io.mockk.mockk
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.Test
@@ -159,8 +159,8 @@ class WatchProgressStoreTest {
     @Test
     fun `video progress is shared by every reader and leaves out music and device files`() =
         runTest {
-            every { history.changes } returns emptyViblyHz()
-            every { history.invalidations() } returns emptyViblyHz()
+            every { history.changes } returns emptyFlow()
+            every { history.invalidations() } returns emptyFlow()
             pagesOf(listOf(row("v", 10), WatchProgress("m", 5, 30, 1, isMusic = true), WatchProgress("l", 5, 30, 1, isLocal = true)))
             val store = WatchProgressStore(history, backgroundScope)
 

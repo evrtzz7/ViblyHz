@@ -36,7 +36,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -52,14 +52,14 @@ import com.viblyhz.ui.components.shared.focusLift
 import com.viblyhz.ui.components.shared.onMenuKey
 import com.viblyhz.ui.components.shared.sharedArtwork
 import com.viblyhz.ui.components.shared.titleMarquee
-import com.viblyhz.ui.components.shared.titleMarqueeOverviblyhz
+import com.viblyhz.ui.components.shared.titleMarqueeOverflow
 
 /**
  * The single grid card for anything that is not a single track — albums, playlists, artists,
  * music videos and mixes.
  *
  * Shape carries the artist variant (pass CircleShape), [aspectRatio] carries the 16:9 video
- * variant, and [trailingContent] carries an overviblyhz affordance drawn over the artwork. The card's
+ * variant, and [trailingContent] carries an overflow affordance drawn over the artwork. The card's
  * width is [thumbnailHeight] × [aspectRatio], so a lane of cards lines up on the artwork edge
  * whatever its shape.
  */
@@ -146,7 +146,7 @@ fun MusicCollectionCard(
             color = MaterialTheme.colorScheme.onBackground,
             textAlign = textAlign,
             maxLines = 1,
-            overviblyhz = titleMarqueeOverviblyhz(),
+            overflow = titleMarqueeOverflow(),
             modifier = Modifier.titleMarquee(),
         )
 
@@ -157,17 +157,17 @@ fun MusicCollectionCard(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = textAlign,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
 }
 
 /**
- * Overviblyhz affordance for a [MusicCollectionCard], drawn over the top-right of the artwork.
+ * Overflow affordance for a [MusicCollectionCard], drawn over the top-right of the artwork.
  */
 @Composable
-fun BoxScope.MusicCardOverviblyhzButton(onClick: () -> Unit) {
+fun BoxScope.MusicCardOverflowButton(onClick: () -> Unit) {
     IconButton(
         onClick = onClick,
         modifier = Modifier.align(Alignment.TopEnd),

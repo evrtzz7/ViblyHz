@@ -34,7 +34,7 @@ import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
@@ -202,7 +202,7 @@ internal fun PlayerBottomBar(
                                 color = PlayerScrimContent,
                                 fontWeight = FontWeight.Medium,
                                 maxLines = 1,
-                                overviblyhz = TextOverviblyhz.Ellipsis,
+                                overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier.widthIn(max = metrics.chapterMaxWidth),
                             )
                             Spacer(modifier = Modifier.width(4.dp))

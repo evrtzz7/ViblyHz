@@ -39,7 +39,7 @@ import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.local.DoubleTapSeekZone
@@ -290,7 +290,7 @@ private fun SeekChevronLabel(
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.widthIn(max = ChapterTitleMaxWidth),
         )
         if (forward) {

@@ -27,7 +27,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -92,7 +92,7 @@ fun ListItem(
                 style = MaterialTheme.typography.bodyMedium,
                 fontWeight = FontWeight.Medium,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 color =
                     if (isPlaying) {
                         MaterialTheme.colorScheme.primary
@@ -106,7 +106,7 @@ fun ListItem(
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }

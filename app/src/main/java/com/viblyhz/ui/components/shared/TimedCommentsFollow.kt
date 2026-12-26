@@ -17,7 +17,7 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
@@ -127,7 +127,7 @@ internal fun FollowTimedReveal(
         }
     }
     LaunchedEffect(listState, anchor, pause) {
-        snapshotViblyHz { anchor.value }.drop(1).collectLatest {
+        snapshotFlow { anchor.value }.drop(1).collectLatest {
             if (pause.isPaused) return@collectLatest
             try {
                 listState.animateScrollToItem(0)

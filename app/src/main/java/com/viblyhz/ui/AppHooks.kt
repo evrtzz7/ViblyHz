@@ -27,7 +27,7 @@ import kotlinx.coroutines.flow.first
  * check resolves, so a fresh activity has a window where navigate() throws (#1079, #1102).
  */
 suspend fun NavController.awaitGraph() {
-    currentBackStackEntryViblyHz.first()
+    currentBackStackEntryFlow.first()
 }
 
 /** Navigates to a route handed in from outside the graph, once the graph has its first entry. */

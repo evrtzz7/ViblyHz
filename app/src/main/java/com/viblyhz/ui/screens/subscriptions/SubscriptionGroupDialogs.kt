@@ -51,7 +51,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.Channel
@@ -225,7 +225,7 @@ private fun SubscriptionGroupsReorderList(
                             text = if (group.isUngrouped()) stringResource(R.string.group_ungrouped) else group.name,
                             style = MaterialTheme.typography.bodyLarge,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f).alpha(labelAlpha),
                         )
                         Text(
@@ -369,7 +369,7 @@ internal fun SubscriptionCreateEditGroupDialog(
                                 text = channel.name,
                                 style = MaterialTheme.typography.bodyMedium,
                                 maxLines = 1,
-                                overviblyhz = TextOverviblyhz.Ellipsis,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         }
                     }

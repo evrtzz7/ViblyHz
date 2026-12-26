@@ -26,7 +26,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.comments.SavedComment
@@ -135,7 +135,7 @@ private fun SavedCommentCard(
                         text = formatAuthorName(saved.authorName),
                         style = MaterialTheme.typography.labelLarge,
                         maxLines = 1,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                     Text(
                         text = localizedCommentPublishedTime(comment.publishedTime),
@@ -158,7 +158,7 @@ private fun SavedCommentCard(
                     text = saved.text,
                     style = MaterialTheme.typography.bodyMedium,
                     maxLines = PREVIEW_LINES,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             saved.image?.let { ViblyHzCommentImage(image = it) }
@@ -190,7 +190,7 @@ private fun SavedCommentTargetRow(target: SavedCommentTarget) {
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             if (target.channelName.isNotBlank()) {
                 Text(
@@ -198,7 +198,7 @@ private fun SavedCommentTargetRow(target: SavedCommentTarget) {
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }

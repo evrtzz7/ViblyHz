@@ -5,7 +5,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
@@ -93,7 +93,7 @@ internal fun SubscriptionsFeedEffects(
         }
 
         val feedVideoIds = videos.mapTo(HashSet(videos.size)) { it.id }
-        snapshotViblyHz {
+        snapshotFlow {
             feedGridState.layoutInfo.visibleItemsInfo
                 .mapNotNull { item -> item.key as? String }
                 .toSet()

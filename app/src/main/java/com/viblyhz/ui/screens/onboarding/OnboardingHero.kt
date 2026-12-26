@@ -21,7 +21,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithCache
@@ -59,13 +59,13 @@ private fun heroShape(step: OnboardingStep): RoundedPolygon =
 
 private fun backdropShapes(step: OnboardingStep): Pair<RoundedPolygon, RoundedPolygon> =
     when (step) {
-        OnboardingStep.WELCOME -> MaterialShapes.ViblyHzer to MaterialShapes.Cookie6Sided
+        OnboardingStep.WELCOME -> MaterialShapes.Flower to MaterialShapes.Cookie6Sided
         OnboardingStep.INTERESTS -> MaterialShapes.Clover8Leaf to MaterialShapes.Cookie4Sided
         OnboardingStep.CHANNELS -> MaterialShapes.Cookie9Sided to MaterialShapes.Sunny
         OnboardingStep.ARTISTS -> MaterialShapes.Cookie6Sided to MaterialShapes.Burst
         OnboardingStep.ALERTS -> MaterialShapes.Burst to MaterialShapes.Cookie12Sided
         OnboardingStep.IMPORT -> MaterialShapes.Cookie4Sided to MaterialShapes.Clover4Leaf
-        OnboardingStep.READY -> MaterialShapes.SoftBurst to MaterialShapes.ViblyHzer
+        OnboardingStep.READY -> MaterialShapes.SoftBurst to MaterialShapes.Flower
     }.let { (near, far) -> near.normalized() to far.normalized() }
 
 private val PetalMorph: Morph by lazy { Morph(MaterialShapes.Clover4Leaf.normalized(), MaterialShapes.Clover8Leaf.normalized()) }
@@ -92,7 +92,7 @@ internal fun OnboardingHero(
 
     LaunchedEffect(Unit) { entry.animateTo(1f, entrySpec) }
     LaunchedEffect(petals) {
-        snapshotViblyHz { entry.value >= 1f }.first { it }
+        snapshotFlow { entry.value >= 1f }.first { it }
         petal.animateTo(petals, petalSpec)
     }
 

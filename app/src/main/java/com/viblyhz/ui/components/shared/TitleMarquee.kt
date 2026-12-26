@@ -11,7 +11,7 @@ import androidx.compose.foundation.basicMarquee
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 
 private const val MARQUEE_PASSES = 1
 private const val MARQUEE_START_DELAY_MILLIS = 1200
@@ -37,4 +37,4 @@ fun Modifier.titleMarquee(): Modifier =
 
 /** For a [titleMarquee] text: a marquee clips its own text, and without one a long title needs an ellipsis. */
 @Composable
-fun titleMarqueeOverviblyhz(): TextOverviblyhz = if (LocalMarqueeEnabled.current) TextOverviblyhz.Clip else TextOverviblyhz.Ellipsis
+fun titleMarqueeOverflow(): TextOverflow = if (LocalMarqueeEnabled.current) TextOverflow.Clip else TextOverflow.Ellipsis

@@ -53,7 +53,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -225,7 +225,7 @@ private fun ColumnScope.CollectionTitleBlock(
         color = MaterialTheme.colorScheme.onSurface,
         textAlign = align,
         maxLines = 2,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
     )
     val authorId = state.authorId
     if (state.author.isNotBlank()) {
@@ -235,7 +235,7 @@ private fun ColumnScope.CollectionTitleBlock(
             color = if (authorId != null) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = align,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier =
                 Modifier
                     .clip(MaterialTheme.shapes.small)
@@ -259,7 +259,7 @@ private fun ColumnScope.CollectionTitleBlock(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = align,
             maxLines = if (expanded) Int.MAX_VALUE else DESCRIPTION_COLLAPSED_LINES,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.clip(MaterialTheme.shapes.small).clickable { expanded = !expanded },
         )
     }
@@ -338,12 +338,12 @@ private fun CollectionSecondaryActions(
                 Icon(Icons.Rounded.Share, contentDescription = stringResource(R.string.share))
             }
         }
-        if (actions.menu.isNotEmpty()) CollectionOverviblyhzMenu(actions.menu)
+        if (actions.menu.isNotEmpty()) CollectionOverflowMenu(actions.menu)
     }
 }
 
 @Composable
-private fun CollectionOverviblyhzMenu(items: List<CollectionMenuItem>) {
+private fun CollectionOverflowMenu(items: List<CollectionMenuItem>) {
     var open by remember { mutableStateOf(false) }
     Box {
         IconButton(onClick = { open = true }) {

@@ -30,7 +30,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.recommendation.ViblyHzPersona
@@ -248,12 +248,12 @@ internal fun TasteMeterRow(
         supportingContent = {
             Column(verticalArrangement = Arrangement.spacedBy(MeterSpacing), modifier = Modifier.padding(top = MeterSpacing)) {
                 value?.let { LinearProgressIndicator(progress = { it.coerceIn(0f, 1f) }, modifier = Modifier.fillMaxWidth()) }
-                detail?.let { Text(it, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis) }
+                detail?.let { Text(it, maxLines = 1, overflow = TextOverflow.Ellipsis) }
             }
         },
         trailingContent = trailing,
     ) {
-        Text(title, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+        Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 

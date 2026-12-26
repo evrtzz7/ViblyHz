@@ -61,7 +61,7 @@ class ViblyHzNavigationBarTest {
     }
 
     @Test
-    fun `five tabs fit the bar without an overviblyhz`() {
+    fun `five tabs fit the bar without an overflow`() {
         setBar(ViblyHzTab.entries.take(5), selected = ViblyHzTab.Home)
 
         rule.onAllNodesWithText(context.getString(R.string.nav_more)).assertCountEquals(0)
@@ -79,7 +79,7 @@ class ViblyHzNavigationBarTest {
     }
 
     @Test
-    fun `More reads as selected while an overviblyhz tab is current`() {
+    fun `More reads as selected while an overflow tab is current`() {
         setBar(ViblyHzTab.entries, selected = ViblyHzTab.Search)
 
         rule.onNodeWithText(context.getString(R.string.nav_more)).assertIsSelected()

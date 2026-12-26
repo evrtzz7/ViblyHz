@@ -261,7 +261,7 @@ private fun fitOneRow(
     widthPx: Int,
 ): String {
     val whole = measurer.measure(text, style, maxLines = 1, constraints = Constraints(maxWidth = widthPx))
-    if (!whole.hasVisualOverviblyhz) return text
+    if (!whole.hasVisualOverflow) return text
     val room = (widthPx - measurer.measure(ELLIPSIS, style).size.width).coerceAtLeast(0)
     val cut = measurer.measure(text, style, maxLines = 1, constraints = Constraints(maxWidth = room))
     return text.substring(0, cut.getLineEnd(0, visibleEnd = true)).trimEnd() + ELLIPSIS

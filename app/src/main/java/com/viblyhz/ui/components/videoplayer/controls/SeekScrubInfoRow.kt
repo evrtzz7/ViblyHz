@@ -21,7 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
@@ -107,7 +107,7 @@ private fun RowScope.ScrubChip(
                 color = PlayerScrimContent,
                 fontWeight = FontWeight.Medium,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }

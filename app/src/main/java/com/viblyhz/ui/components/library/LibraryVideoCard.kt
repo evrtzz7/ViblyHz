@@ -15,7 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.ui.components.shared.focusLift
 import com.viblyhz.ui.components.shared.onMenuKey
@@ -61,7 +61,7 @@ internal fun LibraryVideoCard(
                 text = title,
                 style = MaterialTheme.typography.titleSmall,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.padding(horizontal = 4.dp),
             )
             listOfNotNull(subtitle, supporting).filter(String::isNotBlank).forEach { line ->
@@ -70,7 +70,7 @@ internal fun LibraryVideoCard(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.padding(horizontal = 4.dp),
                 )
             }

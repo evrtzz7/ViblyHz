@@ -20,7 +20,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -101,9 +101,9 @@ internal fun SubscriptionsFeedContent(
     val reachedEnd by rememberUpdatedState(onReachedEnd)
     LaunchedEffect(gridState, onReachedEnd != null) {
         if (onReachedEnd == null) return@LaunchedEffect
-        snapshotViblyHz {
+        snapshotFlow {
             val layout = gridState.layoutInfo
-            val last = layout.visibleItemsInfo.lastOrNull()?.index ?: return@snapshotViblyHz false
+            val last = layout.visibleItemsInfo.lastOrNull()?.index ?: return@snapshotFlow false
             last >= layout.totalItemsCount - END_REACH_ITEMS
         }.distinctUntilChanged()
             .filter { it }

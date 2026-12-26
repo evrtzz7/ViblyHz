@@ -15,7 +15,7 @@ import androidx.compose.material.icons.outlined.ThumbUp
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -71,7 +71,7 @@ internal fun PlaylistDetailList(
     LaunchedEffect(listState, canPage) {
         if (!canPage) return@LaunchedEffect
         // Keyed on the item count, so each page that arrives while the end is still in view asks once more.
-        snapshotViblyHz {
+        snapshotFlow {
             val layout = listState.layoutInfo
             val last = layout.visibleItemsInfo.lastOrNull()?.index ?: -1
             layout.totalItemsCount.takeIf { nearListEnd(last, it) } ?: -1

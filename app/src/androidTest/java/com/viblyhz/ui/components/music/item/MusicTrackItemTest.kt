@@ -60,7 +60,7 @@ class MusicTrackItemTest {
     }
 
     @Test
-    fun theOverviblyhzMenuIsShownByDefaultAndHidesOnRequest() {
+    fun theOverflowMenuIsShownByDefaultAndHidesOnRequest() {
         composeRule.setContent {
             MaterialTheme { MusicTrackItem(track = track(), onClick = {}) }
         }
@@ -68,7 +68,7 @@ class MusicTrackItemTest {
     }
 
     @Test
-    fun showMenuFalseRemovesTheOverviblyhzButton() {
+    fun showMenuFalseRemovesTheOverflowButton() {
         composeRule.setContent {
             MaterialTheme { MusicTrackItem(track = track(), onClick = {}, showMenu = false) }
         }

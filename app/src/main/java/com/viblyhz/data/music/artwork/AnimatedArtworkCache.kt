@@ -83,13 +83,13 @@ internal class DataStoreAnimatedArtworkCache(
     ) {
         context.animatedArtworkStore.edit { preferences ->
             preferences[stringPreferencesKey(key)] = loop.encoded()
-            val overviblyhz = preferences.asMap().size - MAX_ENTRIES
-            if (overviblyhz > 0) {
+            val overflow = preferences.asMap().size - MAX_ENTRIES
+            if (overflow > 0) {
                 preferences
                     .asMap()
                     .entries
                     .sortedBy { (it.value as? String)?.substringBefore(SEPARATOR)?.toLongOrNull() ?: 0L }
-                    .take(overviblyhz)
+                    .take(overflow)
                     .forEach { preferences -= it.key }
             }
         }

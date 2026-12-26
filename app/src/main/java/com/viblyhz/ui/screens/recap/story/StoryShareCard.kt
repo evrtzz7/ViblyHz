@@ -25,7 +25,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.viblyhz.R
@@ -151,7 +151,7 @@ private fun Tile(
     Surface(modifier = modifier, shape = MaterialTheme.shapes.large, color = tint.raised, contentColor = tint.onContainer) {
         Column(Modifier.padding(TilePadding)) {
             Text(value, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Black)
-            Text(label, style = MaterialTheme.typography.labelMedium, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+            Text(label, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
     }
 }
@@ -171,7 +171,7 @@ private fun NamedLine(
             color = ink,
             fontWeight = FontWeight.Bold,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

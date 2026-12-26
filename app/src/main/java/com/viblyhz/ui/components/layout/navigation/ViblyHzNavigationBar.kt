@@ -62,18 +62,18 @@ internal fun ViblyHzNavigationBar(
         )
     val containerColor = if (blur == null) container else Color.Transparent
     val horizontalItems = LocalWindowSizeClass.current.isMediumWidth
-    val (barTabs, overviblyhzTabs) = splitTabsForOverviblyhz(tabs, MAX_BAR_TABS)
+    val (barTabs, overflowTabs) = splitTabsForOverflow(tabs, MAX_BAR_TABS)
 
     if (!horizontalItems) {
         val moreName = stringResource(R.string.nav_more)
         val slots =
             barTabs.map { BarSlot(it, stringResource(it.labelRes)) } +
-                listOfNotNull(BarSlot(null, moreName).takeIf { overviblyhzTabs.isNotEmpty() })
+                listOfNotNull(BarSlot(null, moreName).takeIf { overflowTabs.isNotEmpty() })
         val open =
             when (selectedTab) {
                 null -> -1
                 in barTabs -> barTabs.indexOf(selectedTab)
-                in overviblyhzTabs -> slots.lastIndex
+                in overflowTabs -> slots.lastIndex
                 else -> -1
             }
         ShortNavigationBar(
@@ -88,11 +88,11 @@ internal fun ViblyHzNavigationBar(
                 scrubEnabled = scrub,
                 bouncy = bouncy,
                 onSelect = { index -> slots.getOrNull(index)?.tab?.let(onTabSelected) },
-                overviblyhzMenu = { expanded, onDismiss ->
-                    ViblyHzTabOverviblyhzMenu(
+                overflowMenu = { expanded, onDismiss ->
+                    ViblyHzTabOverflowMenu(
                         expanded = expanded,
                         onDismissRequest = onDismiss,
-                        tabs = overviblyhzTabs,
+                        tabs = overflowTabs,
                         selectedTab = selectedTab,
                         onTabSelected = onTabSelected,
                     )
@@ -117,12 +117,12 @@ internal fun ViblyHzNavigationBar(
                 iconPosition = NavigationItemIconPosition.Start,
             )
         }
-        if (overviblyhzTabs.isNotEmpty()) {
-            ViblyHzOverviblyhzBarItem(
-                tabs = overviblyhzTabs,
+        if (overflowTabs.isNotEmpty()) {
+            ViblyHzOverflowBarItem(
+                tabs = overflowTabs,
                 selectedTab = selectedTab,
                 onTabSelected = onTabSelected,
-                showsLabel = labels.shows(selectedTab in overviblyhzTabs),
+                showsLabel = labels.shows(selectedTab in overflowTabs),
                 iconPosition = NavigationItemIconPosition.Start,
             )
         }
@@ -152,7 +152,7 @@ internal fun ViblyHzTabBarItem(
 
 /** The "More" slot of a bottom bar, opening the tabs it had no room for. */
 @Composable
-internal fun ViblyHzOverviblyhzBarItem(
+internal fun ViblyHzOverflowBarItem(
     tabs: List<ViblyHzTab>,
     selectedTab: ViblyHzTab?,
     onTabSelected: (ViblyHzTab) -> Unit,
@@ -172,7 +172,7 @@ internal fun ViblyHzOverviblyhzBarItem(
             label = if (showsLabel) ({ Text(text = name) }) else null,
             iconPosition = iconPosition,
         )
-        ViblyHzTabOverviblyhzMenu(
+        ViblyHzTabOverflowMenu(
             expanded = expanded,
             onDismissRequest = { expanded = false },
             tabs = tabs,

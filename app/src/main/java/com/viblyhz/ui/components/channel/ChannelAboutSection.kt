@@ -26,7 +26,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -104,14 +104,14 @@ internal fun ChannelAboutSection(header: ChannelHeader) {
                                 text = link.title,
                                 style = MaterialTheme.typography.bodyMedium,
                                 maxLines = 1,
-                                overviblyhz = TextOverviblyhz.Ellipsis,
+                                overflow = TextOverflow.Ellipsis,
                             )
                             Text(
                                 text = link.displayText,
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.primary,
                                 maxLines = 1,
-                                overviblyhz = TextOverviblyhz.Ellipsis,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         }
                     }

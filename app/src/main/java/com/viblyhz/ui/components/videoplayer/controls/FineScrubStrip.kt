@@ -34,7 +34,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -223,7 +223,7 @@ private fun FineScrubStrip(
     }
     val currentOnScrub by rememberUpdatedState(onScrub)
     LaunchedEffect(listState) {
-        snapshotViblyHz { positionMs }.drop(1).collect { currentOnScrub(it) }
+        snapshotFlow { positionMs }.drop(1).collect { currentOnScrub(it) }
     }
     val shownSecond by remember { derivedStateOf { positionMs / 1_000L } }
     val closeVelocity = with(density) { PlayerGestureThresholds(this.density).collapseFlingVelocity }

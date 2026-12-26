@@ -60,7 +60,7 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -136,14 +136,14 @@ internal fun LyricsTrackPill(
                     fontWeight = FontWeight.SemiBold,
                     color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Text(
                     text = pillArtist,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             if (isLoading) {

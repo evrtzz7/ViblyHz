@@ -52,7 +52,7 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.SponsorBlockSegment
@@ -186,7 +186,7 @@ internal fun BoxScope.TvPlayerControls(
                     style = MaterialTheme.typography.labelLarge,
                     color = PlayerScrimContentSecondary,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             if (!isLive) {
@@ -271,7 +271,7 @@ private fun TvPlayerTitle(
             style = MaterialTheme.typography.titleLarge,
             color = PlayerScrimContent,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
         Row(
             horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -293,7 +293,7 @@ private fun TvPlayerTitle(
                 style = MaterialTheme.typography.bodyMedium,
                 color = PlayerScrimContentSecondary,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f, fill = false),
             )
             PlayOnButton(tint = PlayerScrimContent)
@@ -329,7 +329,7 @@ private fun TvPlayerChannelButton(
             text = video.channelName,
             style = MaterialTheme.typography.labelLarge,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(start = 8.dp).widthIn(max = ChannelNameMaxWidth),
         )
     }

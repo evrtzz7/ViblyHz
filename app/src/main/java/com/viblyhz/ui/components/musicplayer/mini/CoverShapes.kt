@@ -39,7 +39,7 @@ internal fun CoverShape.materialShape(): RoundedPolygon =
         CoverShape.SOFT_BURST -> MaterialShapes.SoftBurst
         CoverShape.BOOM -> MaterialShapes.Boom
         CoverShape.SOFT_BOOM -> MaterialShapes.SoftBoom
-        CoverShape.VIBLYHZER -> MaterialShapes.ViblyHzer
+        CoverShape.VIBLYHZER -> MaterialShapes.Flower
         CoverShape.PUFFY -> MaterialShapes.Puffy
         CoverShape.PUFFY_DIAMOND -> MaterialShapes.PuffyDiamond
         CoverShape.PIXEL_CIRCLE -> MaterialShapes.PixelCircle

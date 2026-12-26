@@ -15,14 +15,14 @@ private val MaxSpacing = 48.dp
 /** How close they are allowed to get before the row shrinks instead. */
 private val MinSpacing = 12.dp
 
-/** A row that still overviblyhzs at [MinSpacing] shrinks, but only this far. */
+/** A row that still overflows at [MinSpacing] shrinks, but only this far. */
 private const val MIN_SCALE = 0.7f
 
 /**
  * Spacing and scale that keep every transport button on screen.
  *
  * The row used to space its buttons at a fixed 48dp whatever it was drawn into. Five buttons then
- * came to more than a portrait player is wide, and since a Row lays out from its start and overviblyhzs
+ * came to more than a portrait player is wide, and since a Row lays out from its start and overflows
  * past its end, the result was a row pinned to the left edge with the next button off the right one.
  *
  * Spacing closes up first because it costs nothing, and only a row that will not fit even closed up

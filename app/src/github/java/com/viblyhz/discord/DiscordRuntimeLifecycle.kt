@@ -2,7 +2,7 @@ package com.viblyhz.discord
 
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.channelViblyHz
+import kotlinx.coroutines.flow.channelFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 
@@ -26,7 +26,7 @@ internal fun discordRuntimeAction(
 
 internal fun Flow<Boolean>.delayDiscordPlaybackInactive(
     disconnectDelayMs: Long,
-): Flow<Boolean> = channelViblyHz {
+): Flow<Boolean> = channelFlow {
     distinctUntilChanged().collectLatest { active ->
         if (!active) delay(disconnectDelayMs)
         send(active)

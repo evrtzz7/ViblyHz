@@ -30,7 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
@@ -140,13 +140,13 @@ private fun RowScope.SessionLines(
         lookUpArt = lookUpArt,
     )
     Column(Modifier.padding(horizontal = 12.dp).weight(1f), verticalArrangement = Arrangement.Center) {
-        Text(remote.now.title, style = MaterialTheme.typography.titleSmall, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+        Text(remote.now.title, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
         Text(
             stringResource(R.string.play_on_playing_on, remote.name),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.primary,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

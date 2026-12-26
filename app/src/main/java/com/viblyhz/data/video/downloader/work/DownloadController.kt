@@ -128,7 +128,7 @@ class DownloadController
 
         val retagStatus: Flow<RetagStatus> by lazy {
             combine(
-                WorkManager.getInstance(context).getWorkInfosForUniqueWorkViblyHz(DownloadRetagWorker.UNIQUE_NAME).map { it.firstOrNull() },
+                WorkManager.getInstance(context).getWorkInfosForUniqueWorkFlow(DownloadRetagWorker.UNIQUE_NAME).map { it.firstOrNull() },
                 preferences.downloadRetagResult,
                 RetagStatus::of,
             )

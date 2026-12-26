@@ -42,7 +42,7 @@ import com.viblyhz.ui.components.layout.LocalViblyHzBottomInsets
 import com.viblyhz.ui.components.layout.floatAboveBottomChrome
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBar
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarMenuItem
-import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarOverviblyhz
+import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarOverflow
 import com.viblyhz.ui.components.library.HistoryFilterRow
 import com.viblyhz.ui.components.library.HistoryList
 import com.viblyhz.ui.components.shared.ViblyHzAlertDialog
@@ -100,7 +100,7 @@ fun HistoryScreen(
                 title = stringResource(R.string.library_history_label),
                 onBack = onBackClick,
                 actions = {
-                    ViblyHzTopBarOverviblyhz(
+                    ViblyHzTopBarOverflow(
                         items =
                             buildList {
                                 if (uiState.shortsEnabled) {

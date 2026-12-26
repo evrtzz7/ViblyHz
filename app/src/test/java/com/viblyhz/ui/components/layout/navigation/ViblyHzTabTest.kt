@@ -159,10 +159,10 @@ class ViblyHzTabTest {
     @Test
     fun aSearchTabBehindMoreStillHidesTheTopBarSearch() {
         val tabs = ViblyHzTab.entries.toList()
-        val (shown, overviblyhz) = splitTabsForOverviblyhz(tabs, capacity = 5)
+        val (shown, overflow) = splitTabsForOverflow(tabs, capacity = 5)
 
         assertFalse(ViblyHzTab.Search in shown)
-        assertTrue(ViblyHzTab.Search in overviblyhz)
+        assertTrue(ViblyHzTab.Search in overflow)
         assertFalse(topBarSearchVisible(tabs, hide = true))
     }
 }

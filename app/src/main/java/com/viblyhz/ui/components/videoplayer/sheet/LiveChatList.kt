@@ -95,7 +95,7 @@ fun LiveChatList(
             }
 
             LaunchedEffect(listState) {
-                snapshotViblyHz { isAtLiveEdge to listState.isScrollInProgress }
+                snapshotFlow { isAtLiveEdge to listState.isScrollInProgress }
                     .distinctUntilChanged()
                     .collect { (atLiveEdge, isScrolling) ->
                         if (atLiveEdge) {

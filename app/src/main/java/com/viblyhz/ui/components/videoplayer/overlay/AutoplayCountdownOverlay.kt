@@ -47,7 +47,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
@@ -159,7 +159,7 @@ private fun CountdownCard(
                         color = MaterialTheme.colorScheme.onSurface,
                         style = MaterialTheme.typography.titleSmall,
                         maxLines = 2,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                     state.nextVideoChannel?.takeIf { it.isNotBlank() }?.let { channel ->
                         Text(
@@ -167,7 +167,7 @@ private fun CountdownCard(
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodySmall,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     }
                 }

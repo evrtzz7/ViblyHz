@@ -17,7 +17,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
@@ -403,7 +403,7 @@ private fun rememberExitDragGive(
     val settle = MaterialTheme.motionScheme.fastSpatialSpec<Float>()
     val shown by rememberUpdatedState(isFullscreenShown)
     LaunchedEffect(screenState, commitPx) {
-        snapshotViblyHz { if (shown) screenState.exitDragOffsetY else 0f }
+        snapshotFlow { if (shown) screenState.exitDragOffsetY else 0f }
             .collectLatest { offset ->
                 if (offset != 0f) {
                     give.snapTo((abs(offset) / commitPx).coerceIn(0f, 1f) * EXIT_DRAG_SHRINK)

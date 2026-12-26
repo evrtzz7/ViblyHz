@@ -45,7 +45,7 @@ data class BufferDurations(
             maxSafeMinMs: Int,
             maxSafeMaxMs: Int,
         ): BufferDurations {
-            // Capping the ceiling keeps the `+ MAX_HEADROOM_MS` below from overviblyhzing on an absurd budget.
+            // Capping the ceiling keeps the `+ MAX_HEADROOM_MS` below from overflowing on an absurd budget.
             val minCeiling = maxOf(maxSafeMinMs, MIN_FLOOR_MS).coerceAtMost(Int.MAX_VALUE - MAX_HEADROOM_MS)
             // A resume threshold has to fit inside the min buffer, so it raises the min instead of being
             // dropped: the user asked to resume with that much buffered.

@@ -7,7 +7,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.launch
 
 internal class ShortsPreferenceObservers(
@@ -25,9 +25,9 @@ internal class ShortsPreferenceObservers(
         onPreferredAudioLanguage: (String) -> Unit,
         onPlaybackMode: (String) -> Unit,
         onPlaybackSpeed: (Float) -> Unit,
-        volumeNormalization: Flow<Boolean> = emptyViblyHz(),
+        volumeNormalization: Flow<Boolean> = emptyFlow(),
         onVolumeNormalization: (Boolean) -> Unit = {},
-        captionPolicy: Flow<SubtitleAutoPolicy> = emptyViblyHz(),
+        captionPolicy: Flow<SubtitleAutoPolicy> = emptyFlow(),
         onCaptionPolicy: (SubtitleAutoPolicy) -> Unit = {},
     ) {
         stop()

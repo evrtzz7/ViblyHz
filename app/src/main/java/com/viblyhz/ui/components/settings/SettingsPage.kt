@@ -21,7 +21,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -73,7 +73,7 @@ fun SettingsPage(
 
     LaunchedEffect(highlight) {
         if (highlight == null) return@LaunchedEffect
-        snapshotViblyHz { listState.layoutInfo.totalItemsCount }.first { it > 0 }
+        snapshotFlow { listState.layoutInfo.totalItemsCount }.first { it > 0 }
         val index = keys.indexOf(highlight)
         if (index >= 0) listState.animateScrollToItem(index, HIGHLIGHT_VISIBLE_OFFSET_PX)
     }

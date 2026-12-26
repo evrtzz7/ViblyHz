@@ -37,7 +37,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.rememberTextMeasurer
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
@@ -221,7 +221,7 @@ private fun FeedbackLabel(text: String) {
         text = text,
         style = typography.labelMedium,
         maxLines = 1,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
         autoSize =
             TextAutoSize.StepBased(
                 minFontSize = typography.labelSmall.fontSize,

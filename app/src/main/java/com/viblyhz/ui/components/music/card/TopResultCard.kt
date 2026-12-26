@@ -47,7 +47,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -124,7 +124,7 @@ fun TopResultCard(
                         style = MaterialTheme.typography.headlineSmallEmphasized,
                         color = colors.onContainer,
                         maxLines = 2,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                     val subtitleColor = colors.onContainer.copy(alpha = SUBTITLE_ALPHA)
                     Row(
@@ -139,7 +139,7 @@ fun TopResultCard(
                             style = MaterialTheme.typography.bodyLarge,
                             color = subtitleColor,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     }
                 }
@@ -162,7 +162,7 @@ fun TopResultCard(
 
             Spacer(modifier = Modifier.height(16.dp))
             ButtonGroup(
-                overviblyhzIndicator = {},
+                overflowIndicator = {},
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 customItem({

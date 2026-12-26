@@ -16,7 +16,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -87,14 +87,14 @@ private fun SongRow(song: VideoDescriptionSong) {
                 text = song.title,
                 style = MaterialTheme.typography.titleSmall,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             listOfNotNull(song.artist.takeIf { it.isNotBlank() }, song.album).forEach { line ->
                 Text(
                     text = line,
                     style = MaterialTheme.typography.bodySmall,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }

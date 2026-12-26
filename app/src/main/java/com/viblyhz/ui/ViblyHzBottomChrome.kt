@@ -8,7 +8,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.Dp
@@ -74,7 +74,7 @@ internal fun rememberViblyHzBottomChrome(
     // Beside the shrunk bar, the mini player drops into the bar's row on the bar's own spring.
     val dock = remember { Animatable(0f) }
     LaunchedEffect(miniPlayerBesideShrunkBar, barPresent) {
-        snapshotViblyHz { miniPlayerBesideShrunkBar && barPresent && navScrollState.isCollapsed }
+        snapshotFlow { miniPlayerBesideShrunkBar && barPresent && navScrollState.isCollapsed }
             .collectLatest { docked -> dock.animateTo(if (docked) 1f else 0f, motionScheme.defaultSpatialSpec()) }
     }
     val miniPlayerShownState = rememberUpdatedState(miniPlayerShown)

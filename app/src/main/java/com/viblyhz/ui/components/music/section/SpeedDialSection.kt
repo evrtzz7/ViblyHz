@@ -33,7 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -47,7 +47,7 @@ import com.viblyhz.ui.components.shared.viblyhzGridCellWidth
 import com.viblyhz.ui.components.shared.viblyhzGridColumns
 import com.viblyhz.ui.components.shared.onMenuKey
 import com.viblyhz.ui.components.shared.titleMarquee
-import com.viblyhz.ui.components.shared.titleMarqueeOverviblyhz
+import com.viblyhz.ui.components.shared.titleMarqueeOverflow
 import com.viblyhz.ui.theme.Dimensions
 
 private val SpeedDialRowHeight = 64.dp
@@ -163,7 +163,7 @@ private fun SpeedDialTile(
                 style = MaterialTheme.typography.labelLargeEmphasized,
                 color = titleColor,
                 maxLines = 1,
-                overviblyhz = titleMarqueeOverviblyhz(),
+                overflow = titleMarqueeOverflow(),
                 modifier = Modifier.titleMarquee(),
             )
             Text(
@@ -171,7 +171,7 @@ private fun SpeedDialTile(
                 style = MaterialTheme.typography.bodySmall,
                 color = subtitleColor,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
         if (isDownloaded) {
@@ -214,7 +214,7 @@ private fun SpeedDialShuffleTile(
             style = MaterialTheme.typography.labelLargeEmphasized,
             color = MaterialTheme.colorScheme.onTertiaryContainer,
             maxLines = 2,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier =
                 Modifier
                     .weight(1f)

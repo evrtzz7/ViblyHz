@@ -17,7 +17,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 
 /**
  * The single filter chip for every surface: home feed chips, search filters, browse tabs,
@@ -39,7 +39,7 @@ fun ViblyHzFilterChip(
             Text(
                 text = label,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         },
         shapes = FilterChipDefaults.shapes(),
@@ -66,7 +66,7 @@ fun ViblyHzDropdownFilterChip(
             Text(
                 text = label,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         },
         shapes = FilterChipDefaults.shapes(),

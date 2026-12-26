@@ -52,7 +52,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
@@ -158,7 +158,7 @@ internal fun VideoPlayerTopBar(
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.SemiBold,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                         )
                         if (!channelName.isNullOrBlank()) {
                             Text(
@@ -166,7 +166,7 @@ internal fun VideoPlayerTopBar(
                                 color = PlayerScrimContentSecondary,
                                 style = MaterialTheme.typography.labelMedium,
                                 maxLines = 1,
-                                overviblyhz = TextOverviblyhz.Ellipsis,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         }
                     }

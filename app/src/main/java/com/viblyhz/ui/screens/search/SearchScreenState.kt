@@ -14,7 +14,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.viblyhz.BuildConfig
@@ -185,14 +185,14 @@ fun rememberSearchState(
         }
 
     LaunchedEffect(state) {
-        snapshotViblyHz { state.textFieldState.text.toString() }
+        snapshotFlow { state.textFieldState.text.toString() }
             .distinctUntilChanged()
             .collect(state::onTextChanged)
     }
 
     LaunchedEffect(state) {
         if (state.query.isBlank()) viewModel.warmSearchSuggestions()
-        snapshotViblyHz {
+        snapshotFlow {
             state.textFieldState.text
                 .toString()
                 .takeIf { active() }

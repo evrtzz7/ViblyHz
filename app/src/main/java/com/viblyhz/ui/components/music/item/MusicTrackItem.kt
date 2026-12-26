@@ -43,7 +43,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -92,7 +92,7 @@ private val MusicItemDensity.horizontalPadding: Dp
  *
  * Variants are expressed through the slots rather than through separate composables: [index] or
  * [leadingContent] for anything before the artwork, [thumbnailOverlay] for progress or state drawn
- * on it, [trailingContent] for an extra affordance before the overviblyhz menu. [leadingContent] wins
+ * on it, [trailingContent] for an extra affordance before the overflow menu. [leadingContent] wins
  * when both it and [index] are supplied.
  *
  * The playing row keeps its shape and takes its container and text colours from its own artwork,
@@ -208,7 +208,7 @@ fun MusicTrackItem(
                     fontWeight = if (isPlaying) FontWeight.Bold else FontWeight.Medium,
                     color = titleColor,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             Spacer(modifier = Modifier.height(4.dp))
@@ -234,7 +234,7 @@ fun MusicTrackItem(
                     style = MaterialTheme.typography.bodySmall,
                     color = subtitleColor,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }

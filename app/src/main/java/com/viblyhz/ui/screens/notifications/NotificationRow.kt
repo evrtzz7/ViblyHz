@@ -40,7 +40,7 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.local.entity.NotificationEntity
@@ -202,7 +202,7 @@ private fun NotificationContent(
                 Text(
                     text = stringResource(R.string.notifications_meta, notification.channelName, time),
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         },
@@ -210,7 +210,7 @@ private fun NotificationContent(
         Text(
             text = rememberCardTitle(notification.videoId, notification.title),
             maxLines = 2,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             fontWeight = if (isNew) FontWeight.SemiBold else null,
         )
     }

@@ -34,7 +34,7 @@ import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.semantics.onLongClick
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.contentfilter.aislist.AiVerdict
@@ -197,7 +197,7 @@ private fun ChannelName(title: String) {
         style = MaterialTheme.typography.headlineSmall,
         fontWeight = FontWeight.Bold,
         maxLines = 2,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
         modifier =
             Modifier
                 .pointerInput(title) { detectTapGestures(onLongPress = { copy() }) }

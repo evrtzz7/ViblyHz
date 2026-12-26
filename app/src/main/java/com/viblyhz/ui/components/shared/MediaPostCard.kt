@@ -34,7 +34,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -63,7 +63,7 @@ fun MediaPostCard(
     compact: Boolean = false,
 ) {
     var textExpanded by rememberSaveable(post.id) { mutableStateOf(false) }
-    var textOverviblyhzs by rememberSaveable(post.id) { mutableStateOf(false) }
+    var textOverflows by rememberSaveable(post.id) { mutableStateOf(false) }
     val primaryColor = MaterialTheme.colorScheme.primary
     val onSurfaceColor = MaterialTheme.colorScheme.onSurface
     val uriHandler = LocalUriHandler.current
@@ -109,7 +109,7 @@ fun MediaPostCard(
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.SemiBold,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 if (post.publishedTimeText.isNotBlank()) {
                     Text(
@@ -133,13 +133,13 @@ fun MediaPostCard(
                                 textExpanded -> Int.MAX_VALUE
                                 else -> FULL_TEXT_LINES
                             },
-                        overviblyhz = TextOverviblyhz.Ellipsis,
-                        onTextLayout = { textOverviblyhzs = it.hasVisualOverviblyhz },
+                        overflow = TextOverflow.Ellipsis,
+                        onTextLayout = { textOverflows = it.hasVisualOverflow },
                     )
                 }
                 // A shelf card sits in a horizontal row, where a selection drag would fight the scroll.
                 if (compact) postText() else SelectionContainer { postText() }
-                if (!compact && !textExpanded && textOverviblyhzs) {
+                if (!compact && !textExpanded && textOverflows) {
                     TextButton(onClick = { textExpanded = true }) {
                         Text(stringResource(R.string.read_more))
                     }

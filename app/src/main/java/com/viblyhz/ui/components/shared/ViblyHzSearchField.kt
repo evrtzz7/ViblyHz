@@ -38,7 +38,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
@@ -57,7 +57,7 @@ import androidx.compose.ui.platform.PlatformTextInputInterceptor
 import androidx.compose.ui.platform.PlatformTextInputMethodRequest
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.core.content.getSystemService
 import com.viblyhz.R
@@ -120,7 +120,7 @@ fun ViblyHzSearchField(
                         style = MaterialTheme.typography.bodyLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         maxLines = 1,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                 }
                 PrivateKeyboard(enabled = privateKeyboard) {
@@ -213,10 +213,10 @@ fun ViblyHzSearchField(
     val echoes = remember { QueryEchoFilter() }
     val currentOnQueryChange by rememberUpdatedState(onQueryChange)
 
-    // drop(1) discards snapshotViblyHz's replay of the text the field was seeded with, so the caller
+    // drop(1) discards snapshotFlow's replay of the text the field was seeded with, so the caller
     // only ever hears about real edits and no surface re-fires its query work on first composition.
     LaunchedEffect(state) {
-        snapshotViblyHz { state.text.toString() }
+        snapshotFlow { state.text.toString() }
             .drop(1)
             .collect {
                 echoes.sent(it)

@@ -30,7 +30,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -107,7 +107,7 @@ internal fun BoxScope.VideoStageOverlays(session: VideoPlayerStageSession) {
         var elapsed by remember(video.id) { mutableStateOf(false) }
         val visible = !elapsed && !screenState.showControls
         LaunchedEffect(video.id) {
-            snapshotViblyHz { !screenState.showControls }.first { it }
+            snapshotFlow { !screenState.showControls }.first { it }
             delay(label.durationMs)
             elapsed = true
         }

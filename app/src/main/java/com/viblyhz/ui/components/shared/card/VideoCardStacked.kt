@@ -14,7 +14,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.layout.Layout
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.data.model.Video
@@ -143,7 +143,7 @@ private fun StackedCardText(
             style = if (dense) MaterialTheme.typography.cardTitleSmall else MaterialTheme.typography.cardTitle,
             color = MaterialTheme.colorScheme.onSurface,
             maxLines = 2,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
 
         Text(
@@ -162,7 +162,7 @@ private fun StackedCardText(
                     MaterialTheme.colorScheme.onSurfaceVariant
                 },
             maxLines = if (dense) 1 else 2,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
 
         MembersOnlyLabel(video)

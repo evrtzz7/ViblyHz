@@ -20,7 +20,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
 private val TilePadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
@@ -62,7 +62,7 @@ internal fun DownloadChoiceTile(
                     text = title,
                     style = MaterialTheme.typography.titleSmall,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f, fill = false),
                 )
                 if (badge != null) {
@@ -79,7 +79,7 @@ internal fun DownloadChoiceTile(
                     text = detail,
                     style = MaterialTheme.typography.labelSmall,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }

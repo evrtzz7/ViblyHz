@@ -93,7 +93,7 @@ class AppUpdateInstaller
         }
 
         fun state(version: String): Flow<UpdateDownload> =
-            WorkManager.getInstance(context).getWorkInfosForUniqueWorkViblyHz(WORK_NAME).map { infos ->
+            WorkManager.getInstance(context).getWorkInfosForUniqueWorkFlow(WORK_NAME).map { infos ->
                 val info = infos.lastOrNull { tagFor(version) in it.tags }
                 val ready = UpdateFiles.apkFile(context, version).exists()
                 when (info?.state) {

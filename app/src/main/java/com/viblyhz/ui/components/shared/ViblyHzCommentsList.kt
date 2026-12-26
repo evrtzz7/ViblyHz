@@ -25,7 +25,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -63,7 +63,7 @@ fun ViblyHzCommentsList(
     val latestOnLoadMore by rememberUpdatedState(onLoadMore)
     val currentFilter by rememberUpdatedState(selectedFilter)
     LaunchedEffect(listState) {
-        snapshotViblyHz { currentFilter }.drop(1).collect { listState.scrollToItem(0) }
+        snapshotFlow { currentFilter }.drop(1).collect { listState.scrollToItem(0) }
     }
     val timed = selectedFilter == CommentSortFilter.TIMED
     // Saved comments are read from this device whole, so what the section is still fetching is not about them.

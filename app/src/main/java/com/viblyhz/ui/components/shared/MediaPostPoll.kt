@@ -17,7 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.data.images.PostImage
@@ -71,7 +71,7 @@ private fun TextPollChoice(choice: PollChoice) {
                 style = MaterialTheme.typography.bodyMedium,
                 modifier = Modifier.weight(1f, fill = false),
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             choice.voteCountText?.takeIf { it.isNotBlank() }?.let { votes ->
                 Spacer(Modifier.width(12.dp))
@@ -106,7 +106,7 @@ private fun ImagePollChoice(
                 text = choice.text,
                 style = MaterialTheme.typography.labelLarge,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             choice.voteCountText?.takeIf { it.isNotBlank() }?.let { VoteCount(it) }
             ChoiceRatio(choice)

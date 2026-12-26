@@ -70,7 +70,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextDecoration
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -172,7 +172,7 @@ fun ArtistHero(
                 style = MaterialTheme.typography.displaySmallEmphasized,
                 color = MaterialTheme.colorScheme.onSurface,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier =
                     Modifier
                         .align(Alignment.BottomStart)
@@ -227,7 +227,7 @@ fun ArtistHero(
                 Text(
                     text = stringResource(if (artist.isSubscribed) R.string.subscribed else R.string.subscribe),
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
 
@@ -338,7 +338,7 @@ fun ArtistBio(
         style = MaterialTheme.typography.bodyMedium,
         color = MaterialTheme.colorScheme.onSurfaceVariant,
         maxLines = if (isExpanded) Int.MAX_VALUE else COLLAPSED_BIO_LINES,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
         modifier =
             modifier
                 .fillMaxWidth()

@@ -23,7 +23,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 import com.viblyhz.data.model.PlaylistInfo
 import com.viblyhz.ui.components.shared.CollectionEditDialog
@@ -120,7 +120,7 @@ internal fun MergePlaylistsDialog(
             text = stringResource(R.string.playlists_merge_order, playlists.joinToString { it.name }),
             style = MaterialTheme.typography.bodyMedium,
             maxLines = ORDER_MAX_LINES,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
         Row(
             verticalAlignment = Alignment.CenterVertically,

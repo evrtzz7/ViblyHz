@@ -107,7 +107,7 @@ class HomeFeedAssemblyTest {
 
             val result = lanes(subs = listOf(blocked, allowed), exclusions = FeedExclusions(blockedChannelIds = setOf("bad")))
 
-            assertThat((result.pinnedFresh + result.overviblyhzFresh).map { it.id }).containsExactly("allowed")
+            assertThat((result.pinnedFresh + result.overflowFresh).map { it.id }).containsExactly("allowed")
         }
 
     @Test
@@ -124,7 +124,7 @@ class HomeFeedAssemblyTest {
                 )
             val mix = assembleHomeFeed(result, onScreenIds = emptySet(), subCount = 2, totalInteractions = 100)
 
-            assertThat((result.pinnedFresh + result.overviblyhzFresh).map { it.id }).containsExactly("kept")
+            assertThat((result.pinnedFresh + result.overflowFresh).map { it.id }).containsExactly("kept")
             assertThat(result.subsByRecency.map { it.id }).doesNotContain("hidden")
             assertThat(mix.subsBacklog.map { it.id }).doesNotContain("hidden")
         }
@@ -210,7 +210,7 @@ class HomeFeedAssemblyTest {
                         ),
                 )
 
-            assertThat((result.pinnedFresh + result.overviblyhzFresh).map { it.id })
+            assertThat((result.pinnedFresh + result.overflowFresh).map { it.id })
                 .containsExactly("rss-fresh")
         }
 
@@ -228,7 +228,7 @@ class HomeFeedAssemblyTest {
                         ),
                 )
 
-            val fresh = (result.pinnedFresh + result.overviblyhzFresh).map { it.id }
+            val fresh = (result.pinnedFresh + result.overflowFresh).map { it.id }
             assertThat(fresh).containsExactly("a1", "b1").inOrder()
         }
 
@@ -239,18 +239,18 @@ class HomeFeedAssemblyTest {
 
             val result = lanes(rss = uploads, freshSlots = 2)
 
-            assertThat(result.pinnedFresh + result.overviblyhzFresh).hasSize(2)
+            assertThat(result.pinnedFresh + result.overflowFresh).hasSize(2)
         }
 
     @Test
-    fun `only the first two fresh items are pinned and the rest overviblyhz`() =
+    fun `only the first two fresh items are pinned and the rest overflow`() =
         runTest {
             val uploads = (1..4).map { video("f$it", channelId = "ch$it", ageMs = it * hour) }
 
             val result = lanes(rss = uploads, freshSlots = 4)
 
             assertThat(result.pinnedFresh.map { it.id }).containsExactly("f1", "f2").inOrder()
-            assertThat(result.overviblyhzFresh.map { it.id }).containsExactly("f3", "f4").inOrder()
+            assertThat(result.overflowFresh.map { it.id }).containsExactly("f3", "f4").inOrder()
         }
 
     @Test
@@ -260,7 +260,7 @@ class HomeFeedAssemblyTest {
 
             val result = lanes(subs = listOf(fresh, video("older", channelId = "c2")))
 
-            assertThat((result.pinnedFresh + result.overviblyhzFresh).map { it.id }).contains("dup")
+            assertThat((result.pinnedFresh + result.overflowFresh).map { it.id }).contains("dup")
             assertThat(result.bestSubs.map { it.id }).doesNotContain("dup")
         }
 

@@ -25,7 +25,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
@@ -107,7 +107,7 @@ class WidgetContentSync
                     if (placed) {
                         merge(source.changes(), requests.filter { it == source.key }.map { }).onStart { emit(Unit) }
                     } else {
-                        emptyViblyHz()
+                        emptyFlow()
                     }
                 }.debounce(SETTLE_MS)
                 .collect { renderIfChanged(source) }

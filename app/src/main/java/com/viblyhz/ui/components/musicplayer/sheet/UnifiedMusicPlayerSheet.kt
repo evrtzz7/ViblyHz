@@ -26,7 +26,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -234,7 +234,7 @@ internal fun UnifiedMusicPlayerSheet(
                 onCloseDownward = {
                     state.dismiss()
                     scope.launch {
-                        snapshotViblyHz { state.dismissSettled }.first { it }
+                        snapshotFlow { state.dismissSettled }.first { it }
                         onDismissState.value()
                     }
                 },

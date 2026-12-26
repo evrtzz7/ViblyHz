@@ -15,7 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 import com.viblyhz.data.backup.ImportMiss
 import com.viblyhz.data.backup.ImportReport
@@ -68,7 +68,7 @@ private fun MissRow(
     onSearch: ((ImportMiss) -> Unit)?,
 ) {
     ListItem(
-        headlineContent = { Text(miss.title, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis) },
+        headlineContent = { Text(miss.title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
         supportingContent = {
             Text(
                 if (miss.artist.isBlank()) {
@@ -81,7 +81,7 @@ private fun MissRow(
                     )
                 },
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         },
         trailingContent =

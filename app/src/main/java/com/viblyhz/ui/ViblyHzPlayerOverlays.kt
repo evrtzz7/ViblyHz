@@ -15,7 +15,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -359,7 +359,7 @@ internal fun ViblyHzPlayerOverlays(
         LaunchedEffect(barHandoffId) {
             if (barHandoffId == null) return@LaunchedEffect
             withTimeoutOrNull(BAR_HANDOFF_TIMEOUT_MS) {
-                snapshotViblyHz { playerSheetState.openOrigin != null }.first { it }
+                snapshotFlow { playerSheetState.openOrigin != null }.first { it }
                 repeat(BAR_HANDOFF_FRAMES) { withFrameNanos { } }
             }
             barHandoffId = null

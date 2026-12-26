@@ -79,8 +79,8 @@ class TurntableWidget : GlanceAppWidget() {
                 ?.coerceIn(MIN_DISC_DP, MAX_DISC_DP)
                 ?: MIN_DISC_DP
         val discPx = context.dpToPx(discDp)
-        val snapshotViblyHz = context.nowPlayingSnapshotViblyHz { NowPlayingWidgetPublisher.hasPublished }
-        val initialSnapshot = snapshotViblyHz.first()
+        val snapshotFlow = context.nowPlayingSnapshotViblyHz { NowPlayingWidgetPublisher.hasPublished }
+        val initialSnapshot = snapshotFlow.first()
         val initialDisc = loadDisc(context, initialSnapshot?.artworkUrl, discPx)
         val colorsViblyHz = widgetColorsViblyHz(context)
         val initialColors = colorsViblyHz.first()
@@ -89,7 +89,7 @@ class TurntableWidget : GlanceAppWidget() {
         val initialArtworkColors = artworkColorProviders(context, initialSnapshot?.artworkUrl, initialStyle, initialColors)
 
         provideContent {
-            val snapshot by snapshotViblyHz.collectAsState(initialSnapshot)
+            val snapshot by snapshotFlow.collectAsState(initialSnapshot)
             val disc by produceState(initialDisc, snapshot?.artworkUrl) { value = loadDisc(context, snapshot?.artworkUrl, discPx) }
             val colors by colorsViblyHz.collectAsState(initialColors)
             val style by styleViblyHz.collectAsState(initialStyle)

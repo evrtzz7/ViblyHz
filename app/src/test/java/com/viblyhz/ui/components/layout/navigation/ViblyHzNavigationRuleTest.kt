@@ -46,23 +46,23 @@ class ViblyHzNavigationRuleTest {
     @Test
     fun `every tab shows when there is room`() {
         val tabs = ViblyHzTab.entries.take(5)
-        assertThat(splitTabsForOverviblyhz(tabs, 5)).isEqualTo(tabs to emptyList<ViblyHzTab>())
+        assertThat(splitTabsForOverflow(tabs, 5)).isEqualTo(tabs to emptyList<ViblyHzTab>())
     }
 
     @Test
     fun `the last slot becomes More when the tabs do not fit`() {
         val tabs = ViblyHzTab.entries.take(7)
-        val (shown, overviblyhz) = splitTabsForOverviblyhz(tabs, 5)
+        val (shown, overflow) = splitTabsForOverflow(tabs, 5)
         assertThat(shown).containsExactlyElementsIn(tabs.take(4)).inOrder()
-        assertThat(overviblyhz).containsExactlyElementsIn(tabs.drop(4)).inOrder()
+        assertThat(overflow).containsExactlyElementsIn(tabs.drop(4)).inOrder()
     }
 
     @Test
     fun `a rail with room for one item shows only More`() {
         val tabs = ViblyHzTab.entries.take(5)
-        val (shown, overviblyhz) = splitTabsForOverviblyhz(tabs, 1)
+        val (shown, overflow) = splitTabsForOverflow(tabs, 1)
         assertThat(shown).isEmpty()
-        assertThat(overviblyhz).isEqualTo(tabs)
+        assertThat(overflow).isEqualTo(tabs)
     }
 
     @Test

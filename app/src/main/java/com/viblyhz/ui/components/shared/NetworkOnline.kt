@@ -6,7 +6,7 @@ import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -35,7 +35,7 @@ fun BackOnlineEffect(onBackOnline: () -> Unit) {
     val online = LocalNetworkOnline.current
     val action by rememberUpdatedState(onBackOnline)
     LaunchedEffect(online) {
-        snapshotViblyHz { online.value }.backOnlineEdges().collect { action() }
+        snapshotFlow { online.value }.backOnlineEdges().collect { action() }
     }
 }
 
@@ -69,7 +69,7 @@ fun RetryWhenReachable(
     val retry by rememberUpdatedState(onRetry)
     LaunchedEffect(online, lifecycle, afterMs) {
         merge(
-            snapshotViblyHz { online.value }.backOnlineEdges(),
+            snapshotFlow { online.value }.backOnlineEdges(),
             lifecycle.currentStateFlow.map { it.isAtLeast(Lifecycle.State.STARTED) }.backOnlineEdges(),
             flow {
                 if (afterMs != null) {

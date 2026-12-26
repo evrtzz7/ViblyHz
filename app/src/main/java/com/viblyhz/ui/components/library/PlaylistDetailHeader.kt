@@ -63,7 +63,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
@@ -223,7 +223,7 @@ private fun ColumnScope.PlaylistTitleBlock(state: PlaylistHeaderState) {
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             maxLines = if (expanded) Int.MAX_VALUE else DESCRIPTION_COLLAPSED_LINES,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.clip(MaterialTheme.shapes.small).clickable { expanded = !expanded },
         )
     }
@@ -327,13 +327,13 @@ private fun PlaylistSecondaryActions(
             Icon(Icons.Outlined.Share, contentDescription = stringResource(R.string.share))
         }
         if (state.canEdit || state.canExport || state.canCopyYouTubeLink || state.isInMusicLibrary != null) {
-            PlaylistOverviblyhzMenu(state, actions)
+            PlaylistOverflowMenu(state, actions)
         }
     }
 }
 
 @Composable
-private fun PlaylistOverviblyhzMenu(
+private fun PlaylistOverflowMenu(
     state: PlaylistHeaderState,
     actions: PlaylistHeaderActions,
 ) {

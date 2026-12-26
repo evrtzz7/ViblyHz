@@ -40,7 +40,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -57,7 +57,7 @@ import com.viblyhz.innertube.models.SongItem
 import com.viblyhz.innertube.models.YTItem
 import com.viblyhz.ui.components.layout.viblyhzBottomContentPadding
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBar
-import com.viblyhz.ui.components.music.item.MusicCardOverviblyhzButton
+import com.viblyhz.ui.components.music.item.MusicCardOverflowButton
 import com.viblyhz.ui.components.music.item.MusicCollectionCard
 import com.viblyhz.ui.components.music.item.MusicTrackItem
 import com.viblyhz.ui.components.music.sheet.LocalMusicMenus
@@ -103,7 +103,7 @@ fun ArtistItemsScreen(
     }
 
     LaunchedEffect(lazyListState) {
-        snapshotViblyHz {
+        snapshotFlow {
             lazyListState.layoutInfo.visibleItemsInfo
                 .lastOrNull()
                 ?.index
@@ -111,7 +111,7 @@ fun ArtistItemsScreen(
     }
 
     LaunchedEffect(lazyGridState) {
-        snapshotViblyHz {
+        snapshotFlow {
             lazyGridState.layoutInfo.visibleItemsInfo
                 .lastOrNull()
                 ?.index
@@ -186,7 +186,7 @@ fun ArtistItemsScreen(
                                 shape = if (item is ArtistItem) artistShape else MaterialTheme.shapes.large,
                                 horizontalAlignment = if (item is ArtistItem) Alignment.CenterHorizontally else Alignment.Start,
                                 onLongClick = onAction,
-                                trailingContent = onAction?.let { action -> { MusicCardOverviblyhzButton(onClick = action) } },
+                                trailingContent = onAction?.let { action -> { MusicCardOverflowButton(onClick = action) } },
                                 onClick = {
                                     when (item) {
                                         is AlbumItem -> onAlbumClick(item.id)
@@ -223,7 +223,7 @@ private fun ArtistSongsActions(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.padding(start = 4.dp, bottom = 12.dp),
         )
-        ButtonGroup(overviblyhzIndicator = {}, modifier = Modifier.fillMaxWidth()) {
+        ButtonGroup(overflowIndicator = {}, modifier = Modifier.fillMaxWidth()) {
             customItem({
                 val interaction = remember { MutableInteractionSource() }
                 Button(

@@ -25,7 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -54,13 +54,13 @@ internal fun FactoidCard(
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = factoid.label,
                 style = MaterialTheme.typography.labelSmall,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
@@ -90,7 +90,7 @@ internal fun DescriptionBody(
             }
         }
     var expanded by rememberSaveable(key) { mutableStateOf(false) }
-    var textOverviblyhzed by remember(key) { mutableStateOf(false) }
+    var textOverflowed by remember(key) { mutableStateOf(false) }
     val collapsedCount = blocks.indexOfFirst { it is DescriptionBlock.Text } + 1
     val shown = if (expanded || collapsedCount == 0) blocks else blocks.take(collapsedCount)
 
@@ -113,7 +113,7 @@ internal fun DescriptionBody(
                             color = tint.onContainer,
                             highlightColor = highlightColor,
                             maxLines = if (expanded) Int.MAX_VALUE else COLLAPSED_BODY_LINES,
-                            onOverviblyhz = { textOverviblyhzed = true },
+                            onOverflow = { textOverflowed = true },
                         )
                     }
 
@@ -123,7 +123,7 @@ internal fun DescriptionBody(
                 }
             }
 
-            if (textOverviblyhzed || shown.size < blocks.size) {
+            if (textOverflowed || shown.size < blocks.size) {
                 OutlinedButton(
                     onClick = { expanded = !expanded },
                     shapes = ButtonDefaults.shapes(),
@@ -152,7 +152,7 @@ private fun DescriptionTextBlock(
     color: Color,
     highlightColor: Color,
     maxLines: Int,
-    onOverviblyhz: () -> Unit,
+    onOverflow: () -> Unit,
 ) {
     var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
     ViblyHzSelectionContainer {
@@ -162,10 +162,10 @@ private fun DescriptionTextBlock(
             style =
                 MaterialTheme.typography.bodyLarge.copy(color = color),
             maxLines = maxLines,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             onTextLayout = { result ->
                 layout = result
-                if (result.hasVisualOverviblyhz) onOverviblyhz()
+                if (result.hasVisualOverflow) onOverflow()
             },
             modifier =
                 Modifier
@@ -226,7 +226,7 @@ internal fun ChannelCard(
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                     if (channel.subscribersText.isNotBlank()) {
                         Text(
@@ -268,7 +268,7 @@ internal fun ChannelCard(
                                     text = link.title,
                                     style = MaterialTheme.typography.labelLarge,
                                     maxLines = 1,
-                                    overviblyhz = TextOverviblyhz.Ellipsis,
+                                    overflow = TextOverflow.Ellipsis,
                                 )
                             }
                         }

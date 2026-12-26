@@ -2,7 +2,7 @@ package com.viblyhz.ui.screens.player.effects
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import com.viblyhz.ui.screens.player.state.PlayerScreenState
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
@@ -31,7 +31,7 @@ internal fun PlayerZoomEffects(
     }
 
     LaunchedEffect(screenState) {
-        snapshotViblyHz { screenState.zoomIndicatorSequence }
+        snapshotFlow { screenState.zoomIndicatorSequence }
             .collectLatest {
                 if (!screenState.showZoomIndicator) return@collectLatest
                 delay(if (screenState.zoomScale > 1.02f || screenState.zoomIndicatorLabel != null) 900 else 600)

@@ -32,7 +32,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarDefaults
 import com.viblyhz.ui.components.shared.dpadDownTo
@@ -74,7 +74,7 @@ fun MusicHeroTopBar(
                     text = title,
                     style = ViblyHzTopBarDefaults.titleStyle,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         },

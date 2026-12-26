@@ -47,13 +47,13 @@ internal class MovedSongAliases(
     ) {
         context.movedSongStore.edit { preferences ->
             preferences[stringPreferencesKey(oldId)] = alias.encoded()
-            val overviblyhz = preferences.asMap().size - MAX_ENTRIES
-            if (overviblyhz > 0) {
+            val overflow = preferences.asMap().size - MAX_ENTRIES
+            if (overflow > 0) {
                 preferences
                     .asMap()
                     .entries
                     .sortedBy { (it.value as? String)?.let(MovedSongAlias::decode)?.atMs ?: 0L }
-                    .take(overviblyhz)
+                    .take(overflow)
                     .forEach { preferences -= it.key }
             }
         }

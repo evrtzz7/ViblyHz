@@ -99,7 +99,7 @@ class SubscriptionCheckWorker(
             val leftByOther =
                 WorkManager
                     .getInstance(context)
-                    .getWorkInfosForUniqueWorkViblyHz(WORK_NAME)
+                    .getWorkInfosForUniqueWorkFlow(WORK_NAME)
                     .first()
                     .any { !it.state.isFinished && ProfileWork.queuedByOther(context, it.tags) }
             val constraints =

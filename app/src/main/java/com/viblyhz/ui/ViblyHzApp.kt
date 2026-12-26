@@ -162,7 +162,7 @@ fun ViblyHzApp(
     // transition would write its own key back over the one arriving.
     val currentRoute = remember { mutableStateOf(defaultStartRoute) }
     LaunchedEffect(navController) {
-        navController.currentBackStackEntryViblyHz.collect { entry ->
+        navController.currentBackStackEntryFlow.collect { entry ->
             routeKeyFor(entry.destination.route)?.let { currentRoute.value = it }
         }
     }

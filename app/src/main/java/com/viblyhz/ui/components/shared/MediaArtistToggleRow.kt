@@ -18,7 +18,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 
 /** An artist with a portrait and an add/added toggle, for picking artists from a list. */
@@ -55,6 +55,6 @@ fun MediaArtistToggleRow(
             }
         },
     ) {
-        Text(name, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+        Text(name, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }

@@ -32,7 +32,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.local.MusicButtonStyle
@@ -113,7 +113,7 @@ internal fun PlayerTrackHeader(
                     color = if (accentTitle) colorScheme.primary else colorScheme.onSurface,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.trackTextMarquee(animateTrackText),
                 )
             }
@@ -129,7 +129,7 @@ internal fun PlayerTrackHeader(
                     color = colorScheme.onSurfaceVariant,
                     fontWeight = FontWeight.Normal,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.clickable(onClick = onArtistClick).trackTextMarquee(animateTrackText),
                 )
             }

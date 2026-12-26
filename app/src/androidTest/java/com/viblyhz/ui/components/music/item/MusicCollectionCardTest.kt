@@ -31,7 +31,7 @@ import org.junit.Test
 
 /**
  * MusicCollectionCard replaced five grid cards plus every raw GridItem call. The variants that
- * used to be separate composables — circular artists, 16:9 videos, an overviblyhz affordance — must
+ * used to be separate composables — circular artists, 16:9 videos, an overflow affordance — must
  * all be reachable through its parameters.
  */
 class MusicCollectionCardTest {
@@ -96,14 +96,14 @@ class MusicCollectionCardTest {
     }
 
     @Test
-    fun theTrailingSlotCarriesTheOverviblyhzAffordance() {
+    fun theTrailingSlotCarriesTheOverflowAffordance() {
         var menuClicks = 0
         composeRule.setContent {
             MaterialTheme {
                 MusicCollectionCard(
                     title = "Album",
                     onClick = {},
-                    trailingContent = { MusicCardOverviblyhzButton(onClick = { menuClicks++ }) },
+                    trailingContent = { MusicCardOverflowButton(onClick = { menuClicks++ }) },
                 )
             }
         }
@@ -166,7 +166,7 @@ class MusicCollectionCardTest {
                 MusicCollectionCard(
                     title = "Album",
                     onClick = { cardClicks++ },
-                    trailingContent = { MusicCardOverviblyhzButton(onClick = {}) },
+                    trailingContent = { MusicCardOverflowButton(onClick = {}) },
                 )
             }
         }

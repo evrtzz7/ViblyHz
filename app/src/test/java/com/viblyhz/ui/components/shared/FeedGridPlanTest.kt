@@ -83,7 +83,7 @@ class FeedGridPlanTest {
     }
 
     @Test
-    fun `the tail does not reviblyhz while more pages may arrive`() {
+    fun `the tail does not reflow while more pages may arrive`() {
         assertThat(plan(1200.dp, itemCount = 7, includeLastRun = false).partialRows).isEmpty()
     }
 

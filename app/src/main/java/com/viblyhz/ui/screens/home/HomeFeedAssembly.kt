@@ -49,7 +49,7 @@ internal fun List<Video>.enrichAvatars(subAvatarMap: Map<String, String>): List<
 
 internal data class HomeFeedLanes(
     val pinnedFresh: List<Video>,
-    val overviblyhzFresh: List<Video>,
+    val overflowFresh: List<Video>,
     val shownFresh: List<Video>,
     val bestSubs: List<Video>,
     val bestDiscovery: List<Video>,
@@ -71,7 +71,7 @@ internal data class HomeFeedLanes(
 ) {
     val freshCandidates: Sequence<Video>
         get() =
-            pinnedFresh.asSequence() + overviblyhzFresh.asSequence() + bestSubs.asSequence() + shownFresh.asSequence() +
+            pinnedFresh.asSequence() + overflowFresh.asSequence() + bestSubs.asSequence() + shownFresh.asSequence() +
                 bestRelated.asSequence() + bestDiscovery.asSequence() + bestMemory.asSequence() + bestNeighbours.asSequence()
 }
 
@@ -212,7 +212,7 @@ internal suspend fun buildHomeFeedLanes(
         // Only a couple of fresh subs are pinned to the very top; the rest ride the SUBS lane so
         // the first screen is a real source MIX instead of a wall of subscriptions.
         pinnedFresh = unshownFresh.take(FRESH_SUBS_PIN_TOP),
-        overviblyhzFresh = unshownFresh.drop(FRESH_SUBS_PIN_TOP),
+        overflowFresh = unshownFresh.drop(FRESH_SUBS_PIN_TOP),
         shownFresh = shownFresh,
         bestSubs = bestSubs,
         bestDiscovery =
@@ -315,7 +315,7 @@ internal fun assembleHomeFeed(
             lanes =
                 mapOf(
                     FeedSource.SUBS to
-                        lanes.overviblyhzFresh + lanes.bestSubs.take(SHOWN_FRESH_AFTER_SUBS) + lanes.shownFresh +
+                        lanes.overflowFresh + lanes.bestSubs.take(SHOWN_FRESH_AFTER_SUBS) + lanes.shownFresh +
                         lanes.bestSubs.drop(SHOWN_FRESH_AFTER_SUBS),
                     FeedSource.RELATED to lanes.bestRelated,
                     FeedSource.DISCOVERY to lanes.bestDiscovery,

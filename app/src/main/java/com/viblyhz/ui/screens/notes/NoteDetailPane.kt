@@ -46,7 +46,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.notes.Note
@@ -206,14 +206,14 @@ private fun ChannelHero(note: Note) {
                 text = subject?.title ?: stringResource(R.string.note_channel_note),
                 style = MaterialTheme.typography.titleLarge,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = subject?.channelHandle?.takeIf { it.isNotBlank() } ?: note.targetId,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             subject?.subscriberCountText?.takeIf { it.isNotBlank() }?.let { subscribers ->
                 Text(text = subscribers, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)

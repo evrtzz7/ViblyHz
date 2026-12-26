@@ -4,7 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import com.viblyhz.innertube.models.response.VideoChapter
@@ -29,7 +29,7 @@ internal fun ChapterTickEffect(
     val haptics = LocalHapticFeedback.current
     val position by rememberUpdatedState(positionProvider)
     LaunchedEffect(chapters) {
-        snapshotViblyHz { chapterIndexAt(position(), chapters) }
+        snapshotFlow { chapterIndexAt(position(), chapters) }
             .distinctUntilChanged()
             .drop(1)
             .collect { haptics.performHapticFeedback(HapticFeedbackType.SegmentTick) }

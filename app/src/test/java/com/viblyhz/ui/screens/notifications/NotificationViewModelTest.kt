@@ -14,7 +14,7 @@ import io.mockk.every
 import io.mockk.mockk
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
@@ -38,7 +38,7 @@ class NotificationViewModelTest {
         every { repository.allNotifications } returns flowOf(listOf(unread, read))
         every { repository.unreadCount } returns flowOf(1)
         coEvery { feed.planAllRefresh(force = false) } returns plan
-        every { feed.refresh(plan) } returns emptyViblyHz()
+        every { feed.refresh(plan) } returns emptyFlow()
     }
 
     @After

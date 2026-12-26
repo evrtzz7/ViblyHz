@@ -32,7 +32,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -91,7 +91,7 @@ fun FastScrollbar(
 
     if (dragging && tickKey != null) {
         LaunchedEffect(Unit) {
-            snapshotViblyHz { tickKey() }
+            snapshotFlow { tickKey() }
                 .distinctUntilChanged()
                 .drop(1)
                 .collect { haptics.performHapticFeedback(HapticFeedbackType.SegmentTick) }

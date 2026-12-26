@@ -175,13 +175,13 @@ internal fun spreadAcrossSearches(
     if (searches < 2) return videos.take(limit)
     val share = (limit + searches - 1) / searches
     val placed = HashMap<String, Int>()
-    val (even, overviblyhz) =
+    val (even, overflow) =
         videos.partition { video ->
             val query = queryOf(video.id) ?: return@partition true
             val count = placed.getOrDefault(query, 0)
             (count < share).also { within -> if (within) placed[query] = count + 1 }
         }
-    return (even + overviblyhz).take(limit)
+    return (even + overflow).take(limit)
 }
 
 internal fun Video.withChannelMetadataFrom(enriched: Video): Video {

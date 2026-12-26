@@ -26,7 +26,7 @@ import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -114,7 +114,7 @@ internal fun FloatingNavItem(
                         },
                     maxLines = 1,
                     softWrap = false,
-                    overviblyhz = if (names == FloatingNavNames.BELOW) TextOverviblyhz.Ellipsis else TextOverviblyhz.Clip,
+                    overflow = if (names == FloatingNavNames.BELOW) TextOverflow.Ellipsis else TextOverflow.Clip,
                 )
             }
         },

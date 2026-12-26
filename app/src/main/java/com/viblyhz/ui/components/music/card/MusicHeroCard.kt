@@ -29,7 +29,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.ui.components.music.common.MusicNowPlayingOverlay
@@ -38,7 +38,7 @@ import com.viblyhz.ui.components.shared.DownloadedBadge
 import com.viblyhz.ui.components.shared.focusLift
 import com.viblyhz.ui.components.shared.onMenuKey
 import com.viblyhz.ui.components.shared.titleMarquee
-import com.viblyhz.ui.components.shared.titleMarqueeOverviblyhz
+import com.viblyhz.ui.components.shared.titleMarqueeOverflow
 
 val MusicHeroCaptionHeight = 60.dp
 
@@ -127,7 +127,7 @@ fun MusicHeroCard(
                 style = MaterialTheme.typography.titleMediumEmphasized,
                 color = if (isPlaying) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
                 maxLines = 1,
-                overviblyhz = titleMarqueeOverviblyhz(),
+                overflow = titleMarqueeOverflow(),
                 modifier = Modifier.titleMarquee(),
             )
             if (!subtitle.isNullOrBlank()) {
@@ -136,7 +136,7 @@ fun MusicHeroCard(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
         }

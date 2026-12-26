@@ -21,7 +21,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
@@ -54,7 +54,7 @@ class PlaylistDownloadFollower
             scope.launch {
                 preferences.autoDownloadPlaylistAdditions
                     // Distinct before the debounce: a batch that starts and ends inside it still has to be forgotten.
-                    .flatMapLatest { on -> if (on) snapshots().distinctUntilChanged().debounce(SETTLE_MS) else emptyViblyHz() }
+                    .flatMapLatest { on -> if (on) snapshots().distinctUntilChanged().debounce(SETTLE_MS) else emptyFlow() }
                     .collect(::queueAdditions)
             }
         }
@@ -67,7 +67,7 @@ class PlaylistDownloadFollower
                 .distinctUntilChanged()
                 .flatMapLatest { followed ->
                     if (followed.isEmpty()) {
-                        emptyViblyHz()
+                        emptyFlow()
                     } else {
                         val ids = followed.mapTo(HashSet()) { it.playlistId }
                         combine(listings(ids), running(ids)) { listed, running -> Snapshot(followed, listed, running) }

@@ -26,7 +26,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -200,7 +200,7 @@ private fun FaceRow(
         items.forEachIndexed { index, item ->
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.widthIn(max = SmallPortrait * 1.6f)) {
                 ViblyHzMorphingPortrait(item.imageUrl, item.name, SmallPortrait, tint.accent, tint.container, delayIndex = index + 2)
-                Text(item.name, style = MaterialTheme.typography.labelSmall, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+                Text(item.name, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }
@@ -319,7 +319,7 @@ private fun NewToYou(
         (channels + artists).take(NEW_FACES).forEachIndexed { index, item ->
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.widthIn(max = SmallPortrait * 1.6f)) {
                 ViblyHzMorphingPortrait(item.imageUrl, item.name, SmallPortrait, tint.accent, tint.container, delayIndex = index)
-                Text(item.name, style = MaterialTheme.typography.labelSmall, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis)
+                Text(item.name, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }
@@ -388,7 +388,7 @@ private fun ArtworkList(
                             text = item.name.ifBlank { stringResource(R.string.recap_unnamed_item) },
                             style = MaterialTheme.typography.titleMedium,
                             maxLines = 2,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f),
                         )
                         Text(value(item), style = MaterialTheme.typography.labelLarge)
@@ -423,7 +423,7 @@ private fun Headline(text: String) =
         fontWeight = FontWeight.Bold,
         textAlign = TextAlign.Center,
         maxLines = 3,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
     )
 
 @Composable

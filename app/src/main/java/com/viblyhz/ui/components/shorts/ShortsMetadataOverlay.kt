@@ -31,7 +31,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.ShortLinkedVideo
@@ -99,7 +99,7 @@ internal fun ShortsMetadataOverlay(
                 fontWeight = FontWeight.Bold,
                 color = PlayerScrimContent,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f, fill = false),
             )
             Spacer(modifier = Modifier.width(ChannelRowSpacing))
@@ -143,7 +143,7 @@ internal fun ShortsMetadataOverlay(
             style = MaterialTheme.typography.bodyMedium.copy(shadow = ShortsOverlayDefaults.TextShadow),
             color = PlayerScrimContent,
             maxLines = 2,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.clickable(onClick = onDescriptionClick),
         )
 
@@ -224,7 +224,7 @@ private fun ShortsLinkedVideoChip(linkedVideo: ShortLinkedVideo) {
             Text(
                 text = linkedVideo.title ?: stringResource(R.string.shorts_linked_video),
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         },
         leadingIcon = {
@@ -263,7 +263,7 @@ private fun ShortsSoundPill(
             style = MaterialTheme.typography.labelMedium.copy(shadow = ShortsOverlayDefaults.TextShadow),
             color = PlayerScrimContent,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

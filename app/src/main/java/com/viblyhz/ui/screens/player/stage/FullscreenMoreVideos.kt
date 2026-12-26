@@ -36,7 +36,7 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
@@ -97,7 +97,7 @@ internal fun BoxScope.FullscreenMoreVideos(
     BackHandler(enabled = isOpen, onBack = ::close)
 
     LaunchedEffect(Unit) {
-        snapshotViblyHz { screenState.moreVideosDragY }.collect { pulled ->
+        snapshotFlow { screenState.moreVideosDragY }.collect { pulled ->
             if (screenState.activeSheet != PlayerSheet.MoreVideos) reveal.snapTo(pulled)
         }
     }

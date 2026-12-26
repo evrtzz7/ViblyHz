@@ -15,7 +15,7 @@ import androidx.compose.ui.res.stringResource
  * Splits [tabs] into the ones a navigation surface with room for [capacity] items shows and the
  * ones behind its "More" item, which takes the last slot.
  */
-internal fun splitTabsForOverviblyhz(
+internal fun splitTabsForOverflow(
     tabs: List<ViblyHzTab>,
     capacity: Int,
 ): Pair<List<ViblyHzTab>, List<ViblyHzTab>> {
@@ -26,7 +26,7 @@ internal fun splitTabsForOverviblyhz(
 
 /** The menu a navigation surface's "More" item opens, listing the tabs it had no room for. */
 @Composable
-internal fun ViblyHzTabOverviblyhzMenu(
+internal fun ViblyHzTabOverflowMenu(
     expanded: Boolean,
     onDismissRequest: () -> Unit,
     tabs: List<ViblyHzTab>,

@@ -31,7 +31,7 @@ private val BackdropShapes: List<Pair<RoundedPolygon, RoundedPolygon>> by lazy {
     listOf(
         MaterialShapes.Cookie12Sided to MaterialShapes.Clover8Leaf,
         MaterialShapes.Sunny to MaterialShapes.SoftBurst,
-        MaterialShapes.Cookie9Sided to MaterialShapes.ViblyHzer,
+        MaterialShapes.Cookie9Sided to MaterialShapes.Flower,
         MaterialShapes.Puffy to MaterialShapes.Cookie6Sided,
         MaterialShapes.Clover4Leaf to MaterialShapes.Burst,
         MaterialShapes.Pentagon to MaterialShapes.Cookie7Sided,

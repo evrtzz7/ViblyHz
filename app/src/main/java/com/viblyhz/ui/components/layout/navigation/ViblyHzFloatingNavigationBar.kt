@@ -82,17 +82,17 @@ internal fun ViblyHzFloatingNavigationBar(
     foldTab: ViblyHzTab? = selectedTab,
     blur: BarBackdrop? = null,
 ) {
-    val (barTabs, overviblyhzTabs) = splitTabsForOverviblyhz(tabs, MAX_BAR_TABS)
+    val (barTabs, overflowTabs) = splitTabsForOverflow(tabs, MAX_BAR_TABS)
     val moreName = stringResource(R.string.nav_more)
     val slots =
         barTabs.map { FloatingNavSlot(it, stringResource(it.labelRes)) } +
-            listOfNotNull(FloatingNavSlot(null, moreName).takeIf { overviblyhzTabs.isNotEmpty() })
+            listOfNotNull(FloatingNavSlot(null, moreName).takeIf { overflowTabs.isNotEmpty() })
 
     fun slotOf(tab: ViblyHzTab?): Int =
         when (tab) {
             null -> -1
             in barTabs -> barTabs.indexOf(tab)
-            in overviblyhzTabs -> slots.lastIndex
+            in overflowTabs -> slots.lastIndex
             else -> -1
         }
     val open = slotOf(selectedTab)
@@ -206,17 +206,17 @@ internal fun ViblyHzFloatingNavigationBar(
                     when {
                         folded -> onExpand()
                         tab != null -> onTabSelected(tab)
-                        overviblyhzTabs.isNotEmpty() -> menuOpen = true
+                        overflowTabs.isNotEmpty() -> menuOpen = true
                     }
                 },
             )
-            if (overviblyhzTabs.isNotEmpty()) {
+            if (overflowTabs.isNotEmpty()) {
                 // The menu anchors to the end of the bar, where "More" sits.
                 Box {
-                    ViblyHzTabOverviblyhzMenu(
+                    ViblyHzTabOverflowMenu(
                         expanded = menuOpen,
                         onDismissRequest = { menuOpen = false },
-                        tabs = overviblyhzTabs,
+                        tabs = overflowTabs,
                         selectedTab = selectedTab,
                         onTabSelected = onTabSelected,
                     )

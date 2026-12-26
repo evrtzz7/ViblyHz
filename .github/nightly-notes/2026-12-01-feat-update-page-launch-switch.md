@@ -1,2 +1,2 @@
 ## New
-- A setting to stop the update page opening when Flow starts (#2549)
+- A setting to stop the update page opening when ViblyHz starts (#2549)

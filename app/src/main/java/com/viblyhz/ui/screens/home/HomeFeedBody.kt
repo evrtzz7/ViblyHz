@@ -21,7 +21,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -107,7 +107,7 @@ internal fun HomeFeedEffects(
     // same index, so an index-only flow can never re-arm a prefetch that came back empty. Each
     // further scroll attempt toggles isScrollInProgress and gives the feed another chance.
     LaunchedEffect(gridState, videoIndexById) {
-        snapshotViblyHz {
+        snapshotFlow {
             var lastVisibleVideoIndex = -1
             gridState.layoutInfo.visibleItemsInfo.forEach { item ->
                 val index = videoIndexById[item.key as? String] ?: return@forEach
@@ -125,7 +125,7 @@ internal fun HomeFeedEffects(
     LaunchedEffect(gridState, lifecycleOwner) {
         lifecycleOwner.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             val dwell = ImpressionDwell()
-            snapshotViblyHz { gridState.layoutInfo.halfVisibleKeys() }
+            snapshotFlow { gridState.layoutInfo.halfVisibleKeys() }
                 .distinctUntilChanged()
                 .collectLatest { visible ->
                     while (true) {

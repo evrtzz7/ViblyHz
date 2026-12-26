@@ -5,7 +5,7 @@ import com.viblyhz.di.NetworkIoDispatcher
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.channels.BufferOverviblyhz
+import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.filter
@@ -42,7 +42,7 @@ class OriginalTitleRepository
         private val titleClient = client.newBuilder().callTimeout(CALL_TIMEOUT_S, TimeUnit.SECONDS).build()
         private val lookups = SharedLookups<String?>(CoroutineScope(SupervisorJob() + dispatcher), MAX_PARALLEL)
         private val answered =
-            MutableSharedFlow<String>(extraBufferCapacity = ANSWER_BUFFER, onBufferOverviblyhz = BufferOverviblyhz.DROP_OLDEST)
+            MutableSharedFlow<String>(extraBufferCapacity = ANSWER_BUFFER, onBufferOverflow = BufferOverflow.DROP_OLDEST)
 
         /** What a request already answered, for a card's first frame. */
         fun cached(videoId: String): String? = answers[videoId]?.ifEmpty { null }

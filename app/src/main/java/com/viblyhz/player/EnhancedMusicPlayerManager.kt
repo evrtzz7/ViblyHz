@@ -33,7 +33,7 @@ import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.channels.BufferOverviblyhz
+import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
@@ -204,7 +204,7 @@ object EnhancedMusicPlayerManager {
     private val _seekEvent = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
 
     // A song was taken out, or Next was pressed on the last one: the radio may be short with no song change to notice it.
-    private val _queueRanShort = MutableSharedFlow<Unit>(extraBufferCapacity = 1, onBufferOverviblyhz = BufferOverviblyhz.DROP_OLDEST)
+    private val _queueRanShort = MutableSharedFlow<Unit>(extraBufferCapacity = 1, onBufferOverflow = BufferOverflow.DROP_OLDEST)
     val queueRanShort: SharedFlow<Unit> = _queueRanShort.asSharedFlow()
     val seekEvent: SharedFlow<Unit> = _seekEvent.asSharedFlow()
 

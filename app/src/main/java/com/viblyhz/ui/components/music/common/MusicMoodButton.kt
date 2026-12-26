@@ -15,7 +15,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 
 /**
  * Which container a mood tile sits on. Tiles cycle through the three so a grid of them reads as
@@ -62,7 +62,7 @@ fun MusicMoodButton(
             text = title,
             style = MaterialTheme.typography.labelLargeEmphasized,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

@@ -42,7 +42,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -50,7 +50,7 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.viblyhz.R
@@ -182,7 +182,7 @@ internal fun MiniPlayerContent(
                             style = MaterialTheme.typography.titleSmall,
                             maxLines = 1,
                             color = MaterialTheme.colorScheme.onSurface,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                             modifier = if (animationsEnabled) Modifier.titleMarquee() else Modifier,
                         )
                     }
@@ -201,7 +201,7 @@ internal fun MiniPlayerContent(
                             style = MaterialTheme.typography.bodySmall,
                             color = artistColor,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     }
                     if (lyrics != null && elsewhere == null) {
@@ -269,7 +269,7 @@ private fun rememberRingProgress(
     val latestDuration by rememberUpdatedState(durationMillis)
     val mayGlide by rememberUpdatedState(animationsEnabled)
     LaunchedEffect(ring) {
-        snapshotViblyHz { latestFraction }.conflate().collect { target ->
+        snapshotFlow { latestFraction }.conflate().collect { target ->
             if (mayGlide && ringStepGlides(ring.value, target, latestDuration)) {
                 ring.animateTo(target, tween(RING_GLIDE_MILLIS, easing = LinearEasing))
             } else {

@@ -54,7 +54,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.viblyhz.R
@@ -128,7 +128,7 @@ internal fun RecognitionResultCard(
                 color = colors.onContainer,
                 textAlign = TextAlign.Center,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = result.artist,
@@ -136,7 +136,7 @@ internal fun RecognitionResultCard(
                 color = colors.onContainer.copy(alpha = SUBTITLE_ALPHA),
                 textAlign = TextAlign.Center,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             albumAndYear(result)?.let { details ->
                 Text(
@@ -145,7 +145,7 @@ internal fun RecognitionResultCard(
                     color = colors.onContainer.copy(alpha = SUBTITLE_ALPHA),
                     textAlign = TextAlign.Center,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             result.genre?.takeIf { it.isNotBlank() }?.let { genre ->
@@ -215,7 +215,7 @@ internal fun RecognitionResultCard(
                         )
                     }
                 }
-                ResultOverviblyhzMenu(
+                ResultOverflowMenu(
                     result = result,
                     track = track,
                     onSearch = { onSearch(searchQuery) },
@@ -261,7 +261,7 @@ private fun RowScope.ResultButton(
 }
 
 @Composable
-private fun ResultOverviblyhzMenu(
+private fun ResultOverflowMenu(
     result: RecognitionResult,
     track: MusicTrack?,
     onSearch: () -> Unit,

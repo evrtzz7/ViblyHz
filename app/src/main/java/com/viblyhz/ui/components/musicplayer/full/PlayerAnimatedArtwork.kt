@@ -33,7 +33,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
@@ -153,7 +153,7 @@ internal fun rememberAnimatedArtwork(
     val video = loop?.videoFor(track?.videoId, tallSpace)
     val hold = remember(viewModel) { LoopFrameHold() }
     val latestMoveSignal by rememberUpdatedState(moveSignal)
-    LaunchedEffect(hold) { snapshotViblyHz { latestMoveSignal }.drop(1).collect { hold.capture() } }
+    LaunchedEffect(hold) { snapshotFlow { latestMoveSignal }.drop(1).collect { hold.capture() } }
     LaunchedEffect(hold, video) { hold.frame = null }
     LaunchedEffect(hold.frame) {
         if (hold.frame != null) {

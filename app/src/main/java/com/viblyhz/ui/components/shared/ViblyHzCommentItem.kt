@@ -36,7 +36,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.Comment
@@ -59,7 +59,7 @@ fun ViblyHzCommentItem(
     tint: MediaArtworkTint? = null,
     saves: CommentSaves? = null,
 ) {
-    var isOverviblyhzing by remember { mutableStateOf(false) }
+    var isOverflowing by remember { mutableStateOf(false) }
     var isLoadingReplies by remember { mutableStateOf(false) }
     var commentTextLayoutResult by remember { mutableStateOf<TextLayoutResult?>(null) }
     var showFullSizeImage by remember { mutableStateOf(false) }
@@ -156,10 +156,10 @@ fun ViblyHzCommentItem(
                                     color = MaterialTheme.colorScheme.onSurface,
                                 ),
                             maxLines = if (isExpanded) Int.MAX_VALUE else 4,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                             onTextLayout = { result ->
                                 commentTextLayoutResult = result
-                                if (result.hasVisualOverviblyhz) isOverviblyhzing = true
+                                if (result.hasVisualOverflow) isOverflowing = true
                             },
                             modifier =
                                 Modifier
@@ -174,7 +174,7 @@ fun ViblyHzCommentItem(
                                             Modifier
                                         } else {
                                             Modifier.pointerInput(Unit) {
-                                                detectTapGestures(onTap = { if (isOverviblyhzing) expand() })
+                                                detectTapGestures(onTap = { if (isOverflowing) expand() })
                                             }
                                         },
                                     ),
@@ -182,7 +182,7 @@ fun ViblyHzCommentItem(
                     }
                 }
 
-                if (isOverviblyhzing && !isExpanded) {
+                if (isOverflowing && !isExpanded) {
                     Text(
                         text = stringResource(R.string.read_more),
                         color = MaterialTheme.colorScheme.onSurfaceVariant,

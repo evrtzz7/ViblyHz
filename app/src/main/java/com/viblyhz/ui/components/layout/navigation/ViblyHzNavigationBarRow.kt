@@ -30,7 +30,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.layoutId
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
@@ -72,7 +72,7 @@ internal fun ViblyHzNavigationBarRow(
     onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier,
     bouncy: Boolean = false,
-    overviblyhzMenu: @Composable (expanded: Boolean, onDismiss: () -> Unit) -> Unit = { _, _ -> },
+    overflowMenu: @Composable (expanded: Boolean, onDismiss: () -> Unit) -> Unit = { _, _ -> },
 ) {
     val count = slots.size
     val colors = ShortNavigationBarItemDefaults.colors()
@@ -115,7 +115,7 @@ internal fun ViblyHzNavigationBarRow(
                                 if (slot.tab == null) menuOpen = true else currentSelect(index)
                             },
                         )
-                        if (slot.tab == null) overviblyhzMenu(menuOpen) { menuOpen = false }
+                        if (slot.tab == null) overflowMenu(menuOpen) { menuOpen = false }
                     }
                 }
             }
@@ -195,7 +195,7 @@ private fun ViblyHzNavigationBarItem(
                     color = labelColor,
                     style = MaterialTheme.typography.labelMedium,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.layoutId(LABEL_ID),
                 )
             }

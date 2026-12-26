@@ -6,7 +6,7 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.currentStateAsState
@@ -45,7 +45,7 @@ internal fun LyricsPositionClock(
     LaunchedEffect(lines, running, isPlaying) {
         if (lines.isEmpty() || !running) return@LaunchedEffect
         if (!isPlaying) {
-            snapshotViblyHz { latestPositionProvider() to latestSyncOffsetMs }.collect { (_, offset) ->
+            snapshotFlow { latestPositionProvider() to latestSyncOffsetMs }.collect { (_, offset) ->
                 val position = playerPosition() + offset
                 state.advance(lines, position, hasWordTimings, latestSmoothLines)
             }

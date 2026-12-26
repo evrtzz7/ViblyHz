@@ -57,7 +57,7 @@ import com.viblyhz.ui.components.layout.floatAboveBottomChrome
 import com.viblyhz.ui.components.layout.topbar.ViblyHzGlobalActionsMode
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBar
 import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarMenuItem
-import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarOverviblyhz
+import com.viblyhz.ui.components.layout.topbar.ViblyHzTopBarOverflow
 import com.viblyhz.ui.components.shared.ViblyHzModalSheetDefaults
 import com.viblyhz.ui.components.shared.rememberViblyHzPaneState
 import com.viblyhz.ui.components.shared.rememberViblyHzSheetState
@@ -133,7 +133,7 @@ fun EqualizerScreen(
                             Icon(Icons.AutoMirrored.Filled.Undo, contentDescription = undoLabel)
                         }
                         CompareButton(onBypass = viewModel::setBypass)
-                        ViblyHzTopBarOverviblyhz(
+                        ViblyHzTopBarOverflow(
                             items =
                                 listOf(
                                     ViblyHzTopBarMenuItem(

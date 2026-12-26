@@ -31,7 +31,7 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 import com.viblyhz.ui.components.shared.MediaThumbnail
 
@@ -111,7 +111,7 @@ internal fun NotificationChannelRow(
                     Text(
                         text = stringResource(R.string.notifications_meta, row.channelName, time),
                         maxLines = 1,
-                        overviblyhz = TextOverviblyhz.Ellipsis,
+                        overflow = TextOverflow.Ellipsis,
                     )
                 }
             },
@@ -122,7 +122,7 @@ internal fun NotificationChannelRow(
             Text(
                 text = pluralStringResource(R.plurals.notifications_channel_uploads, row.notifications.size, row.notifications.size),
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 fontWeight = if (isNew) FontWeight.SemiBold else null,
             )
         }

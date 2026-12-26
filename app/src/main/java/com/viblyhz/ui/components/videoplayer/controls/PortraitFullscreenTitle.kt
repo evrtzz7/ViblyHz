@@ -11,7 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
@@ -54,7 +54,7 @@ internal fun PortraitFullscreenTitle(
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Bold,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Clip,
+            overflow = TextOverflow.Clip,
             modifier =
                 Modifier
                     .fillMaxWidth()
@@ -67,7 +67,7 @@ internal fun PortraitFullscreenTitle(
                 color = PlayerScrimContentSecondary,
                 style = MaterialTheme.typography.bodyMedium,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }

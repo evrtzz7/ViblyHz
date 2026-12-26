@@ -138,7 +138,7 @@ class HomeLiveLanesTest {
         runTest {
             val fresh = videos("fresh", 6, ageDays = 0)
             val lanes = lanes(evenPassed, subs = fresh + videos("subs", 20), rss = fresh)
-            val top = lanes.pinnedFresh + lanes.overviblyhzFresh
+            val top = lanes.pinnedFresh + lanes.overflowFresh
             assertThat(top).isNotEmpty()
             assertThat(top.none(::isEven)).isTrue()
             assertThat(lanes(live = null, subs = fresh + videos("subs", 20), rss = fresh).pinnedFresh.any(::isEven)).isTrue()
@@ -221,7 +221,7 @@ class HomeLiveLanesTest {
         runTest {
             val fresh = videos("fresh", 6, ageDays = 0)
             val lanes = lanes(thirdsFading, subs = fresh + videos("subs", 20), rss = fresh)
-            val top = (lanes.pinnedFresh + lanes.overviblyhzFresh).map { it.id }
+            val top = (lanes.pinnedFresh + lanes.overflowFresh).map { it.id }
             assertThat(top).isNotEmpty()
             assertThat(top).containsNoneOf("fresh3", "fresh6")
         }

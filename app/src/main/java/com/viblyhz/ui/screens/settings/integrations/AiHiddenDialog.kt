@@ -21,7 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.contentfilter.aislist.AiHiddenEntries
@@ -114,7 +114,7 @@ private fun LazyListScope.hiddenGroup(
                 entry.name.ifBlank { entry.id },
                 style = MaterialTheme.typography.bodyLarge,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f),
             )
             TextButton(onClick = { onShow(entry) }) { Text(stringResource(R.string.ai_hidden_show)) }

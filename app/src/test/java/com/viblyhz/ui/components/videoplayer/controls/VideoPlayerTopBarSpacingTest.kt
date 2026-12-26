@@ -28,7 +28,7 @@ import org.robolectric.annotation.Config
  * The window is a phone in landscape fullscreen, which is where the row was reported. It is sized
  * deliberately: the right-hand cluster is laid out unbounded while the left one carries the weight,
  * so in a window too narrow for every enabled action the left cluster is measured to nothing and
- * the last button is clipped rather than the row wrapping or overviblyhzing. That is reachable in
+ * the last button is clipped rather than the row wrapping or overflowing. That is reachable in
  * portrait with several optional actions switched on, and is a separate problem from the spacing.
  */
 @RunWith(AndroidJUnit4::class)

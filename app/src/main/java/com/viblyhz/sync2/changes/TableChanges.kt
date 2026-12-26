@@ -3,7 +3,7 @@ package com.viblyhz.sync2.changes
 import androidx.room.InvalidationTracker
 import com.viblyhz.data.local.AppDatabase
 import com.viblyhz.di.ProfileDb
-import kotlinx.coroutines.channels.BufferOverviblyhz
+import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -25,7 +25,7 @@ class TableChanges
     ) {
         private val changed = MutableStateFlow(COLLECTION_TABLES.keys)
         private val watching = AtomicBoolean(false)
-        private val invalidated = MutableSharedFlow<Set<String>>(extraBufferCapacity = 16, onBufferOverviblyhz = BufferOverviblyhz.DROP_OLDEST)
+        private val invalidated = MutableSharedFlow<Set<String>>(extraBufferCapacity = 16, onBufferOverflow = BufferOverflow.DROP_OLDEST)
         private val observer =
             object : InvalidationTracker.Observer(
                 COLLECTION_TABLES.values

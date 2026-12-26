@@ -14,7 +14,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.platform.LocalContext
 import com.viblyhz.data.local.PlayerPreferences
 import com.viblyhz.data.model.ShortVideo
@@ -98,7 +98,7 @@ internal fun ShortsPagerPlaybackEffects(
         val settled = playPage
         // Each resolve mints a BotGuard PoToken, and those serialise on one process-wide WebView, so
         // the neighbours wait for the short the user is looking at rather than queue ahead of it.
-        snapshotViblyHz { preparedShortId.value }.first { it == currentId }
+        snapshotFlow { preparedShortId.value }.first { it == currentId }
         val preferredLang = playerPreferences.preferredAudioLanguage.first()
 
         shorts.getOrNull(settled + 1)?.let { next ->

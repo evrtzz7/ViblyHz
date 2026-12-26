@@ -11,7 +11,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -107,7 +107,7 @@ internal fun AutoplayCommentsHoldEffect(
     LaunchedEffect(viewModel, lifecycle) {
         combine(
             lifecycle.currentStateFlow,
-            snapshotViblyHz { screenState.activeSheet.let { it is PlayerSheet.Comments || it == PlayerSheet.MoreVideos } },
+            snapshotFlow { screenState.activeSheet.let { it is PlayerSheet.Comments || it == PlayerSheet.MoreVideos } },
         ) { state, browsing -> browsing && state.isAtLeast(Lifecycle.State.RESUMED) }
             .collect(viewModel::setAutoplayHold)
     }
@@ -133,7 +133,7 @@ internal fun LiveChatVisibilityEffect(
     LaunchedEffect(viewModel, layoutMode, lifecycle) {
         combine(
             lifecycle.currentStateFlow,
-            snapshotViblyHz {
+            snapshotFlow {
                 screenState.activeSheet is PlayerSheet.LiveChat ||
                     (
                         layoutMode == PlayerLayoutMode.WIDE &&
@@ -201,7 +201,7 @@ internal fun OpenInFullscreenEffect(
         if (requestedVideoId == null || requestedVideoId != videoId) return@LaunchedEffect
         var wasExpanded = false
         val expanded =
-            snapshotViblyHz {
+            snapshotFlow {
                 val isExpanded = playerSheetState.currentValue == PlayerSheetValue.Expanded
                 val opened = playerSheetState.isSettled && playerSheetState.openOrigin == null
                 isExpanded to (isExpanded && opened && currentIsVideoShapeKnown())
@@ -302,7 +302,7 @@ internal fun rememberExpandedSurfacesMounted(
 ): State<Boolean> {
     val expandedSurfacesMounted = remember { mutableStateOf(!isMinimized) }
     LaunchedEffect(playerSheetState) {
-        snapshotViblyHz {
+        snapshotFlow {
             when {
                 !playerSheetState.isSettled -> null
                 playerSheetState.fraction > EXPANDED_SURFACES_UNMOUNT_FRACTION -> false

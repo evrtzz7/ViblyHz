@@ -31,7 +31,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.PlaylistInfo
@@ -132,7 +132,7 @@ internal fun PlaylistCardRow(
                     text = playlist.name,
                     style = MaterialTheme.typography.titleMedium,
                     maxLines = 2,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Text(
                     text =
@@ -144,7 +144,7 @@ internal fun PlaylistCardRow(
                     style = MaterialTheme.typography.bodyMedium,
                     color = tint?.onContainer ?: scheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
             if (onPlay != null && playlist.videoCount > 0) {

@@ -1,17 +1,17 @@
 # Default owner for everything in the repository.
-* @A-EDev
+* @evrtzz7
 
 # Release, signing, and CI paths. Changes here can break the published
 # IzzyOnDroid/F-Droid artifacts, so they always need an explicit review.
-/.github/workflows/    @A-EDev
-/.github/dependabot.yml @A-EDev
-/app/build.gradle.kts  @A-EDev
-/build.gradle.kts      @A-EDev
-/gradle/               @A-EDev
-/fastlane/             @A-EDev
+/.github/workflows/    @evrtzz7
+/.github/dependabot.yml @evrtzz7
+/app/build.gradle.kts  @evrtzz7
+/build.gradle.kts      @evrtzz7
+/gradle/               @evrtzz7
+/fastlane/             @evrtzz7
 
 # Project policy documents.
-/CLAUDE.md             @A-EDev
-/AGENTS.md             @A-EDev
-/CONTRIBUTING.md       @A-EDev
-/SECURITY.md           @A-EDev
+/CLAUDE.md             @evrtzz7
+/AGENTS.md             @evrtzz7
+/CONTRIBUTING.md       @evrtzz7
+/SECURITY.md           @evrtzz7

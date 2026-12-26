@@ -19,7 +19,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.localmedia.LocalMediaIds
@@ -145,7 +145,7 @@ internal fun VideoInfoSection(
                 style = MaterialTheme.typography.headlineMediumEmphasized,
                 color = MaterialTheme.colorScheme.onBackground,
                 maxLines = if (titleMaxLines <= 0) Int.MAX_VALUE else titleMaxLines,
-                overviblyhz = if (titleMaxLines <= 0) TextOverviblyhz.Clip else TextOverviblyhz.Ellipsis,
+                overflow = if (titleMaxLines <= 0) TextOverflow.Clip else TextOverflow.Ellipsis,
                 modifier =
                     Modifier.combinedClickable(
                         onClick = onDescriptionClick,
@@ -236,7 +236,7 @@ internal fun VideoInfoSection(
                                 ),
                             color = MaterialTheme.colorScheme.onBackground,
                             maxLines = 1,
-                            overviblyhz = TextOverviblyhz.Ellipsis,
+                            overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false),
                         )
                         // A collaboration names several channels, and the badge belongs to one of them.
@@ -354,7 +354,7 @@ private fun VideoSuperTitle(line: RichText) {
         text = text,
         style = MaterialTheme.typography.labelMedium,
         maxLines = 1,
-        overviblyhz = TextOverviblyhz.Ellipsis,
+        overflow = TextOverflow.Ellipsis,
     )
 }
 

@@ -30,7 +30,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -100,7 +100,7 @@ internal fun EqualizerMainContent(
     val soundListState = rememberLazyListState()
     LaunchedEffect(highlight) {
         if (highlight != EqualizerIndex.spatialSound.key) return@LaunchedEffect
-        val total = snapshotViblyHz { soundListState.layoutInfo.totalItemsCount }.first { it > 0 }
+        val total = snapshotFlow { soundListState.layoutInfo.totalItemsCount }.first { it > 0 }
         soundListState.animateScrollToItem(total - if (onSystemEqualizer != null) 2 else 1)
     }
     val list: @Composable (LazyListState, LazyListScope.() -> Unit) -> Unit = { state, content ->

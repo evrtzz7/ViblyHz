@@ -96,7 +96,7 @@ internal fun ViblyHzNavigationRail(
             } else {
                 tabs.size
             }
-        val (railTabs, overviblyhzTabs) = splitTabsForOverviblyhz(tabs, capacity)
+        val (railTabs, overflowTabs) = splitTabsForOverflow(tabs, capacity)
         val measureItem = Modifier.onSizeChanged { itemHeightPx = it.height }
 
         WideNavigationRail(
@@ -123,9 +123,9 @@ internal fun ViblyHzNavigationRail(
                     modifier = measureItem,
                 )
             }
-            if (overviblyhzTabs.isNotEmpty()) {
-                RailOverviblyhzItem(
-                    tabs = overviblyhzTabs,
+            if (overflowTabs.isNotEmpty()) {
+                RailOverflowItem(
+                    tabs = overflowTabs,
                     selectedTab = selectedTab,
                     onTabSelected = onTabSelected,
                     railExpanded = railExpanded,
@@ -143,7 +143,7 @@ internal fun railItemCapacity(
 ): Int = if (itemHeightPx <= 0) 0 else (availableHeightPx / itemHeightPx).coerceAtLeast(0)
 
 @Composable
-private fun RailOverviblyhzItem(
+private fun RailOverflowItem(
     tabs: List<ViblyHzTab>,
     selectedTab: ViblyHzTab?,
     onTabSelected: (ViblyHzTab) -> Unit,
@@ -161,7 +161,7 @@ private fun RailOverviblyhzItem(
             label = { Text(text = stringResource(R.string.nav_more)) },
             railExpanded = railExpanded,
         )
-        ViblyHzTabOverviblyhzMenu(
+        ViblyHzTabOverflowMenu(
             expanded = expanded,
             onDismissRequest = { expanded = false },
             tabs = tabs,

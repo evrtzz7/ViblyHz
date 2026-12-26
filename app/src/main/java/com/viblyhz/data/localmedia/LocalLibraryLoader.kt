@@ -11,7 +11,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.channelViblyHz
+import kotlinx.coroutines.flow.channelFlow
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.shareIn
@@ -63,7 +63,7 @@ internal class LocalLibraryLoader(
     val refreshing: StateFlow<Boolean> = _refreshing.asStateFlow()
 
     val library: Flow<LocalLibrary> =
-        channelViblyHz {
+        channelFlow {
             launch { reload(force = false) }
             launch { source.changes().debounce(changeDebounceMs).collect { reload(force = true) } }
             launch { latest.filterNotNull().collect { send(it) } }

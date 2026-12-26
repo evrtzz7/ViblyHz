@@ -40,7 +40,7 @@ internal fun GestureOverlayAutoHideEffect(
     seekStepSeconds: Int,
 ) {
     LaunchedEffect(screenState) {
-        snapshotViblyHz { screenState.showBrightnessOverlay to screenState.brightnessLevel }
+        snapshotFlow { screenState.showBrightnessOverlay to screenState.brightnessLevel }
             .collectLatest { (visible, _) ->
                 if (visible) {
                     delay(GESTURE_OVERLAY_HIDE_DELAY_MS)
@@ -50,7 +50,7 @@ internal fun GestureOverlayAutoHideEffect(
     }
 
     LaunchedEffect(screenState) {
-        snapshotViblyHz { screenState.showVolumeOverlay to screenState.volumeLevel }
+        snapshotFlow { screenState.showVolumeOverlay to screenState.volumeLevel }
             .collectLatest { (visible, _) ->
                 if (visible) {
                     delay(GESTURE_OVERLAY_HIDE_DELAY_MS)
@@ -60,7 +60,7 @@ internal fun GestureOverlayAutoHideEffect(
     }
 
     LaunchedEffect(screenState) {
-        snapshotViblyHz { screenState.showSpeedSwipeOverlay to screenState.speedSwipeLevel }
+        snapshotFlow { screenState.showSpeedSwipeOverlay to screenState.speedSwipeLevel }
             .collectLatest { (visible, _) ->
                 if (visible) {
                     delay(GESTURE_OVERLAY_HIDE_DELAY_MS)

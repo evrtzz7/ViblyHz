@@ -3,7 +3,7 @@ package com.viblyhz.player.error
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.advanceTimeBy
@@ -225,7 +225,7 @@ class ReloadBackoffTest {
             awaitReloadTurn(4_000L, flow { throw IOException("no callback") })
             assertThat(currentTime).isEqualTo(4_000L)
 
-            awaitReloadTurn(4_000L, emptyViblyHz())
+            awaitReloadTurn(4_000L, emptyFlow())
             assertThat(currentTime).isEqualTo(8_000L)
         }
 

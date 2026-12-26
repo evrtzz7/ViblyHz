@@ -45,8 +45,8 @@ class NowPlayingWidget : GlanceAppWidget() {
         // One bitmap at the largest size this instance draws, shared by every layout in the RemoteViews.
         val artworkPx = context.dpToPx(NowPlayingLayout.artworkDpFor(GlanceAppWidgetManager(context).getAppWidgetSizes(id)))
         val cornerPx = bakedCornerRadiusPx(context)
-        val snapshotViblyHz = context.nowPlayingSnapshotViblyHz { NowPlayingWidgetPublisher.hasPublished }
-        val initialSnapshot = snapshotViblyHz.first()
+        val snapshotFlow = context.nowPlayingSnapshotViblyHz { NowPlayingWidgetPublisher.hasPublished }
+        val initialSnapshot = snapshotFlow.first()
         val initialArtwork = WidgetImageLoader.load(context, initialSnapshot?.artworkUrl, artworkPx, cornerRadiusPx = cornerPx)
         val colorsViblyHz = widgetColorsViblyHz(context)
         val initialColors = colorsViblyHz.first()
@@ -55,7 +55,7 @@ class NowPlayingWidget : GlanceAppWidget() {
         val initialArtworkColors = artworkColorProviders(context, initialSnapshot?.artworkUrl, initialStyle, initialColors)
 
         provideContent {
-            val snapshot by snapshotViblyHz.collectAsState(initialSnapshot)
+            val snapshot by snapshotFlow.collectAsState(initialSnapshot)
             val artwork by produceState(initialArtwork, snapshot?.artworkUrl) {
                 value = WidgetImageLoader.load(context, snapshot?.artworkUrl, artworkPx, cornerRadiusPx = cornerPx)
             }

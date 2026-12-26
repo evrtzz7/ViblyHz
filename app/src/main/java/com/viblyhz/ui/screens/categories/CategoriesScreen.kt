@@ -28,7 +28,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -85,7 +85,7 @@ fun CategoriesScreen(
     // Only a settled page loads, so a swipe across several categories fetches the last one alone. The
     // first value is the page the pager opened on, which the ViewModel picked itself.
     LaunchedEffect(pagerState) {
-        snapshotViblyHz { pagerState.settledPage }.drop(1).collect { viewModel.select(CATEGORY_TABS[it].destination) }
+        snapshotFlow { pagerState.settledPage }.drop(1).collect { viewModel.select(CATEGORY_TABS[it].destination) }
     }
     // The ViewModel reads the start category after the pager exists, so the pager follows it there.
     LaunchedEffect(selectedPage) {

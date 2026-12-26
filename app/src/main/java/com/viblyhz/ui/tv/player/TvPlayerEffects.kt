@@ -8,7 +8,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.focus.FocusRequester
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -93,7 +93,7 @@ internal fun TvPlayerSheetEffects(
 
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     LaunchedEffect(viewModel, lifecycle) {
-        combine(lifecycle.currentStateFlow, snapshotViblyHz { screenState.activeSheet is PlayerSheet.LiveChat }) { state, shown ->
+        combine(lifecycle.currentStateFlow, snapshotFlow { screenState.activeSheet is PlayerSheet.LiveChat }) { state, shown ->
             shown && state.isAtLeast(Lifecycle.State.RESUMED)
         }.collect(viewModel::setLiveChatPanelVisible)
     }

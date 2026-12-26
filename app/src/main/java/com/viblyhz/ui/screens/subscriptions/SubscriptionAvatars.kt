@@ -35,7 +35,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.viblyhz.R
 import com.viblyhz.data.model.Channel
@@ -46,7 +46,7 @@ import com.viblyhz.ui.components.shared.viblyhzArtistShape
 import com.viblyhz.ui.components.shared.focusLift
 import com.viblyhz.ui.components.shared.rememberChannelOrganizeActions
 import com.viblyhz.ui.components.shared.titleMarquee
-import com.viblyhz.ui.components.shared.titleMarqueeOverviblyhz
+import com.viblyhz.ui.components.shared.titleMarqueeOverflow
 import com.viblyhz.ui.components.shared.toOrganizeTarget
 
 private val AvatarItemWidth = 64.dp
@@ -137,7 +137,7 @@ internal fun ChannelAvatarItem(
                 text = channel.name,
                 style = MaterialTheme.typography.labelSmall,
                 maxLines = 1,
-                overviblyhz = titleMarqueeOverviblyhz(),
+                overflow = titleMarqueeOverflow(),
                 color = MaterialTheme.colorScheme.onSurface,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.weight(1f, fill = false).titleMarquee(),
@@ -184,7 +184,7 @@ internal fun AllSubscriptionsAvatarItem(
             text = stringResource(R.string.view_all_button_label),
             style = MaterialTheme.typography.labelSmall,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.Center,
         )
     }

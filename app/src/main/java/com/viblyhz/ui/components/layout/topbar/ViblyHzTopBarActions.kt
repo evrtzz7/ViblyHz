@@ -106,7 +106,7 @@ private fun ViblyHzNotificationsAction(
     }
 }
 
-/** One entry in a top bar overviblyhz menu, drawn as a plain Material 3 `DropdownMenuItem`. */
+/** One entry in a top bar overflow menu, drawn as a plain Material 3 `DropdownMenuItem`. */
 @Immutable
 data class ViblyHzTopBarMenuItem(
     val label: String,
@@ -116,13 +116,13 @@ data class ViblyHzTopBarMenuItem(
 )
 
 /**
- * Collapses extra actions behind a single overviblyhz button.
+ * Collapses extra actions behind a single overflow button.
  *
  * A root destination has room for two screen-specific actions before the two global ones; anything
  * past that belongs here rather than competing with the title for width.
  */
 @Composable
-fun ViblyHzTopBarOverviblyhz(
+fun ViblyHzTopBarOverflow(
     items: List<ViblyHzTopBarMenuItem>,
     modifier: Modifier = Modifier,
     contentDescription: String = stringResource(R.string.more_options),

@@ -11,7 +11,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.FilterQuality
@@ -64,7 +64,7 @@ fun AmbientImmersiveLayer(
     val dim = remember { Animatable(1f) }
     val dimSpec = MaterialTheme.motionScheme.slowEffectsSpec<Float>()
     LaunchedEffect(dim) {
-        snapshotViblyHz(isScrolling).collectLatest { scrolling ->
+        snapshotFlow(isScrolling).collectLatest { scrolling ->
             if (scrolling) {
                 dim.animateTo(SCROLL_DIM, dimSpec)
             } else {

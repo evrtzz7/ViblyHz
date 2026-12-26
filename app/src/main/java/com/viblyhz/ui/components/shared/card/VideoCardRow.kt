@@ -11,7 +11,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.viblyhz.data.model.Video
@@ -65,7 +65,7 @@ internal fun VideoCardRow(
                 style = MaterialTheme.typography.cardTitleSmall,
                 color = MaterialTheme.colorScheme.onSurface,
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
 
             Spacer(modifier = Modifier.height(VideoCardDefaults.RowTitleGap))
@@ -76,7 +76,7 @@ internal fun VideoCardRow(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
-                    overviblyhz = TextOverviblyhz.Ellipsis,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.videoCardChannelClickable(state),
                 )
             }
@@ -96,7 +96,7 @@ internal fun VideoCardRow(
                         MaterialTheme.colorScheme.onSurfaceVariant
                     },
                 maxLines = 2,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
 
             MembersOnlyLabel(video)

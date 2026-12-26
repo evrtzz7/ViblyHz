@@ -26,7 +26,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -113,7 +113,7 @@ fun TvSearchScreen(
 
     // Only the kind on screen asks for suggestions; switching to music hands it what was typed.
     LaunchedEffect(state) {
-        snapshotViblyHz { text.text.toString().takeIf { kind == MediaKind.Music } }
+        snapshotFlow { text.text.toString().takeIf { kind == MediaKind.Music } }
             .distinctUntilChanged()
             .filterNotNull()
             .collect(musicViewModel::onQueryChange)

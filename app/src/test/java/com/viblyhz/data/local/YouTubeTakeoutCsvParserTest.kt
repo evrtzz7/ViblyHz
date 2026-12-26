@@ -243,7 +243,7 @@ class YouTubeTakeoutCsvParserTest {
     }
 
     @Test
-    fun `archive csv budget rejects aggregate row and entry overviblyhz`() {
+    fun `archive csv budget rejects aggregate row and entry overflow`() {
         val rowException =
             assertThrows(IllegalArgumentException::class.java) {
                 YouTubeTakeoutCsvBudget().acceptContent(rows = 500_001, characters = 0)

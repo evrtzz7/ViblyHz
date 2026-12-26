@@ -152,7 +152,7 @@ internal class VideoSessionButtons(
                 .setDisplayName(context.getString(R.string.repeat))
                 .setCustomIconResId(repeatIconRes)
                 .setSessionCommand(REPEAT)
-                .setSlots(CommandButton.SLOT_OVERVIBLYHZ)
+                .setSlots(CommandButton.SLOT_OVERFLOW)
                 .build()
         val seek = state.seekStepSeconds?.let(::seekButtons).orEmpty()
         if (!state.hasQueue) return seek + repeat
@@ -162,7 +162,7 @@ internal class VideoSessionButtons(
                 .setDisplayName(context.getString(R.string.shuffle))
                 .setCustomIconResId(if (state.queueShuffled) R.drawable.ic_shuffle_on else R.drawable.ic_shuffle)
                 .setSessionCommand(SHUFFLE)
-                .setSlots(CommandButton.SLOT_OVERVIBLYHZ)
+                .setSlots(CommandButton.SLOT_OVERFLOW)
                 .build()
         return seek + repeat + shuffle
     }

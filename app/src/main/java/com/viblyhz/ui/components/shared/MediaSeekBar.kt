@@ -28,7 +28,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.snapshots.Snapshot
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -132,7 +132,7 @@ fun MediaSeekBar(
     val isScrubbing = remember { mutableStateOf(false) }
     val currentValue by rememberUpdatedState(value)
     LaunchedEffect(sliderState) {
-        snapshotViblyHz { currentValue() }.collect { fraction ->
+        snapshotFlow { currentValue() }.collect { fraction ->
             if (!isScrubbing.value) sliderState.value = fraction
         }
     }

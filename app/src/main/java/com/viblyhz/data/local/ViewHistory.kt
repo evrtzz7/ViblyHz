@@ -19,7 +19,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.channels.BufferOverviblyhz
+import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
@@ -48,7 +48,7 @@ class ViewHistory private constructor(
     private val database = AppDatabase.profile(context)
     private val dao = database.watchHistoryDao()
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
-    private val historyChanges = MutableSharedFlow<HistoryChange>(extraBufferCapacity = 64, onBufferOverviblyhz = BufferOverviblyhz.DROP_OLDEST)
+    private val historyChanges = MutableSharedFlow<HistoryChange>(extraBufferCapacity = 64, onBufferOverflow = BufferOverflow.DROP_OLDEST)
 
     /**
      * The rows each write here touched, emitted after the write lands. Writers outside this class
@@ -332,7 +332,7 @@ class ViewHistory private constructor(
         videoIds.chunked(ID_BATCH).flatMap { chunk -> dao.getEntries(chunk).map { it.toDomain() } }
 
     /** Fires once on collection and after every change to the table, whoever made it. */
-    fun invalidations(): Flow<Unit> = database.invalidationTracker.createViblyHz(WATCH_HISTORY_TABLE).map { }
+    fun invalidations(): Flow<Unit> = database.invalidationTracker.createFlow(WATCH_HISTORY_TABLE).map { }
 
     /** The latest [limit] video entries, newest first, without reading the rest of the table. */
     suspend fun getRecentVideoHistory(
@@ -365,7 +365,7 @@ class ViewHistory private constructor(
     @OptIn(ExperimentalCoroutinesApi::class)
     private fun <T> observe(read: suspend () -> T): Flow<T> =
         database.invalidationTracker
-            .createViblyHz(WATCH_HISTORY_TABLE)
+            .createFlow(WATCH_HISTORY_TABLE)
             .mapLatest { read() }
             .flowOn(Dispatchers.IO)
 

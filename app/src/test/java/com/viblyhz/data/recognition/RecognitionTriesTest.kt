@@ -3,7 +3,7 @@ package com.viblyhz.data.recognition
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.emptyViblyHz
+import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertThrows
@@ -103,7 +103,7 @@ class RecognitionTriesTest {
     @Test
     fun `nothing heard is an error, not a no-match`() {
         assertThrows(IllegalStateException::class.java) {
-            runTest { listen(chunks = emptyViblyHz()) { TryOutcome.NoMatch } }
+            runTest { listen(chunks = emptyFlow()) { TryOutcome.NoMatch } }
         }
     }
 

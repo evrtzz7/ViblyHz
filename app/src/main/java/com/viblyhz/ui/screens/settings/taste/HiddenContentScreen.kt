@@ -19,7 +19,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.viblyhz.R
@@ -135,7 +135,7 @@ internal fun TasteActionRow(
         verticalAlignment = Alignment.CenterVertically,
         shapes = ListItemDefaults.shapes(shape = shape),
         colors = ListItemDefaults.segmentedColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
-        supportingContent = supporting?.let { { Text(it, maxLines = 1, overviblyhz = TextOverviblyhz.Ellipsis) } },
+        supportingContent = supporting?.let { { Text(it, maxLines = 1, overflow = TextOverflow.Ellipsis) } },
         trailingContent = {
             TextButton(onClick = onAction, modifier = Modifier.semantics { contentDescription = actionDescription }) {
                 Text(actionLabel)
@@ -145,7 +145,7 @@ internal fun TasteActionRow(
         Text(
             name,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
             color = if (muted) MaterialTheme.colorScheme.onSurfaceVariant else Color.Unspecified,
         )
     }

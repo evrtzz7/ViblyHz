@@ -23,7 +23,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -67,7 +67,7 @@ fun MediaShortsShelf(
     if (onShortsShown != null) {
         val currentOnShortsShown by rememberUpdatedState(onShortsShown)
         LaunchedEffect(rowState) {
-            snapshotViblyHz { rowState.layoutInfo.visibleItemsInfo.mapNotNull { it.key as? String } }
+            snapshotFlow { rowState.layoutInfo.visibleItemsInfo.mapNotNull { it.key as? String } }
                 .debounce(SHOWN_DEBOUNCE_MS)
                 .collect { currentOnShortsShown(it) }
         }

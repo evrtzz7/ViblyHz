@@ -482,7 +482,7 @@ class HomeFeedLogicTest {
     }
 
     @Test
-    fun `addUniquePageVideos fills page without duplicates or channel overviblyhz`() {
+    fun `addUniquePageVideos fills page without duplicates or channel overflow`() {
         val page = mutableListOf<Video>()
         val channelCounts = mutableMapOf<String, Int>()
         val usedIds = mutableSetOf("existing")

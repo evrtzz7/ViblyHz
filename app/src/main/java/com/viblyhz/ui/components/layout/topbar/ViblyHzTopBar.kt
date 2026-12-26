@@ -14,7 +14,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverviblyhz
+import androidx.compose.ui.text.style.TextOverflow
 import com.viblyhz.R
 
 /**
@@ -39,7 +39,7 @@ enum class ViblyHzGlobalActionsMode {
  * @param leading replaces the default back button — used by Home for its logo + wordmark. A bar
  *   with a [leading] slot is still treated as a root destination.
  * @param actions screen-specific actions. Keep this to two on a root destination; put the rest in
- *   [ViblyHzTopBarOverviblyhz] so the title keeps its width.
+ *   [ViblyHzTopBarOverflow] so the title keeps its width.
  * @param crowded set by a root destination with two [actions]: its profile avatar holds Settings by
  *   default, so the bar ends with three global actions rather than four.
  */
@@ -134,7 +134,7 @@ private fun ViblyHzTopBarTitle(
             text = title,
             style = ViblyHzTopBarDefaults.titleStyle,
             maxLines = 1,
-            overviblyhz = TextOverviblyhz.Ellipsis,
+            overflow = TextOverflow.Ellipsis,
         )
     } else {
         Column {
@@ -142,14 +142,14 @@ private fun ViblyHzTopBarTitle(
                 text = title,
                 style = ViblyHzTopBarDefaults.titleStyle,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = subtitle,
                 style = ViblyHzTopBarDefaults.subtitleStyle,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
-                overviblyhz = TextOverviblyhz.Ellipsis,
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }

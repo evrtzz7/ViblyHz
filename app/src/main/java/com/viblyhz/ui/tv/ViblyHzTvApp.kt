@@ -127,7 +127,7 @@ fun ViblyHzTvApp(
     var pendingRoute by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(pendingRoute) {
         val route = pendingRoute ?: return@LaunchedEffect
-        navController.currentBackStackEntryViblyHz.first()
+        navController.currentBackStackEntryFlow.first()
         navController.navigate(route)
         pendingRoute = null
     }

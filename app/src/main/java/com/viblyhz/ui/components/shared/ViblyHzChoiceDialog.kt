@@ -25,7 +25,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -91,7 +91,7 @@ fun <T> ViblyHzChoiceDialog(
         if (index > 0) {
             listState.scrollToItem(index)
             val item =
-                snapshotViblyHz { listState.layoutInfo.visibleItemsInfo.firstOrNull { it.index == index } }
+                snapshotFlow { listState.layoutInfo.visibleItemsInfo.firstOrNull { it.index == index } }
                     .filterNotNull()
                     .first()
             val viewport = listState.layoutInfo.viewportEndOffset - listState.layoutInfo.viewportStartOffset

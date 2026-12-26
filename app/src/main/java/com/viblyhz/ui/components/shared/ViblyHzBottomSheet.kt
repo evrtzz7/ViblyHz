@@ -29,7 +29,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshotViblyHz
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -171,12 +171,12 @@ fun ViblyHzBottomSheet(
     }
 
     LaunchedEffect(Unit) {
-        snapshotViblyHz { progress.value }
+        snapshotFlow { progress.value }
             .collect { value -> latestOnProgressChange(value) }
     }
 
     LaunchedEffect(Unit) {
-        snapshotViblyHz {
+        snapshotFlow {
             val collapsed = latestCollapsedHeightPx.coerceAtMost(sheetHeightPx.toFloat())
             collapsed + (sheetHeightPx - collapsed) * progress.value
         }.collect { visibleHeight -> latestOnVisibleHeightChange(visibleHeight) }
