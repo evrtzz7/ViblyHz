@@ -308,7 +308,7 @@
     <string name="cover_shape_soft_burst">Soft burst</string>
     <string name="cover_shape_boom">Boom</string>
     <string name="cover_shape_soft_boom">Soft boom</string>
-    <string name="cover_shape_flower">Flower</string>
+    <string name="cover_shape_viblyhzer">Flower</string>
     <string name="cover_shape_puffy">Puffy</string>
     <string name="cover_shape_puffy_diamond">Puffy diamond</string>
     <string name="cover_shape_pixel_circle">Pixel circle</string>
@@ -649,7 +649,7 @@
     <string name="new_update_available">New Update Available</string>
     <string name="update_available_template">%1$s is now available</string>
     <string name="release_notes">RELEASE NOTES</string>
-    <string name="update_flow">Update ViblyHz</string>
+    <string name="update_viblyhz">Update ViblyHz</string>
     <string name="maybe_later">Maybe later</string>
     <!-- Navigation -->
     <string name="nav_home">Home</string>
@@ -1019,7 +1019,7 @@
     <string name="notifications_empty_body">You\'re all caught up! New updates from your subscriptions will appear here.</string>
     <!-- Settings Screen -->
     <string name="settings_title">Settings</string>
-    <string name="settings_flow_engine_header">ViblyHz Engine</string>
+    <string name="settings_viblyhz_engine_header">ViblyHz Engine</string>
     <string name="settings_active_learning">ACTIVE LEARNING</string>
     <string name="settings_reset_brain_title">Reset ViblyHz Personality?</string>
     <string name="settings_reset_brain_body">This erases your ViblyHz Brain profile.\n\n• Learned topics are forgotten.\n• Personality traits reset.\n• Recommendations go back to default.\n\nThis cannot be undone.</string>
@@ -1027,35 +1027,35 @@
     <string name="settings_analyzing_interactions">Analyzing your interactions...</string>
     <string name="settings_view_analytics">View Analytics</string>
     <!-- Deep ViblyHz Mode -->
-    <string name="deep_flow_mode_title">Deep ViblyHz Mode</string>
-    <string name="deep_flow_mode_subtitle">Pause learning and search history</string>
-    <string name="deep_flow_learning_paused">LEARNING PAUSED</string>
-    <string name="deep_flow_expires_in">Expires in %s</string>
-    <string name="deep_flow_expire_duration_title">Auto-disable after</string>
-    <string name="deep_flow_expire_duration_subtitle">Learning resumes automatically after %s</string>
-    <string name="deep_flow_save_history_title">Save to watch history</string>
-    <string name="deep_flow_save_history_subtitle">Keep watch history without teaching recommendations</string>
-    <string name="deep_flow_scrobble_title">Scrobble during Deep ViblyHz</string>
+    <string name="deep_viblyhz_mode_title">Deep ViblyHz Mode</string>
+    <string name="deep_viblyhz_mode_subtitle">Pause learning and search history</string>
+    <string name="deep_viblyhz_learning_paused">LEARNING PAUSED</string>
+    <string name="deep_viblyhz_expires_in">Expires in %s</string>
+    <string name="deep_viblyhz_expire_duration_title">Auto-disable after</string>
+    <string name="deep_viblyhz_expire_duration_subtitle">Learning resumes automatically after %s</string>
+    <string name="deep_viblyhz_save_history_title">Save to watch history</string>
+    <string name="deep_viblyhz_save_history_subtitle">Keep watch history without teaching recommendations</string>
+    <string name="deep_viblyhz_scrobble_title">Scrobble during Deep ViblyHz</string>
     <string name="taste_learning_paused">Deep ViblyHz is on, learning is paused</string>
-    <string name="deep_flow_scrobble_subtitle">Keep sending listens to Last.fm, Libre.fm and ListenBrainz</string>
-    <string name="deep_flow_on_search_title">Show on search</string>
-    <string name="deep_flow_on_search_subtitle">A Deep ViblyHz switch above recent searches</string>
-    <string name="deep_flow_long_press_hint">Long-press the ViblyHz logo or name on Home to switch Deep ViblyHz</string>
-    <string name="deep_flow_dialog_title">Pause Duration</string>
-    <string name="deep_flow_dialog_body">How long should learning stay paused?</string>
-    <string name="deep_flow_enabled_message">Deep ViblyHz enabled</string>
-    <string name="deep_flow_disabled_message">Deep ViblyHz disabled</string>
-    <string name="deep_flow_expired_message">Deep ViblyHz timer ended</string>
-    <string name="deep_flow_active_until_disabled">Deep ViblyHz stays active until you turn it off</string>
-    <string name="deep_flow_duration_never">Never</string>
-    <string name="deep_flow_duration_1h">1 hour</string>
-    <string name="deep_flow_duration_2h">2 hours</string>
-    <string name="deep_flow_duration_4h">4 hours</string>
-    <string name="deep_flow_duration_6h">6 hours</string>
-    <string name="deep_flow_duration_8h">8 hours</string>
-    <string name="deep_flow_duration_12h">12 hours</string>
-    <string name="deep_flow_duration_24h">24 hours</string>
-    <plurals name="deep_flow_duration_hours">
+    <string name="deep_viblyhz_scrobble_subtitle">Keep sending listens to Last.fm, Libre.fm and ListenBrainz</string>
+    <string name="deep_viblyhz_on_search_title">Show on search</string>
+    <string name="deep_viblyhz_on_search_subtitle">A Deep ViblyHz switch above recent searches</string>
+    <string name="deep_viblyhz_long_press_hint">Long-press the ViblyHz logo or name on Home to switch Deep ViblyHz</string>
+    <string name="deep_viblyhz_dialog_title">Pause Duration</string>
+    <string name="deep_viblyhz_dialog_body">How long should learning stay paused?</string>
+    <string name="deep_viblyhz_enabled_message">Deep ViblyHz enabled</string>
+    <string name="deep_viblyhz_disabled_message">Deep ViblyHz disabled</string>
+    <string name="deep_viblyhz_expired_message">Deep ViblyHz timer ended</string>
+    <string name="deep_viblyhz_active_until_disabled">Deep ViblyHz stays active until you turn it off</string>
+    <string name="deep_viblyhz_duration_never">Never</string>
+    <string name="deep_viblyhz_duration_1h">1 hour</string>
+    <string name="deep_viblyhz_duration_2h">2 hours</string>
+    <string name="deep_viblyhz_duration_4h">4 hours</string>
+    <string name="deep_viblyhz_duration_6h">6 hours</string>
+    <string name="deep_viblyhz_duration_8h">8 hours</string>
+    <string name="deep_viblyhz_duration_12h">12 hours</string>
+    <string name="deep_viblyhz_duration_24h">24 hours</string>
+    <plurals name="deep_viblyhz_duration_hours">
         <item quantity="one">%1$d hour</item>
         <item quantity="other">%1$d hours</item>
     </plurals>
@@ -1132,7 +1132,7 @@
     <string name="settings_item_export_data_subtitle">Backup your data</string>
     <string name="settings_item_import_data">Import Data</string>
     <string name="settings_item_import_data_subtitle">Restore from backup or import from other apps</string>
-    <string name="settings_item_about_flow">About ViblyHz</string>
+    <string name="settings_item_about_viblyhz">About ViblyHz</string>
     <string name="settings_item_about_flow_subtitle">Version, License, Contributors</string>
     <string name="settings_item_support">Support &amp; Donations</string>
     <string name="settings_item_support_subtitle">Help support the development of ViblyHz</string>
@@ -1217,9 +1217,9 @@
     <string name="app_icon_picker_subtitle">Choose a launcher icon style. The change takes effect immediately and the launcher will briefly refresh.</string>
     <string name="app_icon_picker_warning">Changing the icon may remove ViblyHz from your home screen for a moment. Add it back from the app drawer if needed.</string>
     <string name="app_icon_apply_toast">Icon updated - your launcher will refresh</string>
-    <string name="icon_name_flow_red">ViblyHz Red</string>
-    <string name="icon_name_flow_light">ViblyHz Light</string>
-    <string name="icon_name_flow_play">ViblyHz Play</string>
+    <string name="icon_name_viblyhz_red">ViblyHz Red</string>
+    <string name="icon_name_viblyhz_light">ViblyHz Light</string>
+    <string name="icon_name_viblyhz_play">ViblyHz Play</string>
     <string name="icon_name_amoled">AMOLED Dark</string>
     <string name="icon_name_monochrome">Monochrome</string>
     <string name="icon_name_ghost">Ghost</string>
@@ -2341,12 +2341,12 @@
     </plurals>
     <!-- Import Data Screen -->
     <string name="import_data_title">Import Data</string>
-    <string name="import_flow_backup_success">ViblyHz backup imported successfully</string>
-    <string name="import_flow_backup_failed_template">Failed to import ViblyHz backup: %1$s</string>
+    <string name="import_viblyhz_backup_success">ViblyHz backup imported successfully</string>
+    <string name="import_viblyhz_backup_failed_template">Failed to import ViblyHz backup: %1$s</string>
     <string name="import_newpipe_failed_template">Failed to import NewPipe backup: %1$s</string>
     <string name="import_youtube_failed_template">Failed to import YouTube backup: %1$s</string>
-    <string name="import_flow_backup_item_title">Import ViblyHz Backup</string>
-    <string name="import_flow_backup_desc">Restore your history, settings, and subscriptions from a ViblyHz backup file.</string>
+    <string name="import_viblyhz_backup_item_title">Import ViblyHz Backup</string>
+    <string name="import_viblyhz_backup_desc">Restore your history, settings, and subscriptions from a ViblyHz backup file.</string>
     <string name="import_from_newpipe">Import from NewPipe</string>
     <string name="import_from_newpipe_desc">Import subscriptions from a NewPipe export file (JSON).</string>
     <string name="import_from_libretube">Import from LibreTube</string>
@@ -2521,10 +2521,10 @@
     </plurals>
     <!-- Donations Screen -->
     <string name="support_donations_title">Support &amp; Donations</string>
-    <string name="support_flow_dev_title">Support ViblyHz Development</string>
-    <string name="support_flow_dev_desc">If ViblyHz is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
-    <string name="support_flow_open_collective">Support ViblyHz on Open Collective</string>
-    <string name="support_flow_patreon">Support ViblyHz on Patreon</string>
+    <string name="support_viblyhz_dev_title">Support ViblyHz Development</string>
+    <string name="support_viblyhz_dev_desc">If ViblyHz is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
+    <string name="support_viblyhz_open_collective">Support ViblyHz on Open Collective</string>
+    <string name="support_viblyhz_patreon">Support ViblyHz on Patreon</string>
     <string name="thank_you_support_message">Thank you for your support! ❤️</string>
     <string name="address_copied_toast">Address copied to clipboard</string>
     <string name="donation_address_clip_label">Donation Address</string>
@@ -2539,7 +2539,7 @@
     <string name="donation_prompt_never">Don\'t show again</string>
     <!-- About Screen -->
     <string name="about_creator">Creator</string>
-    <string name="about_creator_name">A-EDev</string>
+    <string name="about_creator_name">evrtzz7</string>
     <string name="about_website">Website</string>
     <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
@@ -2552,7 +2552,7 @@
     <string name="about_notices_summary">Word lists and code from other projects</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Changelog</string>
-    <string name="whats_new_in_flow">What\'s new in ViblyHz</string>
+    <string name="whats_new_in_viblyhz">What\'s new in ViblyHz</string>
     <string name="about_device_info">Device Info</string>
     <string name="gnu_license_full_title">GNU General Public License</string>
     <string name="loading_ellipsis">Loading...</string>
@@ -2609,7 +2609,7 @@
     <string name="remove_selected_playlist_text">They will be removed from this playlist.</string>
     <string name="remove_selected_watch_later_text">They will be removed from Watch later.</string>
     <!-- Onboarding -->
-    <string name="welcome_to_flow">Welcome to ViblyHz</string>
+    <string name="welcome_to_viblyhz">Welcome to ViblyHz</string>
     <string name="onboarding_subtitle">Tell us what you\'re interested in</string>
     <string name="onboarding_instructions">Select at least 3 topics to personalize your experience</string>
     <string name="onboarding_interests_title">What do you enjoy?</string>
@@ -2648,7 +2648,7 @@
     <string name="onboarding_step_interests">Interests</string>
     <string name="onboarding_step_channels">Channels</string>
     <string name="onboarding_step_import">Import</string>
-    <string name="onboarding_import_source_flow">ViblyHz backup</string>
+    <string name="onboarding_import_source_viblyhz">ViblyHz backup</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Everything here is optional. Settings has the same imports.</string>
     <string name="onboarding_import_done">Imported</string>
@@ -2712,7 +2712,7 @@
     <string name="category_science_nature">Science &amp; Nature</string>
     <string name="category_news_current_events">News &amp; Current Events</string>
     <!-- ViblyHz Personality Screen -->
-    <string name="flow_control_center">ViblyHz Control Center</string>
+    <string name="viblyhz_control_center">ViblyHz Control Center</string>
     <string name="action_refresh">Refresh</string>
     <string name="loading_neural_matrix">Loading Neural Matrix...</string>
     <string name="neural_interest_map_subtitle">Your neural interest map</string>
@@ -2756,7 +2756,7 @@
     <string name="stats_topics">Topics</string>
     <string name="empty_bubble_cloud_message">Watch some videos to populate your interest nebula!</string>
     <string name="export_profile_data">Export Profile Data</string>
-    <string name="flow_neural_profile_export_subject">ViblyHz Neural Profile Export</string>
+    <string name="viblyhz_neural_profile_export_subject">ViblyHz Neural Profile Export</string>
     <!-- Music Playlists Screen -->
     <string name="screen_title_music_library">Music Library</string>
     <string name="header_your_collection">Your Collection</string>
@@ -3232,7 +3232,7 @@
     <string name="download_menu_style_compact_desc">Editable title, dropdowns and thread count</string>
     <string name="download_ask_every_time_title">Ask every time</string>
     <string name="download_ask_every_time_summary">When off, Download uses your download quality</string>
-    <string name="share_download_with_flow">Download with ViblyHz</string>
+    <string name="share_download_with_viblyhz">Download with ViblyHz</string>
     <string name="share_download_not_a_video">Only videos can be downloaded from a shared link</string>
     <string name="downloads_storage_card_title">Storage summary</string>
     <string name="downloads_storage_card_summary">Show the space used and free at the top of Downloads</string>
@@ -3374,7 +3374,7 @@
     <string name="check_for_updates">Check for Updates</string>
     <string name="check_for_updates_subtitle">Tap to check for the latest version</string>
     <string name="checking_for_updates">Checking for updates…</string>
-    <string name="flow_is_up_to_date">ViblyHz is up to date!</string>
+    <string name="viblyhz_is_up_to_date">ViblyHz is up to date!</string>
     <string name="update_check_failed">Couldn\'t check for updates. Check your connection.</string>
     <!-- Export / Import ViblyHz Engine data (Settings + ImportDataScreen) -->
     <string name="export_engine_data">Export Engine Profile</string>
@@ -3721,7 +3721,7 @@
     <string name="sync_error_peer_also_receive">The other device is also set to Receive. Set it to Send, then try again.</string>
     <string name="sync_error_qr_expired">This code has expired. Ask the other device to create a fresh one. If codes keep expiring right away, check that the date and time are correct on both devices.</string>
     <string name="sync_error_qr_wrong_version">Incompatible app version on the other device.</string>
-    <string name="sync_error_qr_not_flow">That doesn\'t look like valid ViblyHz connection data.</string>
+    <string name="sync_error_qr_not_viblyhz">That doesn\'t look like valid ViblyHz connection data.</string>
     <string name="sync_error_qr_bad_address">The connection data is missing a valid network address.</string>
     <string name="sync_error_qr_not_local">This code points outside your local network, so ViblyHz won\'t connect to it. Only use codes shown by your own devices.</string>
     <string name="sync_error_no_peer">No device connected before the code expired. Check that both devices are on the same Wi-Fi, then try again.</string>
@@ -4233,7 +4233,7 @@
     <string name="no_match_found">No match found</string>
     <string name="recognition_error">Recognition failed</string>
     <string name="try_again">Try again</string>
-    <string name="search_in_flow">Search in ViblyHz</string>
+    <string name="search_in_viblyhz">Search in ViblyHz</string>
     <string name="recognition_from_file">From a file</string>
     <string name="recognition_file_unreadable">This file has no audio ViblyHz can read.</string>
     <string name="recognition_no_match_hint">No match. Try closer to the speaker.</string>
@@ -4279,7 +4279,7 @@
     <string name="discord_error_not_initialized">Discord Rich Presence has not initialized.</string>
     <string name="discord_error_enable_before_connect">Enable Discord Rich Presence before connecting an account.</string>
     <string name="discord_error_unavailable">Discord Rich Presence is unavailable in this build.</string>
-    <string name="discord_error_open_flow">Open ViblyHz before connecting Discord.</string>
+    <string name="discord_error_open_viblyhz">Open ViblyHz before connecting Discord.</string>
     <string name="discord_error_connection_in_progress">A Discord connection is already in progress.</string>
     <string name="discord_error_login_timeout">Discord sign-in timed out.</string>
     <string name="discord_error_login_cancelled">Discord connection was cancelled.</string>
@@ -4452,7 +4452,7 @@
     <string name="ui_navigate">Navigate</string>
     <string name="ui_options">Options</string>
     <string name="ui_selected">Selected</string>
-    <string name="ui_flow_logo">ViblyHz logo</string>
+    <string name="ui_viblyhz_logo">ViblyHz logo</string>
     <string name="ui_list_view">List view</string>
     <string name="ui_grid_view">Grid view</string>
     <string name="ui_back">Back</string>
@@ -5243,7 +5243,7 @@
     <string name="settings_backup_tab_auto">Automatic</string>
     <string name="settings_backup_full">Full backup</string>
     <string name="settings_backup_individual">Individual exports</string>
-    <string name="settings_backup_restore_flow">Restore from ViblyHz</string>
+    <string name="settings_backup_restore_viblyhz">Restore from ViblyHz</string>
     <string name="settings_backup_source_youtube">YouTube and Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>

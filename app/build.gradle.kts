@@ -51,7 +51,7 @@ fun translatedLocaleTags(): List<String> =
         .sorted()
 
 android {
-    namespace = "io.github.aedev.flow"
+    namespace = "com.viblyhz"
     compileSdk {
         version = release(37) { minorApiLevel = 1 }
     }
@@ -60,7 +60,7 @@ android {
         applicationId = "com.viblyhz"
         minSdk = 26
         targetSdk = 36
-        versionCode = 101
+        versionCode = 103
         versionName = "0.0.1"
 
         buildConfigField("int", "NIGHTLY_RUN", "0")
@@ -69,7 +69,7 @@ android {
         buildConfigField("String", "LASTFM_API_KEY", "\"${secretValue("lastfmApiKey", "lastfm.apiKey", "LASTFM_API_KEY")}\"")
         buildConfigField("String", "LASTFM_API_SECRET", "\"${secretValue("lastfmApiSecret", "lastfm.apiSecret", "LASTFM_API_SECRET")}\"")
 
-        testInstrumentationRunner = "io.github.aedev.flow.HiltTestRunner"
+        testInstrumentationRunner = "com.viblyhz.HiltTestRunner"
         vectorDrawables {
             useSupportLibrary = true
         }
@@ -154,8 +154,8 @@ android {
             isDebuggable = true
             isMinifyEnabled = false
             isShrinkResources = false
-            // `-Pflow.unitTestCoverage` turns on JaCoCo for the unit tests (createGithubDebugUnitTestCoverageReport).
-            enableUnitTestCoverage = providers.gradleProperty("flow.unitTestCoverage").isPresent
+            // `-Pviblyhz.unitTestCoverage` turns on JaCoCo for the unit tests (createGithubDebugUnitTestCoverageReport).
+            enableUnitTestCoverage = providers.gradleProperty("viblyhz.unitTestCoverage").isPresent
         }
         release {
             buildConfigField("String", "UPDATE_CHANNEL", "\"stable\"")
@@ -187,7 +187,7 @@ android {
             initWith(getByName("release"))
             // PR runs carry the nightly key too, so their own id keeps a test build from installing over a
             // tester's nightly, which the next nightly would then open with an older schema (#1854).
-            applicationIdSuffix = if (providers.gradleProperty("flow.prBuild").isPresent) ".nightly.pr" else ".nightly"
+            applicationIdSuffix = if (providers.gradleProperty("viblyhz.prBuild").isPresent) ".nightly.pr" else ".nightly"
             versionNameSuffix = "-nightly"
             matchingFallbacks += "release"
             buildConfigField("String", "UPDATE_CHANNEL", "\"nightly\"")
@@ -278,7 +278,7 @@ androidComponents {
     onVariants(selector().withBuildType("nightly")) { variant ->
         val run = providers.environmentVariable("GITHUB_RUN_NUMBER").map(String::toInt)
         val sha = providers.environmentVariable("GITHUB_SHA").map { it.take(7) }
-        val base = providers.gradleProperty("flow.nightlyBaseVersion")
+        val base = providers.gradleProperty("viblyhz.nightlyBaseVersion")
         variant.outputs.forEach { output ->
             val localCode = output.versionCode.get()
             val localName = output.versionName.get()
