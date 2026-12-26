@@ -16,7 +16,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import java.io.File
 
 /**
- * Real video titles, read from the InnerTube responses already committed under src/test/resources,
+ * Real video titles, read from the InnerTube responses already committed under src/testes_unitarios/resources,
  * so text metrics also run on titles nobody wrote for a benchmark.
  */
 internal object RealTitleCorpus {
@@ -26,7 +26,7 @@ internal object RealTitleCorpus {
     // Local captures that git ignores, so every checkout and CI read the same titles.
     private val ignoredFolders = setOf("explore", "shorts")
 
-    val titles: List<String> by lazy { load(File("src/test/resources")) }
+    val titles: List<String> by lazy { load(File("src/testes_unitarios/resources")) }
 
     fun load(root: File): List<String> {
         val byVideo = LinkedHashMap<String, String>()

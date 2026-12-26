@@ -15,7 +15,7 @@ import org.junit.Test
 
 /**
  * The four rules every feed grid shares, as pure logic. Video cards call `hiltViewModel()`
- * unconditionally and `src/test` has no Hilt infrastructure, so layout is asserted here rather than
+ * unconditionally and `src/testes_unitarios` has no Hilt infrastructure, so layout is asserted here rather than
  * by rendering one.
  */
 class FeedGridPlanTest {

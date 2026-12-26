@@ -81,7 +81,7 @@ class KeySpecTablesTest {
     fun `the tables Flow Desktop reads match the code`() {
         val json = Json { prettyPrint = true }
         val text = json.encodeToString(JsonObject.serializer(), tables()) + "\n"
-        val file = File("src/test/resources/neuro/key_spec_tables.json")
+        val file = File("src/testes_unitarios/resources/neuro/key_spec_tables.json")
         if (System.getenv("NEURO_WRITE_TABLES") == "1") file.writeText(text)
 
         assertWithMessage("run the test with NEURO_WRITE_TABLES=1").that(file.readText()).isEqualTo(text)
@@ -111,7 +111,7 @@ class KeySpecTablesTest {
         val text =
             "# key language, folded word, key (NeuroTokenizer.keyOf). Written by KeySpecTablesTest.\n" +
                 lines.joinToString("\n", postfix = "\n")
-        val file = File("src/test/resources/neuro/stem_golden.tsv")
+        val file = File("src/testes_unitarios/resources/neuro/stem_golden.tsv")
         if (System.getenv("NEURO_WRITE_TABLES") == "1") file.writeText(text)
 
         assertWithMessage("run the test with NEURO_WRITE_TABLES=1").that(file.readText()).isEqualTo(text)
@@ -124,7 +124,7 @@ class KeySpecTablesTest {
             ) { (label, title) ->
                 "$label\t$title\t${NeuroLanguages.detectText(title).orEmpty()}"
             }
-        val detectedFile = File("src/test/resources/neuro/language_detected.tsv")
+        val detectedFile = File("src/testes_unitarios/resources/neuro/language_detected.tsv")
         if (System.getenv("NEURO_WRITE_TABLES") == "1") detectedFile.writeText(detected)
 
         assertWithMessage("run the test with NEURO_WRITE_TABLES=1").that(detectedFile.readText()).isEqualTo(detected)

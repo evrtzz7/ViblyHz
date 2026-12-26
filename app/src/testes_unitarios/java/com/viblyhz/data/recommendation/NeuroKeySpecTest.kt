@@ -28,7 +28,7 @@ class NeuroKeySpecTest {
 
     @Test
     fun `every golden case reads as the spec says`() {
-        val golden = Json.parseToJsonElement(File("src/test/resources/neuro/key_spec_golden.json").readText()).jsonObject
+        val golden = Json.parseToJsonElement(File("src/testes_unitarios/resources/neuro/key_spec_golden.json").readText()).jsonObject
         assertThat(golden.getValue("keySpec").jsonPrimitive.content).isEqualTo(NeuroKeySpec.VERSION.toString())
         val cases = golden.getValue("cases").jsonArray.map { it.jsonObject }
         assertThat(cases.size).isAtLeast(60)

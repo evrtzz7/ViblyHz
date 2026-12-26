@@ -9,7 +9,7 @@ package com.viblyhz.data.recommendation
 
 /**
  * Key spec 3: how text becomes the keys the engine learns, ranks and syncs by. ViblyHz Desktop
- * implements the same stages, and both pass app/src/test/resources/neuro/key_spec_golden.json.
+ * implements the same stages, and both pass app/src/testes_unitarios/resources/neuro/key_spec_golden.json.
  *
  * 1. Fold ([NeuroText.fold]): NFKC, small capitals, lowercase. ’ ‘ ʼ ` ´ read as ', Turkish İ as i,
  *    and the emoji joiners U+FE0F and U+200D are dropped. Hant folds to Hans

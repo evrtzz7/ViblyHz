@@ -60,7 +60,7 @@ android {
         applicationId = "com.viblyhz"
         minSdk = 26
         targetSdk = 36
-        versionCode = 106
+        versionCode = 107
         versionName = "0.0.1"
 
         buildConfigField("int", "NIGHTLY_RUN", "0")
@@ -197,7 +197,19 @@ android {
     }
 
     sourceSets {
-        getByName("androidTest").assets.directories.add("$projectDir/schemas")
+        // Pastas de teste com nomes próprios. Ver o README.md dentro de cada uma.
+        getByName("test") {
+            java.setSrcDirs(listOf("src/testes_unitarios/java"))
+            resources.setSrcDirs(listOf("src/testes_unitarios/resources"))
+        }
+        getByName("androidTest") {
+            java.setSrcDirs(listOf("src/testes_aparelho/java"))
+            assets.directories.add("$projectDir/schemas")
+        }
+        // Variantes de flavor: findByName não quebra o build se o conjunto não existir.
+        findByName("testGithub")?.java?.setSrcDirs(listOf("src/testes_unitarios_github/java"))
+        findByName("testFoss")?.java?.setSrcDirs(listOf("src/testes_unitarios_foss/java"))
+        findByName("androidTestGithub")?.java?.setSrcDirs(listOf("src/testes_aparelho_github/java"))
     }
 
     compileOptions {

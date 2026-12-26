@@ -16,7 +16,7 @@ import org.junit.Test
 import java.io.File
 
 /**
- * The title reader against src/test/resources/neuro/title_reader_golden.json: the titles of
+ * The title reader against src/testes_unitarios/resources/neuro/title_reader_golden.json: the titles of
  * [com.viblyhz.data.recommendation.eval.RealTitleCorpus] and written examples, each with what
  * the rules of the title-reading test make of it (#907). The reader must match every line.
  */
@@ -50,7 +50,7 @@ class NeuroTitleReaderTest {
     private val tokenizer = NeuroTokenizer()
     private val reader = NeuroTitleReader(tokenizer)
     private val golden: Golden by lazy {
-        Json { ignoreUnknownKeys = true }.decodeFromString(File("src/test/resources/neuro/title_reader_golden.json").readText())
+        Json { ignoreUnknownKeys = true }.decodeFromString(File("src/testes_unitarios/resources/neuro/title_reader_golden.json").readText())
     }
 
     private fun case(title: String): Case {
