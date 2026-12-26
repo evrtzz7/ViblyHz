@@ -1976,7 +1976,11 @@
     <string name="about_website">網站</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">原始碼與問題回報</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">核心擷取函式庫</string>
@@ -3230,7 +3234,11 @@
     <string name="update_action_allow">允許安裝</string>
     <string name="update_action_install">安裝更新</string>
     <string name="update_action_installing">安裝中</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">請允許 Flow 安裝更新，Android 只會詢問一次。</string>
+=======
+    <string name="update_permission_notice">請允許 ViblyHz 安裝更新，Android 只會詢問一次。</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">下載已中斷，請檢查網路連線後再試一次。</string>
     <string name="update_failed_storage">儲存空間不足，無法安裝更新。</string>
     <string name="update_failed_checksum">檔案與發行版本不符，已刪除，請再試一次。</string>
@@ -5085,7 +5093,11 @@
     <string name="ai_lists_status_count">%1$s 個頻道與 %2$s 位藝人，更新於 %3$s</string>
     <string name="ai_lists_status_count_now">%1$s 個頻道與 %2$s 位藝人，剛剛更新</string>
     <string name="ai_music_attribution_soul_title">音樂清單提供者：Soul Over AI</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">CC BY 4.0，經 Flow 修改</string>
+=======
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0，經 ViblyHz 修改</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">音樂清單提供者：Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT，© CennoxX</string>
     <string name="lyrics_repeat_count">(×%1$d)</string>
@@ -5164,7 +5176,11 @@
     <plurals name="playlists_imported">
         <item quantity="other">已匯入 %d 個播放清單</item>
     </plurals>
+<<<<<<< HEAD
     <string name="newpipe_extractor_credit">Flow 的影片擷取功能起源於此</string>
+=======
+    <string name="newpipe_extractor_credit">ViblyHz 的影片擷取功能起源於此</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="error_members_only">會員專屬影片</string>
     <string name="error_members_only_hint">加入這個頻道即可觀看。</string>
     <string name="error_copyright_removed">因著作權問題遭到移除</string>

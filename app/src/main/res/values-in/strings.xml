@@ -1873,7 +1873,11 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="equalizer">Ekualiser</string>
     <string name="action_save_preset">Simpan prasetel</string>
@@ -2888,7 +2892,11 @@
     <string name="update_action_allow">Izinkan penginstalan</string>
     <string name="update_action_install">Instal pembaruan</string>
     <string name="update_action_installing">Menginstal</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Izinkan Flow menginstal pembaruan. Android hanya meminta izin ini satu kali.</string>
+=======
+    <string name="update_permission_notice">Izinkan ViblyHz menginstal pembaruan. Android hanya meminta izin ini satu kali.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Unduhan berhenti. Periksa koneksi Anda dan coba lagi.</string>
     <string name="update_failed_storage">Ruang penyimpanan tidak cukup untuk pembaruan.</string>
     <string name="update_failed_checksum">File tidak cocok dengan rilis sehingga telah dihapus. Coba lagi.</string>

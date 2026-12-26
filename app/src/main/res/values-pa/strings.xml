@@ -1816,7 +1816,11 @@
     <string name="about_website">ਵੈੱਬਸਾਈਟ</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">ਸਰੋਤ ਕੋਡ ਅਤੇ ਮੁੱਦੇ</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">ਕੋਰ ਐਕਸਟਰੈਕਸ਼ਨ ਲਾਇਬ੍ਰੇਰੀ</string>
@@ -3532,7 +3536,11 @@
     <string name="update_action_allow">ਸਥਾਪਨਾ ਦੀ ਆਗਿਆ ਦਿਓ</string>
     <string name="update_action_install">ਅੱਪਡੇਟ ਸਥਾਪਤ ਕਰੋ</string>
     <string name="update_action_installing">ਇੰਸਟਾਲ ਕਰ ਰਿਹਾ ਹੈ</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Flow ਨੂੰ ਅੱਪਡੇਟ ਸਥਾਪਤ ਕਰਨ ਦਿਓ। Android ਇੱਕ ਵਾਰ ਇਸ ਲਈ ਪੁੱਛਦਾ ਹੈ.</string>
+=======
+    <string name="update_permission_notice">ViblyHz ਨੂੰ ਅੱਪਡੇਟ ਸਥਾਪਤ ਕਰਨ ਦਿਓ। Android ਇੱਕ ਵਾਰ ਇਸ ਲਈ ਪੁੱਛਦਾ ਹੈ.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">ਡਾਊਨਲੋਡ ਬੰਦ ਹੋ ਗਿਆ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="update_failed_storage">ਅੱਪਡੇਟ ਲਈ ਲੋੜੀਂਦੀ ਥਾਂ ਨਹੀਂ ਹੈ।</string>
     <string name="update_failed_checksum">ਫਾਈਲ ਰੀਲੀਜ਼ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ, ਇਸਲਈ ਇਸਨੂੰ ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ। ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ.</string>

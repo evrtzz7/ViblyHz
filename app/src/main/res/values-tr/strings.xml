@@ -2812,7 +2812,11 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_notices">Açık kaynak bildirimleri</string>
     <string name="about_notices_summary">Diğer projelerden kelime listeleri ve kodlar</string>
     <string name="about_license_name">GNU GPL v3</string>
@@ -3542,7 +3546,11 @@
     <string name="update_action_allow">Yüklemelere izin ver</string>
     <string name="update_action_install">Güncellemeyi yükle</string>
     <string name="update_action_installing">Yükleniyor</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Flow\'un güncellemeleri yüklemesine izin ver. Android bunu bir kez sorar.</string>
+=======
+    <string name="update_permission_notice">ViblyHz\'un güncellemeleri yüklemesine izin ver. Android bunu bir kez sorar.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">İndirme durdu. Bağlantını kontrol et ve tekrar dene.</string>
     <string name="update_failed_storage">Güncelleme için yeterli alan yok.</string>
     <string name="update_failed_checksum">Dosya sürümle eşleşmediğinden silindi. Tekrar dene.</string>
@@ -4972,7 +4980,11 @@
     <string name="ai_lists_status_count">%1$s kanal ve %2$s sanatçı, %3$s itibarıyla güncellendi</string>
     <string name="ai_lists_status_count_now">%1$s kanal ve %2$s sanatçı, az önce güncellendi</string>
     <string name="ai_music_attribution_soul_title">Soul Over AI\'a göre müzik listesi</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, Flow tarafından değiştirildi</string>
+=======
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, ViblyHz tarafından değiştirildi</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Spotify AI Blocker\'a göre müzik listesi</string>
     <string name="ai_list_source_title">Liste kaynağı</string>
     <string name="ai_list_source_dialog_body">Listeyi yayınlayan başka bir sunucu kullanın; örneğin kendi barındırdığınız bir sunucu. ViblyHz\'un sunucusunu kullanmak için URL\'yi boş bırakın.</string>
@@ -5066,7 +5078,11 @@
     <string name="player_settings_ambient_motion_responsive">Duyarlı</string>
     <string name="dearrow_thumbnails_only">Yükleyen küçük resimleri yok</string>
     <string name="dearrow_thumbnails_only_subtitle">Yükleyicinin küçük resmini asla gösterme</string>
+<<<<<<< HEAD
     <string name="newpipe_extractor_credit">Flow\'un YouTube çıkarımının başladığı yer</string>
+=======
+    <string name="newpipe_extractor_credit">ViblyHz\'un YouTube çıkarımının başladığı yer</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="player_zoomed_to_fill">Dolduracak şekilde yakınlaştırıldı</string>
     <string name="player_seek_release_to_cancel">İptal etmek için bırakın</string>
     <string name="dlna_google_cast_unsupported">Chromecast ve diğer Google Cast cihazları desteklenmiyor.</string>

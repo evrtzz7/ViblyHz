@@ -2711,7 +2711,11 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_notices">Açıq mənbə bildirişləri</string>
     <string name="about_notices_summary">Digər layihələrdən söz siyahıları və kod</string>
     <string name="about_license_name">GNU GPL v3</string>
@@ -3643,7 +3647,11 @@
     <string name="update_action_allow">Quraşdırmalara icazə ver</string>
     <string name="update_action_install">Yeniləməni quraşdır</string>
     <string name="update_action_installing">Quraşdırılır</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Flow-a yeniləmələri quraşdırmağa icazə verin. Android bunu bir dəfə soruşur.</string>
+=======
+    <string name="update_permission_notice">ViblyHz-a yeniləmələri quraşdırmağa icazə verin. Android bunu bir dəfə soruşur.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Yükləmə dayandı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
     <string name="update_failed_storage">Yeniləmə üçün kifayət qədər yaddaş sahəsi yoxdur.</string>
     <string name="update_failed_checksum">Fayl buraxılış versiyası ilə uyğun gəlmədi, ona görə də silindi. Yenidən cəhd edin.</string>
@@ -5114,7 +5122,11 @@
     <string name="ai_lists_status_count">%1$s kanal və %2$s ifaçı, yeniləndi: %3$s</string>
     <string name="ai_lists_status_count_now">%1$s kanal və %2$s ifaçı, indicə yeniləndi</string>
     <string name="ai_music_attribution_soul_title">Soul Over AI tərəfindən musiqi siyahısı</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, Flow tərəfindən dəyişdirilib</string>
+=======
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, ViblyHz tərəfindən dəyişdirilib</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Spotify AI Blocker tərəfindən musiqi siyahısı</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_music_artist_listed">Bu sənətçi Sİ musiqi siyahısındadır</string>
@@ -5212,7 +5224,11 @@
     <string name="dearrow_thumbnails_only">Yükləyənin miniatürləri yoxdur</string>
     <string name="dearrow_thumbnails_only_subtitle">Yükləyicinin miniatürünü heç vaxt göstərmə</string>
     <string name="error_members_only">Yalnız üzvlər videosu</string>
+<<<<<<< HEAD
     <string name="newpipe_extractor_credit">Flow-un YouTube çıxarışı harada başladı</string>
+=======
+    <string name="newpipe_extractor_credit">ViblyHz-un YouTube çıxarışı harada başladı</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="error_members_only_hint">İzləmək üçün YouTube-da bu kanala qoşul.</string>
     <string name="error_copyright_removed">Müəllif hüquqları üçün silindi</string>
     <string name="error_copyright_removed_hint">%1$s YouTube-un bu videonu silməsini istədi.</string>

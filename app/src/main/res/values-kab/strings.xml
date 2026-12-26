@@ -1814,7 +1814,11 @@
     <string name="about_website">Asmel web</string>
     <string name="about_website_address">tazzla-tube.org</string>
     <string name="about_reddit">Rẓemt</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Aneɣmas n ufus d tegnit</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Tamkarḍit tamezwarut n tegniḍt</string>
@@ -3533,7 +3537,11 @@
     <string name="update_action_allow">Ǧǧemt ibeddalen</string>
     <string name="update_action_install">Ḥebbṛet agrawli</string>
     <string name="update_action_installing">Yesbeddlen</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Ǧǧet i Flow ad yesbeddeḍ tiḥebsiwin. Android yeqqar-d aya tikkelt.</string>
+=======
+    <string name="update_permission_notice">Ǧǧet i ViblyHz ad yesbeddeḍ tiḥebsiwin. Android yeqqar-d aya tikkelt.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Yeqqel usekles. Ttxil-d tlelli-inek, ɛreḍ tikkelt nniḍen.</string>
     <string name="update_failed_storage">Ulac ddeqs n tallunt i usnulfu-nni.</string>
     <string name="update_failed_checksum">Agdawal ur t-tettemlil ara d asfel, dɣa yettwaḥeṛṛu. Ɛreḍ tikkelt nniḍen.</string>

@@ -1207,7 +1207,11 @@
     <string name="about_website">Trang web</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Mã nguồn &amp; báo lỗi</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Thư viện trích xuất cốt lõi</string>
@@ -3654,7 +3658,11 @@
     <string name="update_action_allow">Cho phép cài đặt</string>
     <string name="update_action_install">Cài đặt bản cập nhật</string>
     <string name="update_action_installing">Đang cài đặt</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Cho phép Flow cài đặt bản cập nhật. Android chỉ hỏi một lần.</string>
+=======
+    <string name="update_permission_notice">Cho phép ViblyHz cài đặt bản cập nhật. Android chỉ hỏi một lần.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Quá trình tải đã dừng. Kiểm tra kết nối và thử lại.</string>
     <string name="update_failed_storage">Không đủ dung lượng cho bản cập nhật.</string>
     <string name="update_failed_checksum">Tệp không khớp với bản phát hành nên đã bị xóa. Hãy thử lại.</string>
@@ -4517,7 +4525,11 @@
     <string name="mini_player_action_smaller">Thu nhỏ</string>
     <string name="mini_player_action_next_corner">Chuyển sang góc tiếp theo</string>
     <string name="mini_player_action_tuck">Ẩn sang mép màn hình</string>
+<<<<<<< HEAD
     <string name="newpipe_extractor_credit">Nơi Flow bắt đầu phát triển tính năng trích xuất dữ liệu YouTube</string>
+=======
+    <string name="newpipe_extractor_credit">Nơi ViblyHz bắt đầu phát triển tính năng trích xuất dữ liệu YouTube</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="player_zoomed_to_fill">Đã phóng to để lấp đầy màn hình</string>
     <string name="player_seek_release_to_cancel">Thả ra để hủy</string>
     <string name="error_members_only">Video chỉ dành cho hội viên</string>

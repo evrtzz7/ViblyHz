@@ -185,7 +185,11 @@
     <string name="notif_type_reminders">تذكيرات وقت استخدام الشاشة</string>
     <string name="notif_type_reminders_subtitle">تذكيرات بمواعيد النوم و الإستراحة من إدارة الوقت</string>
     <string name="notif_type_updates">تحديثات التطبيق</string>
+<<<<<<< HEAD
     <string name="notif_type_updates_subtitle">نبهني عندما يتوفر تحديث جديد لFlow</string>
+=======
+    <string name="notif_type_updates_subtitle">نبهني عندما يتوفر تحديث جديد لViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="notif_type_general">الإشعارات العامة</string>
     <string name="notif_type_general_subtitle">تنبيهات وإعلانات متنوعة من التطبيق</string>
     <string name="notif_system_settings">إعدادات إشعارات النظام</string>
@@ -757,7 +761,11 @@
     <string name="stats_topics">المواضيع</string>
     <string name="empty_bubble_cloud_message">شاهد بعض الفيديوهات لتوسيع دائرة اهتمامك!</string>
     <string name="export_profile_data">تصدير بيانات الملف الشخصي</string>
+<<<<<<< HEAD
     <string name="flow_neural_profile_export_subject">تصدير ملف تعريف التدفق العصبي لFlow</string>
+=======
+    <string name="flow_neural_profile_export_subject">تصدير ملف تعريف التدفق العصبي لViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="screen_title_music_library">مكتبة الموسيقى</string>
     <string name="header_your_collection">مجموعتك</string>
     <string name="subtitle_liked_music">الأغاني المفضلة لديك</string>
@@ -1612,7 +1620,11 @@
     <string name="live_chat_show">إظهار الدردشة</string>
     <string name="live_chat_hide">إخفاء الدردشة</string>
     <string name="live_chat_jump_to_latest">إنتقل إلى أحدث رسالة دردشة</string>
+<<<<<<< HEAD
     <string name="donation_prompt_title">هل تستمتع بFlow؟</string>
+=======
+    <string name="donation_prompt_title">هل تستمتع بViblyHz؟</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="donation_prompt_message">ViblyHz مجاني ومفتوح المصدر وخالٍ من الإعلانات. إذا كان ViblyHz يستحق مكانًا على هاتفك، فإن القليل من الدعم يساعد على استمراره.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">إدعم التطوير</string>
@@ -2123,7 +2135,11 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="discord_presence_risk_dialog_body">عند الاتصال، تمنح ViblyHz رمز Discord الخاص بك. يبقى مشفّرًا على هذا الجهاز ولا يُرسل إلا إلى Discord. تخالف هذه الطريقة شروط خدمة Discord، لذا قد يتم تقييد حسابك أو حظره.</string>
     <string name="discord_presence_risk_accept">أنا أفهم، اتصل</string>
@@ -3159,7 +3175,11 @@
     <string name="update_action_allow">السماح بالتثبيت</string>
     <string name="update_action_install">تثبيت التحديث</string>
     <string name="update_action_installing">جارٍ التثبيت</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">السماح لـ Flow بتثبيت التحديثات. سيطلب Android هذا الإذن مرة واحدة.</string>
+=======
+    <string name="update_permission_notice">السماح لـ ViblyHz بتثبيت التحديثات. سيطلب Android هذا الإذن مرة واحدة.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">توقف التنزيل. تحقق من اتصالك وحاول مرة أخرى.</string>
     <string name="update_failed_storage">لا توجد مساحة كافية للتحديث.</string>
     <string name="update_failed_checksum">لم يتطابق الملف مع الإصدار، لذا تم حذفه. حاول مرة أخرى.</string>
@@ -5658,7 +5678,11 @@
     <string name="ai_lists_status_count">%1$s قناة و%2$s فنان، آخر تحديث %3$s</string>
     <string name="ai_lists_status_count_now">%1$s قناة و%2$s فنان، تم التحديث للتو</string>
     <string name="ai_music_attribution_soul_title">قائمة الموسيقى من Soul Over AI</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">رخصة CC BY 4.0، مع تعديلات من Flow</string>
+=======
+    <string name="ai_music_attribution_soul_summary">رخصة CC BY 4.0، مع تعديلات من ViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">قائمة الموسيقى من Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="content_settings_hide_watched_suggestions_title">إخفاء الفيديوهات التي شاهدتها من الاقتراحات</string>
@@ -5756,7 +5780,11 @@
     <string name="player_settings_ambient_motion_subtitle">مدى سرعة تفاعل الألوان مع الفيديو</string>
     <string name="player_settings_ambient_motion_smooth">سلس</string>
     <string name="player_settings_ambient_motion_responsive">سريع الاستجابة</string>
+<<<<<<< HEAD
     <string name="newpipe_extractor_credit">من أين بدأ استخراج YouTube في Flow</string>
+=======
+    <string name="newpipe_extractor_credit">من أين بدأ استخراج YouTube في ViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="player_zoomed_to_fill">تكبير لملء الشاشة</string>
     <string name="player_seek_release_to_cancel">أفلِت للإلغاء</string>
     <string name="error_members_only">فيديو للأعضاء فقط</string>

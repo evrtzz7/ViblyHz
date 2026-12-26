@@ -1026,7 +1026,11 @@
     <string name="settings_reset_everything">Reset Everything</string>
     <string name="settings_analyzing_interactions">Analyzing your interactions...</string>
     <string name="settings_view_analytics">View Analytics</string>
+<<<<<<< HEAD
     <!-- Deep Flow Mode -->
+=======
+    <!-- Deep ViblyHz Mode -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="deep_flow_mode_title">Deep ViblyHz Mode</string>
     <string name="deep_flow_mode_subtitle">Pause learning and search history</string>
     <string name="deep_flow_learning_paused">LEARNING PAUSED</string>
@@ -2543,10 +2547,17 @@
     <string name="about_website">Website</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
     <string name="github_subtitle">Source code &amp; Issues</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_credit">Where Flow\'s YouTube extraction began</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+    <string name="github_subtitle">Source code &amp; Issues</string>
+    <string name="newpipe_extractor_title">NewPipe Extractor</string>
+    <string name="newpipe_extractor_credit">Where ViblyHz\'s YouTube extraction began</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license">License</string>
     <string name="about_notices">Open source notices</string>
     <string name="about_notices_summary">Word lists and code from other projects</string>
@@ -2711,7 +2722,11 @@
     <string name="category_creative">Creative</string>
     <string name="category_science_nature">Science &amp; Nature</string>
     <string name="category_news_current_events">News &amp; Current Events</string>
+<<<<<<< HEAD
     <!-- Flow Personality Screen -->
+=======
+    <!-- ViblyHz Personality Screen -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="flow_control_center">ViblyHz Control Center</string>
     <string name="action_refresh">Refresh</string>
     <string name="loading_neural_matrix">Loading Neural Matrix...</string>
@@ -3376,7 +3391,11 @@
     <string name="checking_for_updates">Checking for updates…</string>
     <string name="flow_is_up_to_date">ViblyHz is up to date!</string>
     <string name="update_check_failed">Couldn\'t check for updates. Check your connection.</string>
+<<<<<<< HEAD
     <!-- Export / Import Flow Engine data (Settings + ImportDataScreen) -->
+=======
+    <!-- Export / Import ViblyHz Engine data (Settings + ImportDataScreen) -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="export_engine_data">Export Engine Profile</string>
     <string name="export_engine_data_subtitle">Back up your AI personality &amp; learning data</string>
     <string name="export_engine_success">Engine profile exported successfully</string>
@@ -4613,7 +4632,11 @@
     <string name="update_action_install">Install update</string>
     <string name="update_action_installing">Installing</string>
     <string name="update_action_finish">Finish installing</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Allow Flow to install updates. Android asks for this once.</string>
+=======
+    <string name="update_permission_notice">Allow ViblyHz to install updates. Android asks for this once.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">The download stopped. Check your connection and try again.</string>
     <string name="update_failed_storage">There is not enough space for the update.</string>
     <string name="update_failed_checksum">The file did not match the release, so it was deleted. Try again.</string>
@@ -5477,7 +5500,11 @@
     <string name="diagnostics_engine_queries_none">None yet</string>
     <string name="taste_starter_searches">Starter searches</string>
     <string name="taste_starter_searches_detail">%1$s. Used until ViblyHz learns what you watch.</string>
+<<<<<<< HEAD
     <!-- Flow Recap -->
+=======
+    <!-- ViblyHz Recap -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="recap_title">ViblyHz Recap</string>
     <string name="recap_summary">What you watched and listened to, month by month</string>
     <string name="recap_keywords">wrapped, stats, statistics, recap, year in review, watch time, listening time, most watched, top artists</string>
@@ -5999,7 +6026,11 @@
     <string name="ai_lists_status_count">%1$s channels and %2$s artists, updated %3$s</string>
     <string name="ai_lists_status_count_now">%1$s channels and %2$s artists, updated just now</string>
     <string name="ai_music_attribution_soul_title">Music list by Soul Over AI</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by Flow</string>
+=======
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by ViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Music list by Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_list_source_title">List source</string>

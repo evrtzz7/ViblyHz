@@ -1813,7 +1813,11 @@
     <string name="about_website">وب سایت</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">کد منبع و مسائل</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">کتابخانه استخراج هسته</string>
@@ -3532,7 +3536,11 @@
     <string name="update_action_allow">اجازه نصب</string>
     <string name="update_action_install">آپدیت را نصب کنید</string>
     <string name="update_action_installing">در حال نصب</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">به Flow اجازه دهید بهروزرسانیها را نصب کند. Android یک بار این را می خواهد.</string>
+=======
+    <string name="update_permission_notice">به ViblyHz اجازه دهید بهروزرسانیها را نصب کند. Android یک بار این را می خواهد.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">دانلود متوقف شد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="update_failed_storage">فضای کافی برای آپدیت وجود ندارد.</string>
     <string name="update_failed_checksum">فایل با نسخه مطابقت نداشت، بنابراین حذف شد. دوباره امتحان کنید.</string>

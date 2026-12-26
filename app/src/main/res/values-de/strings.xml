@@ -1444,7 +1444,11 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow.aedev.me</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Quellcode &amp; Probleme</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="about_license_name">GNU GPL v3</string>
@@ -3581,7 +3585,11 @@
     <string name="update_action_allow">Installationen zulassen</string>
     <string name="update_action_install">Update installieren</string>
     <string name="update_action_installing">Installieren</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Erlauben Sie Flow, Updates zu installieren. Android fragt einmal danach.</string>
+=======
+    <string name="update_permission_notice">Erlauben Sie ViblyHz, Updates zu installieren. Android fragt einmal danach.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Der Download wurde gestoppt. Überprüfen Sie Ihre Verbindung und versuchen Sie es erneut.</string>
     <string name="update_failed_storage">Es ist nicht genügend Speicherplatz für das Update vorhanden.</string>
     <string name="update_failed_checksum">Die Datei entsprach nicht der Veröffentlichung und wurde daher gelöscht. Versuchen Sie es erneut.</string>

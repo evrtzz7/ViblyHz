@@ -1837,7 +1837,11 @@
     <string name="about_website">Veebisait</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Lähtekood ja probleemid</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Tuuma ekstraheerimise raamatukogu</string>
@@ -3540,7 +3544,11 @@
     <string name="update_action_allow">Luba installid</string>
     <string name="update_action_install">Installige värskendus</string>
     <string name="update_action_installing">Paigaldamine</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Luba Flow-l värskendusi installida. Android küsib seda üks kord.</string>
+=======
+    <string name="update_permission_notice">Luba ViblyHz-l värskendusi installida. Android küsib seda üks kord.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Allalaadimine peatus. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="update_failed_storage">Värskenduse jaoks pole piisavalt ruumi.</string>
     <string name="update_failed_checksum">Fail ei vastanud väljalasele, mistõttu see kustutati. Proovi uuesti.</string>

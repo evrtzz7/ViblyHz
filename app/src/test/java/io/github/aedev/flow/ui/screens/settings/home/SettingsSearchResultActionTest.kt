@@ -31,10 +31,15 @@ class SettingsSearchResultActionTest {
     }
 
     @Test
+<<<<<<< HEAD
     fun `support and the update check clear the query`() {
         assertThat(SettingsSearchResultAction.of(HomeIndex.support)).isEqualTo(SettingsSearchResultAction.OpenDonations)
         assertThat(SettingsSearchResultAction.of(HomeIndex.checkForUpdates)).isEqualTo(SettingsSearchResultAction.CheckForUpdates)
         assertThat(SettingsSearchResultAction.OpenDonations.keepsQuery).isFalse()
+=======
+    fun `the update check clears the query`() {
+        assertThat(SettingsSearchResultAction.of(HomeIndex.checkForUpdates)).isEqualTo(SettingsSearchResultAction.CheckForUpdates)
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
         assertThat(SettingsSearchResultAction.CheckForUpdates.keepsQuery).isFalse()
     }
 }

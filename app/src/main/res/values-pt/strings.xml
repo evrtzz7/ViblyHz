@@ -1872,7 +1872,11 @@
     <string name="about_website">Site</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Código-fonte e problemas</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Biblioteca de extração principal</string>
@@ -3614,7 +3618,11 @@
     <string name="update_action_allow">Permitir instalações</string>
     <string name="update_action_install">Instalar atualização</string>
     <string name="update_action_installing">Instalando</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Permita que o Flow instale atualizações. Android pede isso uma vez.</string>
+=======
+    <string name="update_permission_notice">Permita que o ViblyHz instale atualizações. Android pede isso uma vez.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">O download parou. Verifique a sua ligação e tente novamente.</string>
     <string name="update_failed_storage">Não há espaço suficiente para a atualização.</string>
     <string name="update_failed_checksum">O ficheiro não correspondia ao lançamento, por isso foi eliminado. Tente novamente.</string>

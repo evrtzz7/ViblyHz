@@ -60,7 +60,11 @@ android {
         applicationId = "com.viblyhz"
         minSdk = 26
         targetSdk = 36
+<<<<<<< HEAD
         versionCode = 98
+=======
+        versionCode = 99
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
         versionName = "0.0.1"
 
         buildConfigField("int", "NIGHTLY_RUN", "0")

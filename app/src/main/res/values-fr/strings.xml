@@ -955,7 +955,11 @@
     <string name="settings_reset_everything">Tout réinitialiser</string>
     <string name="settings_analyzing_interactions">Analyse de vos interactions en cours…</string>
     <string name="settings_view_analytics">Voir les statistiques</string>
+<<<<<<< HEAD
     <!-- Deep Flow Mode -->
+=======
+    <!-- Deep ViblyHz Mode -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="deep_flow_mode_title">Mode Deep ViblyHz</string>
     <string name="deep_flow_mode_subtitle">Mettre en pause l\'apprentissage et l\'historique de recherche</string>
     <string name="deep_flow_learning_paused">APPRENTISSAGE EN PAUSE</string>
@@ -2403,10 +2407,17 @@
     <string name="about_website">Site web</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
+<<<<<<< HEAD
     <string name="about_reddit_subtitle">r/Flow_Official</string>
     <string name="github_subtitle">Code source et signalements</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_credit">Là où l\'extraction YouTube de Flow a débuté</string>
+=======
+    <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
+    <string name="github_subtitle">Code source et signalements</string>
+    <string name="newpipe_extractor_title">NewPipe Extractor</string>
+    <string name="newpipe_extractor_credit">Là où l\'extraction YouTube de ViblyHz a débuté</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license">Licence</string>
     <string name="about_notices">Mentions open source</string>
     <string name="about_notices_summary">Listes de mots et code issus d\'autres projets</string>
@@ -2579,7 +2590,11 @@
     <string name="category_creative">Création</string>
     <string name="category_science_nature">Sciences et nature</string>
     <string name="category_news_current_events">Actualités et société</string>
+<<<<<<< HEAD
     <!-- Flow Personality Screen -->
+=======
+    <!-- ViblyHz Personality Screen -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="flow_control_center">Centre de contrôle ViblyHz</string>
     <string name="action_refresh">Actualiser</string>
     <string name="loading_neural_matrix">Chargement de la matrice neuronale…</string>
@@ -3192,7 +3207,11 @@
     <string name="checking_for_updates">Recherche de mises à jour…</string>
     <string name="flow_is_up_to_date">ViblyHz est à jour !</string>
     <string name="update_check_failed">Impossible de vérifier les mises à jour. Vérifiez votre connexion.</string>
+<<<<<<< HEAD
     <!-- Export / Import Flow Engine data (Settings + ImportDataScreen) -->
+=======
+    <!-- Export / Import ViblyHz Engine data (Settings + ImportDataScreen) -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="export_engine_data">Exporter le profil du moteur</string>
     <string name="export_engine_data_subtitle">Sauvegarder votre personnalité IA et vos données d\'apprentissage</string>
     <string name="export_engine_success">Profil du moteur exporté avec succès</string>
@@ -4375,7 +4394,11 @@
     <string name="update_action_allow">Autoriser l\'installation</string>
     <string name="update_action_install">Installer la mise à jour</string>
     <string name="update_action_installing">Installation</string>
+<<<<<<< HEAD
     <string name="update_permission_notice">Autorisez Flow à installer les mises à jour. Android ne le demande qu\'une seule fois.</string>
+=======
+    <string name="update_permission_notice">Autorisez ViblyHz à installer les mises à jour. Android ne le demande qu\'une seule fois.</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Le téléchargement s\'est arrêté. Vérifiez votre connexion et réessayez.</string>
     <string name="update_failed_storage">L\'espace disponible est insuffisant pour la mise à jour.</string>
     <string name="update_failed_checksum">Le fichier ne correspondait pas à la version publiée et a donc été supprimé. Réessayez.</string>
@@ -5185,7 +5208,11 @@
     <string name="diagnostics_engine_queries_none">Aucune pour le moment</string>
     <string name="taste_starter_searches">Recherches initiales</string>
     <string name="taste_starter_searches_detail">%1$s. Utilisées tant que ViblyHz n\'a pas appris de vos visionnages.</string>
+<<<<<<< HEAD
     <!-- Flow Recap -->
+=======
+    <!-- ViblyHz Recap -->
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="recap_title">Rétrospective ViblyHz</string>
     <string name="recap_summary">Ce que vous avez regardé et écouté, mois par mois</string>
     <string name="recap_keywords">wrapped, stats, statistiques, rétrospective, bilan de l\'année, temps de visionnage, temps d\'écoute, plus regardés, meilleurs artistes</string>
@@ -5683,7 +5710,11 @@
     <string name="ai_lists_status_count">%1$s chaînes et %2$s artistes, mise à jour %3$s</string>
     <string name="ai_lists_status_count_now">%1$s chaînes et %2$s artistes, mise à jour à l\'instant</string>
     <string name="ai_music_attribution_soul_title">Liste musicale par Soul Over AI</string>
+<<<<<<< HEAD
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, modifiée par Flow</string>
+=======
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, modifiée par ViblyHz</string>
+>>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Liste musicale par Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_list_source_title">Source de la liste</string>
