@@ -1982,13 +1982,9 @@
     <string name="ui_in_library">В бібліотеці</string>
     <string name="ui_flow_logo">Логотип ViblyHz</string>
     <string name="about_creator_name">A-EDev</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="discord_error_enable_before_connect">Увімкніть Розширену активність у Discord перед прив’язуванням облікового запису.</string>
     <string name="discord_error_unavailable">Розширена активність у Discord недоступна у цій збірці.</string>
@@ -3061,11 +3057,7 @@
     <string name="update_action_allow">Дозволити встановлення</string>
     <string name="update_action_install">Установити оновлення</string>
     <string name="update_action_installing">Установлення</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Дозвольте Flow встановлювати оновлення. Android запитує про це один раз.</string>
-=======
     <string name="update_permission_notice">Дозвольте ViblyHz встановлювати оновлення. Android запитує про це один раз.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Завантаження зупинилося. Перевірте з\'єднання та спробуйте ще раз.</string>
     <string name="update_failed_storage">Недостатньо місця для оновлення.</string>
     <string name="update_failed_checksum">Файл не відповідав релізу, тому його видалили. Спробуйте ще раз.</string>

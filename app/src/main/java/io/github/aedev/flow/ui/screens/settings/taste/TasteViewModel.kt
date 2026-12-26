@@ -149,7 +149,7 @@ class TasteViewModel
         private var resolveJob: Job? = null
         val state: StateFlow<TasteState> = _state.asStateFlow()
 
-        /** Whether Deep Flow has learning paused, shown as a status; it is switched in Settings only. */
+        /** Whether Deep ViblyHz has learning paused, shown as a status; it is switched in Settings only. */
         val deepFlow: StateFlow<DeepFlowState> =
             combine(
                 preferences.deepFlowActive,

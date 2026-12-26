@@ -87,7 +87,7 @@ internal object VideoDecoderSupport {
         if (watchingDisplay.compareAndSet(false, true)) watchDisplay(context.applicationContext)
     }
 
-    /** A TV box can be moved to another screen while Flow runs, so the HDR answer is asked again after a change. */
+    /** A TV box can be moved to another screen while ViblyHz runs, so the HDR answer is asked again after a change. */
     private fun watchDisplay(context: Context) {
         val displays = context.getSystemService(DisplayManager::class.java) ?: return
         displays.registerDisplayListener(

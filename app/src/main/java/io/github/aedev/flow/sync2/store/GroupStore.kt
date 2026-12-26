@@ -6,7 +6,7 @@ import io.github.aedev.flow.sync2.roster.entryHash
 
 /**
  * The store a session works on: what this device holds, with the group's shared store, when it has
- * one: a Flow server, or files through [FileLayout]. Objects reach it through [upload].
+ * one: a ViblyHz server, or files through [FileLayout]. Objects reach it through [upload].
  */
 class GroupStore(
     val local: LocalStore,

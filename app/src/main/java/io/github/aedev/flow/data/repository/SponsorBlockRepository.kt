@@ -215,7 +215,7 @@ class SponsorBlockRepository
                         it.category == SponsorBlockCategories.MUSIC_OFF_TOPIC && it.actionType == SKIP_ACTION && it.segment.size == 2
                     }.map { TimedSegment(it.segment[0], it.segment[1], it.videoDuration) }
 
-            /** The lookup for [videoId], by hash prefix, asking for every category and action type Flow handles. */
+            /** The lookup for [videoId], by hash prefix, asking for every category and action type ViblyHz handles. */
             internal fun segmentsUrl(videoId: String): HttpUrl =
                 SKIP_SEGMENTS_URL
                     .toHttpUrl()

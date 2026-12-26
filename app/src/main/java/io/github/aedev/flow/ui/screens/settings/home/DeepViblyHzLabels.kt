@@ -6,7 +6,7 @@ import androidx.compose.ui.res.stringResource
 import io.github.aedev.flow.R
 import io.github.aedev.flow.data.local.DEEP_FLOW_NEVER_EXPIRES_HOURS
 
-/** How long Deep Flow can stay on before it turns itself off. */
+/** How long Deep ViblyHz can stay on before it turns itself off. */
 internal val DeepFlowDurations = listOf(DEEP_FLOW_NEVER_EXPIRES_HOURS, 1, 2, 4, 6, 8, 12, 24)
 
 @Composable

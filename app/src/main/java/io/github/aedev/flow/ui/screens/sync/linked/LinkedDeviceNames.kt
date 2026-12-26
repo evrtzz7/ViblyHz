@@ -10,7 +10,7 @@ private const val SHORT_ID = 4
 
 /**
  * The start of each device's id where two devices share a name, so two installs that both default to
- * "Flow Desktop (Windows)" can be told apart when removing one (#2184). Null for a name of its own.
+ * "ViblyHz Desktop (Windows)" can be told apart when removing one (#2184). Null for a name of its own.
  */
 internal fun shortIdsForSharedNames(devices: List<LinkedDevice>): Map<String, String?> {
     val shared =

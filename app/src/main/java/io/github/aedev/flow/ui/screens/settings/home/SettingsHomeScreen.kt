@@ -41,7 +41,7 @@ import io.github.aedev.flow.ui.screens.settings.index.SettingsSearch
 private val SearchFieldBottomPadding = 8.dp
 
 /**
- * The settings list: search, the persona card, Deep Flow, and one row per settings page grouped
+ * The settings list: search, the persona card, Deep ViblyHz, and one row per settings page grouped
  * the way people look for them. Beside a detail pane, [selected] marks the page open next to it.
  */
 @Composable

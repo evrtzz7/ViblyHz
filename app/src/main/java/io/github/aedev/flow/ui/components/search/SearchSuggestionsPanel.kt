@@ -47,7 +47,7 @@ import io.github.aedev.flow.utils.NetworkState
 /**
  * What the search screen shows before a query is submitted: the user's own history first, then
  * what YouTube suggests, on the screen's own background rather than a raised surface. When the
- * user turned it on in Settings, a Deep Flow switch leads the list until they start typing.
+ * user turned it on in Settings, a Deep ViblyHz switch leads the list until they start typing.
  */
 @Composable
 fun SearchSuggestionsPanel(

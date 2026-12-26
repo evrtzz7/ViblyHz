@@ -1239,13 +1239,9 @@
     <string name="about_creator">Criador</string>
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Site</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Código-fonte &amp; problemas</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Biblioteca de extração principal</string>
@@ -3518,11 +3514,7 @@
     <string name="update_action_allow">Permitir instalações</string>
     <string name="update_action_install">Instalar atualização</string>
     <string name="update_action_installing">Instalando</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Permitir que o Flow instale atualizações. Android pede por isso uma vez.</string>
-=======
     <string name="update_permission_notice">Permitir que o ViblyHz instale atualizações. Android pede por isso uma vez.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">O download parou. Verifique sua conexão e tente novamente.</string>
     <string name="update_failed_storage">Não há espaço suficiente para essa atualização.</string>
     <string name="update_failed_checksum">O arquivo não correspondeu à versão, então foi excluído. Tente outra vez.</string>
@@ -5000,11 +4992,7 @@
     <string name="linked_error_restore_unfinished">A restauração ainda não foi concluída. O ViblyHz vai concluí-la na próxima sincronização.</string>
     <string name="linked_error_recovery_due">Crie novas palavras de recuperação primeiro. O dispositivo que as definiam saiu do grupo.</string>
     <string name="lyrics_glow_soft">Suave</string>
-<<<<<<< HEAD
-    <string name="newpipe_extractor_credit">Onde a extração do YouTube no Flow começou</string>
-=======
     <string name="newpipe_extractor_credit">Onde a extração do YouTube no ViblyHz começou</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="linked_remove_title">Remover %1$s?</string>
     <string name="linked_add_device">Adicionar um dispositivo</string>
     <string name="linked_scan_this_code">Escanear este código</string>
@@ -5252,11 +5240,7 @@
     <string name="ai_lists_status_count">%1$s canais e %2$s artistas, atualizado %3$s</string>
     <string name="ai_lists_status_count_now">%1$s canais e %2$s artistas, atualizado agora</string>
     <string name="ai_music_attribution_soul_title">Lista de música por Soul Over AI</string>
-<<<<<<< HEAD
-    <string name="ai_music_attribution_soul_summary">CC BY 4.0, alterado pelo Flow</string>
-=======
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, alterado pelo ViblyHz</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Lista de música por Spotify AI Blocker</string>
     <string name="ai_list_source_title">Fonte de listas</string>
     <string name="ai_list_source_dialog_body">Use outro servidor que publique a lista, como um que seja seu. Deixe a URL vazia para usar o do ViblyHz.</string>

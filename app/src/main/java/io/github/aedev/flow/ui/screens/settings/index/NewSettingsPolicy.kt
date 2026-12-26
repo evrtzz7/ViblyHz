@@ -8,7 +8,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 
 /**
- * Which settings are new (#1676). Flow notices a key it has not seen before on its own, so nothing has
+ * Which settings are new (#1676). ViblyHz notices a key it has not seen before on its own, so nothing has
  * to be tagged per release: the first run marks every key that exists as always known, and any key
  * that appears in a later build is new for a number of hours from the moment it was first seen.
  */

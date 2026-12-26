@@ -316,7 +316,7 @@ object InnerTubeVideoStreamExtractor {
         }
 
         // 2) Durable path: web client + BotGuard PoToken + SABR. Ranked above every remaining
-        // direct client because it is the only other path whose token Flow can actually mint —
+        // direct client because it is the only other path whose token ViblyHz can actually mint —
         // the clients below it are all served unattested and can be cut off mid-playback.
         trySabrClients(videoId, failureReasons, order = sabrClientOrder(choice), exclude = asked, spareSession = spareSession)?.let {
             return sabrOutcome(videoId, it, liveDetected, failureReasons)
@@ -384,7 +384,7 @@ object InnerTubeVideoStreamExtractor {
     }
 
     /**
-     * A SABR answer as the ladder returns it. Flow's SABR session plays a broadcast as a
+     * A SABR answer as the ladder returns it. ViblyHz's SABR session plays a broadcast as a
      * fixed-length video, so the live clients get the first go even when this answer is the first
      * to say the video is live.
      */

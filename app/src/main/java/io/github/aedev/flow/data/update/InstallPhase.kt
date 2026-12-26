@@ -33,7 +33,7 @@ sealed interface InstallEvent {
         val reason: UpdateFailure,
     ) : InstallEvent
 
-    /** Flow came back to the foreground; a busy session that no longer exists never sent its result. */
+    /** ViblyHz came back to the foreground; a busy session that no longer exists never sent its result. */
     data class Resumed(
         val sessionExists: Boolean,
     ) : InstallEvent

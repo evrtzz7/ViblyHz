@@ -253,7 +253,7 @@ internal class YouTubeTakeoutImporter(
 
     /**
      * An earlier import, before ads were told apart, saved them as watched (#1944). Rows for the
-     * ads this export lists go, unless they were played in Flow since or the export also lists the
+     * ads this export lists go, unless they were played in ViblyHz since or the export also lists the
      * video as a real watch.
      */
     private suspend fun removeImportedAds(found: Found): Int {

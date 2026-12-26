@@ -39,7 +39,7 @@ import io.github.aedev.flow.ui.components.settings.toggleGroup
 import io.github.aedev.flow.ui.components.shared.FlowToggleOption
 import io.github.aedev.flow.ui.screens.settings.index.NavigationBarIndex
 
-/** Which tabs the navigation bar shows, in what order, and which one Flow opens on. */
+/** Which tabs the navigation bar shows, in what order, and which one ViblyHz opens on. */
 @Composable
 internal fun NavigationBarScreen(
     onBack: (() -> Unit)?,

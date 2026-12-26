@@ -26,7 +26,7 @@ import io.github.aedev.flow.ui.components.shared.FlowToggleOption
 private val FieldSpacing = 8.dp
 
 /**
- * The viewer's own LibreTranslate or Lingva server (#892). There is no preset one. An address Flow
+ * The viewer's own LibreTranslate or Lingva server (#892). There is no preset one. An address ViblyHz
  * won't send text to keeps the dialog open with the reason, and nothing is saved.
  */
 @Composable

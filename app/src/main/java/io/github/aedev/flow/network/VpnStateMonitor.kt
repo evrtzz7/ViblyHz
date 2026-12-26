@@ -14,7 +14,7 @@ import javax.inject.Singleton
 
 /**
  * Whether this app's traffic runs through a VPN. It reads the app's own default network, so a VPN
- * that excludes Flow by split tunnelling counts as off.
+ * that excludes ViblyHz by split tunnelling counts as off.
  */
 @Singleton
 class VpnStateMonitor

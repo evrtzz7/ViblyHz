@@ -46,7 +46,7 @@ internal class CrossfadePlatformWindow(
     }
 }
 
-/** One of Flow's players as Android reports it: its player id, state and output device. */
+/** One of ViblyHz's players as Android reports it: its player id, state and output device. */
 internal data class PlatformPlayer(
     val id: String,
     val state: String,
@@ -54,9 +54,9 @@ internal data class PlatformPlayer(
 )
 
 /**
- * What Android itself does with Flow's sound around a crossfade's hand-over (#2450). The players' own
+ * What Android itself does with ViblyHz's sound around a crossfade's hand-over (#2450). The players' own
  * events showed nothing at a drop the user heard, so these lines show whether the phone re-routed or
- * re-mixed Flow's output at that moment: each change in Flow's active players, and each output device
+ * re-mixed ViblyHz's output at that moment: each change in ViblyHz's active players, and each output device
  * added or removed.
  */
 internal object CrossfadePlatformTrace {

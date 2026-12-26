@@ -90,7 +90,7 @@ internal fun SettingsListScope.tasteContent(
     data(actions)
 }
 
-/** Deep Flow has learning paused; only shown, since it is switched in Settings and from the Home logo. */
+/** Deep ViblyHz has learning paused; only shown, since it is switched in Settings and from the Home logo. */
 internal fun SettingsListScope.learningPaused(
     title: String,
     status: String,

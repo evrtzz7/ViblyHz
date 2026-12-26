@@ -36,7 +36,7 @@ import io.github.aedev.flow.widget.week.WeekWidget
 import io.github.aedev.flow.widget.week.WeekWidgetReceiver
 import kotlin.reflect.KClass
 
-/** Registry of every Flow widget: re-renders them on theme changes, publishes previews, lists them in Settings. */
+/** Registry of every ViblyHz widget: re-renders them on theme changes, publishes previews, lists them in Settings. */
 object FlowWidgets {
     /**
      * Re-renders every placed widget whenever the app's palette actually changes.

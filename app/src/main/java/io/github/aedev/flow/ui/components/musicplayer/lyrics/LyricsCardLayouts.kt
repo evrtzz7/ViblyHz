@@ -82,7 +82,7 @@ internal class LyricsCardContent(
     val textAlign: TextAlign,
 )
 
-/** The song row on top, a rule, the lines, and the Flow mark. */
+/** The song row on top, a rule, the lines, and the ViblyHz mark. */
 @Composable
 internal fun ClassicCard(
     content: LyricsCardContent,
@@ -102,7 +102,7 @@ internal fun ClassicCard(
     }
 }
 
-/** A large quote mark over the lines, with the song and the Flow mark along the bottom. */
+/** A large quote mark over the lines, with the song and the ViblyHz mark along the bottom. */
 @Composable
 internal fun PosterCard(
     content: LyricsCardContent,

@@ -12,11 +12,11 @@ data class AppLockSettings(
 
 const val DEFAULT_APP_LOCK_DELAY_MINUTES = 0
 
-/** The Lock after choices, in minutes; 0 locks as soon as Flow leaves the screen. */
+/** The Lock after choices, in minutes; 0 locks as soon as ViblyHz leaves the screen. */
 val APP_LOCK_DELAYS_MINUTES = listOf(0, 1, 5, 15)
 
 /**
- * How long Flow has been away from the screen, on the elapsedRealtime clock so that changing the
+ * How long ViblyHz has been away from the screen, on the elapsedRealtime clock so that changing the
  * phone's time can't shorten it. Only the first leave counts, so a PiP window that is later closed
  * doesn't restart the wait.
  */

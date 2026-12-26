@@ -4,7 +4,6 @@ import androidx.compose.runtime.Composable
 import io.github.aedev.flow.ui.components.settings.SettingsDestination
 import io.github.aedev.flow.ui.components.settings.SettingsTarget
 import io.github.aedev.flow.ui.screens.equalizer.EqualizerScreen
-import io.github.aedev.flow.ui.screens.settings.about.AboutScreen
 import io.github.aedev.flow.ui.screens.settings.appearance.AppearanceScreen
 import io.github.aedev.flow.ui.screens.settings.appearance.DateTimeScreen
 import io.github.aedev.flow.ui.screens.settings.appearance.FontScreen
@@ -17,7 +16,6 @@ import io.github.aedev.flow.ui.screens.settings.backup.BackupScreen
 import io.github.aedev.flow.ui.screens.settings.content.ContentSettingsScreen
 import io.github.aedev.flow.ui.screens.settings.content.LibrarySettingsScreen
 import io.github.aedev.flow.ui.screens.settings.content.MusicHomeSettingsScreen
-import io.github.aedev.flow.ui.screens.settings.diagnostics.DiagnosticsScreen
 import io.github.aedev.flow.ui.screens.settings.discord.DiscordCustomizeScreen
 import io.github.aedev.flow.ui.screens.settings.downloads.ChannelAutoDownloadScreen
 import io.github.aedev.flow.ui.screens.settings.downloads.DownloadSettingsScreen
@@ -33,13 +31,11 @@ import io.github.aedev.flow.ui.screens.settings.profiles.ProfilesScreen
 import io.github.aedev.flow.ui.screens.settings.quality.QualitySettingsScreen
 import io.github.aedev.flow.ui.screens.settings.region.LanguageRegionScreen
 import io.github.aedev.flow.ui.screens.settings.scrobbling.ScrobblingScreen
-import io.github.aedev.flow.ui.screens.settings.security.SecurityScreen
 import io.github.aedev.flow.ui.screens.settings.taste.DiscoverChannelsScreen
 import io.github.aedev.flow.ui.screens.settings.taste.FavouriteArtistsScreen
 import io.github.aedev.flow.ui.screens.settings.taste.HiddenContentScreen
 import io.github.aedev.flow.ui.screens.settings.taste.TasteScreen
 import io.github.aedev.flow.ui.screens.settings.topics.TopicPreferencesScreen
-import io.github.aedev.flow.ui.screens.settings.wellbeing.WellbeingScreen
 import io.github.aedev.flow.ui.screens.settings.widgets.WidgetsSettingsScreen
 import io.github.aedev.flow.ui.screens.sync.SyncScreen
 
@@ -202,28 +198,14 @@ internal fun SettingsDetail(
             NetworkSettingsScreen(onBack = onBack, highlight = target.highlight)
         }
 
-        SettingsDestination.WELLBEING -> {
-            WellbeingScreen(onBack = onBack, highlight = target.highlight)
-        }
-
-        SettingsDestination.SECURITY -> {
-            SecurityScreen(onBack = onBack, highlight = target.highlight)
-        }
+        SettingsDestination.WELLBEING -> Unit
 
         SettingsDestination.WIDGETS -> {
             WidgetsSettingsScreen(onBack = onBack, highlight = target.highlight)
         }
 
-        SettingsDestination.ABOUT -> {
-            AboutScreen(onBack = onBack, highlight = target.highlight, onNavigate = onNavigate)
-        }
-
         SettingsDestination.REMOTE_GUIDE -> {
             Unit
-        }
-
-        SettingsDestination.DIAGNOSTICS -> {
-            DiagnosticsScreen(onBack = onBack, highlight = target.highlight)
         }
     }
 }

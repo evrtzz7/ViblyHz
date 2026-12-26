@@ -17,7 +17,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.withContext
 
 /**
- * The live streams Flow plays from their segments, by video id.
+ * The live streams ViblyHz plays from their segments, by video id.
  *
  * A live player response lists every format with a direct URL, and googlevideo serves any segment of
  * the last 12 hours from it by number (`&sq=N`). A session is opened from one response and one

@@ -74,7 +74,7 @@ sealed interface MediaKeyAction {
 }
 
 /**
- * The keys Flow Desktop and YouTube use, and the media keys from [MediaButton]. Other keys held
+ * The keys ViblyHz Desktop and YouTube use, and the media keys from [MediaButton]. Other keys held
  * with Ctrl, Alt or Meta stay with the system. With [arrowsNavigate] the arrows are left to focus,
  * as on a TV, where they are the remote's D-pad.
  */

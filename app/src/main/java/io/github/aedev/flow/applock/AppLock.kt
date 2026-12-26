@@ -20,8 +20,8 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * Whether Flow must ask for the phone's unlock before showing anything. It locks at the first start
- * of the process and after Flow has been away from the screen for the chosen time. PiP is not away:
+ * Whether ViblyHz must ask for the phone's unlock before showing anything. It locks at the first start
+ * of the process and after ViblyHz has been away from the screen for the chosen time. PiP is not away:
  * the wait starts there, but only opening the full app can lock. Main thread only.
  */
 @Singleton

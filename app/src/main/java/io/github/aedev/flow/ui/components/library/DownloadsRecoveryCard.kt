@@ -22,7 +22,7 @@ import androidx.compose.ui.unit.dp
 import io.github.aedev.flow.R
 
 /**
- * Offered on the Downloads screen when Flow can't reach downloads an earlier install saved: by
+ * Offered on the Downloads screen when ViblyHz can't reach downloads an earlier install saved: by
  * default, on an empty screen without media access; with the other texts, when a picked folder lost
  * its grant.
  */

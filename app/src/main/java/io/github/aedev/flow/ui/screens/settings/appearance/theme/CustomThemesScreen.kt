@@ -77,7 +77,7 @@ private sealed interface CustomThemeAction {
 
 /**
  * The user's own themes, up to [CustomTheme.MAX_COUNT]: make one from any palette, edit, copy or
- * delete it, and move themes to and from Flow Desktop as JSON files in desktop's own format.
+ * delete it, and move themes to and from ViblyHz Desktop as JSON files in desktop's own format.
  */
 @Composable
 internal fun CustomThemesScreen(

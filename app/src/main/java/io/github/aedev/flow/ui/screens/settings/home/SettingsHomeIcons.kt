@@ -50,10 +50,7 @@ internal fun destinationIcon(destination: SettingsDestination): ImageVector =
         SettingsDestination.NOTIFICATIONS -> Icons.Outlined.NotificationsNone
         SettingsDestination.NETWORK -> Icons.Outlined.Public
         SettingsDestination.WELLBEING -> Icons.Outlined.SelfImprovement
-        SettingsDestination.SECURITY -> Icons.Outlined.Lock
         SettingsDestination.WIDGETS -> Icons.Outlined.Widgets
-        SettingsDestination.ABOUT -> Icons.Outlined.Info
-        SettingsDestination.DIAGNOSTICS -> Icons.Outlined.BugReport
         else -> Icons.Outlined.Settings
     }
 

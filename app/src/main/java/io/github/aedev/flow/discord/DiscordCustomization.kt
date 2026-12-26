@@ -17,7 +17,7 @@ data class DiscordButtonSetting(
 )
 
 /**
- * What the viewer changed about their Discord status. A blank template keeps the text Flow sends
+ * What the viewer changed about their Discord status. A blank template keeps the text ViblyHz sends
  * without it, so the defaults reproduce the status exactly as it was before customizing existed.
  * Templates fill `{title}`, `{artist}`, `{album}` and `{url}` from what is playing.
  */

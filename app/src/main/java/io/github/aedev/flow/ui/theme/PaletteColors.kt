@@ -8,7 +8,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.luminance
 
-/** The nine colours a palette is authored with, per light or dark variant, as in Flow Desktop. */
+/** The nine colours a palette is authored with, per light or dark variant, as in ViblyHz Desktop. */
 @Immutable
 data class PaletteSeed(
     val primary: Color,
@@ -23,7 +23,7 @@ data class PaletteSeed(
 )
 
 /**
- * The thirteen roles one variant of a theme resolves to. The same set Flow Desktop's `ThemeColors`
+ * The thirteen roles one variant of a theme resolves to. The same set ViblyHz Desktop's `ThemeColors`
  * holds, so a custom theme moves between the two apps role for role.
  */
 @Immutable
@@ -43,7 +43,7 @@ data class PaletteColors(
     val error: Color,
 )
 
-/** A built-in palette: its Flow Desktop id and its two authored variants. AMOLED derives from dark. */
+/** A built-in palette: its ViblyHz Desktop id and its two authored variants. AMOLED derives from dark. */
 @Immutable
 data class PalettePair(
     val id: String,
@@ -65,7 +65,7 @@ internal val AmoledSurfaceContainerHigh = Color(0xFF141414)
 internal val AmoledSurfaceContainerHighest = Color(0xFF1C1C1C)
 
 /**
- * Flow Desktop's `expandPalette`: the container ladder blends the text colour into the surface, so
+ * ViblyHz Desktop's `expandPalette`: the container ladder blends the text colour into the surface, so
  * each step always stands apart from the surface and the background whatever the palette's tint.
  * AMOLED keeps the dark accents and text on a fixed near-black ladder.
  */
@@ -147,7 +147,7 @@ internal fun contentColorOn(background: Color): Color = if (background.luminance
 private const val DARK_CONTENT_LUMINANCE = 0.179f
 
 /**
- * The full Material 3 scheme for these roles. Roles Flow Desktop has no counterpart for are
+ * The full Material 3 scheme for these roles. Roles ViblyHz Desktop has no counterpart for are
  * derived from the thirteen: containers are the accent washed into the surface and carry the
  * surface's own text colour, so they keep the palette's contrast; the strong outline sits between
  * the muted text and the divider colour, so component borders stay visible.

@@ -24,7 +24,7 @@ data class PlaylistArchiveFile(
     val text: String,
 )
 
-/** Several Flow playlist files in one zip, and reading either a zip or a single file back. */
+/** Several ViblyHz playlist files in one zip, and reading either a zip or a single file back. */
 object PlaylistArchive {
     /** One entry per file, in the given order; playlists that share a name get distinct file names. */
     fun write(

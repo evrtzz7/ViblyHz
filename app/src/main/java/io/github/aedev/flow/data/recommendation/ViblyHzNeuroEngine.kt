@@ -3,13 +3,13 @@
  *
  * This file is part of Flow (https://github.com/Flow-Tube/Flow).
  *
- * Flow is free software: you can redistribute it and/or modify
+ * ViblyHz is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, version 3 of the License.
  *
  * This recommendation algorithm (FlowNeuroEngine) is the intellectual property
- * of the Flow project. Any use of this code in other projects must
- * explicitly credit "Flow Android Client" and link back to the original repository.
+ * of the ViblyHz project. Any use of this code in other projects must
+ * explicitly credit "ViblyHz Android Client" and link back to the original repository.
  */
 
 package io.github.aedev.flow.data.recommendation
@@ -51,7 +51,7 @@ import kotlin.math.ln
 import kotlin.math.log10
 
 /**
- * Flow Neuro Engine (V10.0 — Channel Intelligence + Shorts Vector + Anti-Rec + Momentum)
+ * ViblyHz Neuro Engine (V10.0 — Channel Intelligence + Shorts Vector + Anti-Rec + Momentum)
  *
  * Client-side hybrid recommendation: Vector Space Model + Heuristic Rules.
  *
@@ -131,7 +131,7 @@ class FlowNeuroEngine internal constructor(
 
         /**
          * An imported history ends cold start and warm-up but no more: counting every imported
-         * video as an interaction damps all later learning as if the person had used Flow for
+         * video as an interaction damps all later learning as if the person had used ViblyHz for
          * months (#1030).
          */
         internal const val HISTORY_BOOTSTRAP_MAX_INTERACTIONS = NeuroScoring.ONBOARDING_WARMUP_INTERACTIONS
@@ -687,10 +687,10 @@ class FlowNeuroEngine internal constructor(
         )
     }
 
-    /** The brain as saved: during Deep Flow, without that session's bookkeeping. */
+    /** The brain as saved: during Deep ViblyHz, without that session's bookkeeping. */
     suspend fun getSavedBrainSnapshot(): UserBrain = withBrainLock { deepFlowBookkeeping.persistable(currentUserBrain) }
 
-    /** Lines the bookkeeping up with Deep Flow before it is written. Call under brainMutex. */
+    /** Lines the bookkeeping up with Deep ViblyHz before it is written. Call under brainMutex. */
     private fun syncBookkeeping(deepFlowActive: Boolean) {
         currentUserBrain = deepFlowBookkeeping.beforeWrite(currentUserBrain, deepFlowActive)
     }
@@ -2576,7 +2576,7 @@ class FlowNeuroEngine internal constructor(
         interactionType: InteractionType,
         percentWatched: Float = 0f,
     ): BrainRevision? {
-        // Deep Flow mode: freeze vector learning while active and not yet expired
+        // Deep ViblyHz mode: freeze vector learning while active and not yet expired
         if (isLearningPaused()) return null
 
         val idfSnapshot = withBrainLock { takeIdfSnapshot() }

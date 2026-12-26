@@ -522,7 +522,7 @@ class PlayerPreferences(
         val HIDE_UNPLAYABLE_SUBSCRIPTIONS = booleanPreferencesKey("hide_unplayable_subscriptions")
         val HIDE_MEMBERS_ONLY = booleanPreferencesKey("hide_members_only")
 
-        // Deep Flow (Incognito / No-Engine) mode
+        // Deep ViblyHz (Incognito / No-Engine) mode
         val DEEP_FLOW_ACTIVE = booleanPreferencesKey("deep_flow_active")
         val DEEP_FLOW_ACTIVATED_AT = longPreferencesKey("deep_flow_activated_at")
         val DEEP_FLOW_EXPIRE_HOURS = intPreferencesKey("deep_flow_expire_hours")
@@ -1158,7 +1158,7 @@ class PlayerPreferences(
         }
     }
 
-    // Flow for reading the stored SB User ID (may be null)
+    // ViblyHz for reading the stored SB User ID (may be null)
     val sbUserId: Flow<String?> =
         context.playerPreferencesDataStore.data
             .map { prefs -> prefs[Keys.SB_USER_ID]?.takeIf { it.isNotBlank() } }
@@ -1567,7 +1567,7 @@ class PlayerPreferences(
         }
     }
 
-    /** Flow animates even while the system's animations are turned off (#2643). */
+    /** ViblyHz animates even while the system's animations are turned off (#2643). */
     val animationsIgnoreSystem: Flow<Boolean> =
         context.devicePreferencesDataStore.data
             .map { preferences -> preferences[DeviceKeys.ANIMATIONS_IGNORE_SYSTEM] ?: false }
@@ -2765,7 +2765,7 @@ class PlayerPreferences(
         }
     }
 
-    /** Whether swiping Flow away from recent apps leaves a playing video or song going (#1468). */
+    /** Whether swiping ViblyHz away from recent apps leaves a playing video or song going (#1468). */
     val keepPlayingAfterSwipe: Flow<Boolean> =
         context.playerPreferencesDataStore.data
             .map { preferences ->
@@ -2840,7 +2840,7 @@ class PlayerPreferences(
         context.devicePreferencesDataStore.edit { it[DeviceKeys.SPHERICAL_DRAG_SPEED] = speed }
     }
 
-    /** A Play button on headphones may start the last songs after Flow was closed. */
+    /** A Play button on headphones may start the last songs after ViblyHz was closed. */
     val resumeFromHeadphones: Flow<Boolean> =
         context.devicePreferencesDataStore.data
             .map { preferences -> preferences[DeviceKeys.RESUME_FROM_HEADPHONES] ?: true }
@@ -3146,7 +3146,7 @@ class PlayerPreferences(
         }
     }
 
-    /** The custom list source as entered, URL then public key; both null means Flow's own mirror. */
+    /** The custom list source as entered, URL then public key; both null means ViblyHz's own mirror. */
     val aiListSource: Flow<Pair<String?, String?>> =
         context.devicePreferencesDataStore.data
             .map { preferences -> preferences[DeviceKeys.AI_LIST_SOURCE_URL] to preferences[DeviceKeys.AI_LIST_SOURCE_KEY] }
@@ -4088,7 +4088,7 @@ class PlayerPreferences(
         context.devicePreferencesDataStore.data
             .map { preferences ->
                 AppLockSettings(
-                    enabled = preferences[DeviceKeys.APP_LOCK_ENABLED] ?: false,
+                    enabled = false, // Bloqueio do app removido: nunca ativo.
                     delayMinutes = preferences[DeviceKeys.APP_LOCK_DELAY_MINUTES] ?: DEFAULT_APP_LOCK_DELAY_MINUTES,
                     hideInRecents = preferences[DeviceKeys.APP_LOCK_HIDE_IN_RECENTS] ?: false,
                 )
@@ -4889,7 +4889,7 @@ class PlayerPreferences(
         }
     }
 
-    /** What a video link shared to Flow from another app does; links tapped elsewhere always play. */
+    /** What a video link shared to ViblyHz from another app does; links tapped elsewhere always play. */
     val sharedLinkAction: Flow<SharedLinkAction> =
         context.playerPreferencesDataStore.data
             .map { preferences ->
@@ -6498,7 +6498,7 @@ class PlayerPreferences(
         }
     }
 
-    /** Off by default: the search screen shows its Deep Flow switch only once this is turned on. */
+    /** Off by default: the search screen shows its Deep ViblyHz switch only once this is turned on. */
     val deepFlowOnSearch: Flow<Boolean> =
         context.playerPreferencesDataStore.data
             .map { preferences -> preferences[Keys.DEEP_FLOW_ON_SEARCH] ?: false }
@@ -6573,7 +6573,7 @@ class PlayerPreferences(
         }
     }
 
-    /** Whether a watch may be written to history: paused history and Deep Flow both stop it. */
+    /** Whether a watch may be written to history: paused history and Deep ViblyHz both stop it. */
     suspend fun isWatchHistorySavingBlocked(): Boolean =
         watchHistoryPaused.first() || (isDeepFlowCurrentlyActive() && !isDeepFlowSaveToHistoryEnabled())
 

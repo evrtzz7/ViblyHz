@@ -57,7 +57,7 @@ fun HandlePendingRoute(
 
 /**
  * The launcher activity is exported, so any app can hand in a route the graph doesn't have, and
- * navigate() throws for those. Dropping it keeps Flow open on the current page.
+ * navigate() throws for those. Dropping it keeps ViblyHz open on the current page.
  */
 private fun openExternalPage(
     navController: NavController,
@@ -116,7 +116,7 @@ private const val OFFLINE_NOTICE_DELAY_MS = 3_000L
 
 /**
  * The app's one connectivity callback, shared by the offline notice and every screen through [LocalNetworkOnline].
- * Per-app reachability, since a general network callback keeps reporting internet while Android blocks Flow (#2708).
+ * Per-app reachability, since a general network callback keeps reporting internet while Android blocks ViblyHz (#2708).
  */
 @Composable
 fun rememberNetworkOnline(context: Context): State<Boolean> {

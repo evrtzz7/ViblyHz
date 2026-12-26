@@ -971,7 +971,7 @@
     <string name="playlist_empty_title">Esta lista de reproducción está vacía</string>
     <string name="delete_playlist_dialog_title">¿Eliminar lista de reproducción?</string>
     <string name="delete_playlist_dialog_text">Esto eliminará permanentemente \'%1$s\' y todos sus videos.</string>
-    <string name="welcome_to_flow">Bienvenido a Fluir</string>
+    <string name="welcome_to_flow">Bienvenido a ViblyHz</string>
     <string name="onboarding_subtitle">Cuéntanos en qué estás interesado</string>
     <string name="onboarding_instructions">Elige al menos 3 temas para personalizar tu experiencia</string>
     <string name="btn_skip_for_now">Saltar por ahora</string>
@@ -2064,13 +2064,9 @@
     <string name="download_sabr_failed">Error en la descarga SABR</string>
     <string name="download_sabr_failed_try_again">Error en la descarga SABR. Inténtalo de nuevo.</string>
     <string name="about_creator_name">A-EDev</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="discord_presence_title">Discord Rich Presence</string>
     <string name="discord_presence_enable">Compartir actividad de reproducción</string>
@@ -3732,11 +3728,7 @@
     <string name="update_action_allow">Permitir instalaciones</string>
     <string name="update_action_install">Instalar actualización</string>
     <string name="update_action_installing">Instalando</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Permite que Flow instale actualizaciones. Android lo pregunta una vez.</string>
-=======
     <string name="update_permission_notice">Permite que ViblyHz instale actualizaciones. Android lo pregunta una vez.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">La descarga se detuvo. Comprueba tu conexión y vuelve a intentarlo.</string>
     <string name="update_failed_storage">No hay espacio suficiente para la actualización.</string>
     <string name="update_failed_checksum">El archivo no coincidía con la versión, así que se ha eliminado. Inténtalo de nuevo.</string>
@@ -5338,11 +5330,7 @@
     <string name="ai_lists_status_count">%1$s canales y %2$s artistas, actualizado %3$s</string>
     <string name="ai_lists_status_count_now">%1$s canales y %2$s artistas, actualizado ahora mismo</string>
     <string name="ai_music_attribution_soul_title">Lista de música de Soul Over AI</string>
-<<<<<<< HEAD
-    <string name="ai_music_attribution_soul_summary">CC BY 4.0, modificado por Flow</string>
-=======
     <string name="ai_music_attribution_soul_summary">CC BY 4.0, modificado por ViblyHz</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="ai_music_attribution_blocker_title">Lista de música de Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="lyrics_repeat_count">(×%1$d)</string>
@@ -5439,11 +5427,7 @@
     <string name="dearrow_thumbnails_only">Sin miniaturas del autor</string>
     <string name="dearrow_thumbnails_only_subtitle">Nunca mostrar la miniatura original del creador</string>
     <string name="profiles_action_settings_description">Perfil: %1$s. Cambiar de perfil o abrir ajustes</string>
-<<<<<<< HEAD
-    <string name="newpipe_extractor_credit">Donde empezó la extracción de YouTube de Flow</string>
-=======
     <string name="newpipe_extractor_credit">Donde empezó la extracción de YouTube de ViblyHz</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="error_members_only">Vídeo exclusivo para miembros</string>
     <string name="error_members_only_hint">Únete a este canal en YouTube para verlo.</string>
     <string name="error_copyright_removed">Eliminado por derechos de autor</string>

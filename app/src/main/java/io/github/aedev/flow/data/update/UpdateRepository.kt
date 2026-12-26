@@ -19,8 +19,8 @@ import java.util.concurrent.TimeUnit
 import javax.inject.Inject
 import javax.inject.Singleton
 
-private const val STABLE_RELEASE_API = "https://api.github.com/repos/Flow-Tube/Flow/releases/latest"
-private const val NIGHTLY_RELEASE_API = "https://api.github.com/repos/Flow-Tube/Flow/releases/tags/nightly"
+private const val STABLE_RELEASE_API = "https://api.github.com/repos/evrtzz7/ViblyHz/releases/latest"
+private const val NIGHTLY_RELEASE_API = "https://api.github.com/repos/evrtzz7/ViblyHz/releases/tags/nightly"
 private const val NIGHTLY_CHANNEL = "nightly"
 private const val GITHUB_JSON = "application/vnd.github+json"
 
@@ -75,7 +75,7 @@ internal object UpdateSchedule {
 }
 
 /**
- * The one place Flow asks GitHub about releases. The launch check, the background worker and the
+ * The one place ViblyHz asks GitHub about releases. The launch check, the background worker and the
  * Settings button all come through here, so a cold start never fetches twice and a skipped version
  * stays skipped everywhere.
  */

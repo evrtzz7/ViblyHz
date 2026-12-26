@@ -37,7 +37,7 @@ private val LoadingHeight = 240.dp
 
 private enum class ResetKind { VIDEO, MUSIC }
 
-/** How Flow sees the viewer, with the levers that change it. */
+/** How ViblyHz sees the viewer, with the levers that change it. */
 @Composable
 internal fun TasteScreen(
     onBack: (() -> Unit)?,

@@ -10,7 +10,7 @@ enum class ThemeVariant {
 }
 
 /**
- * A user's own theme: a name and all thirteen roles for each style, the same shape as Flow
+ * A user's own theme: a name and all thirteen roles for each style, the same shape as ViblyHz
  * Desktop's `CustomThemeDefinition`, so it can be exported from one app and imported in the other.
  */
 @Immutable
@@ -39,7 +39,7 @@ data class CustomTheme(
         }
 
     companion object {
-        /** Flow Desktop keeps at most this many, and so does Android, so a full set moves both ways. */
+        /** ViblyHz Desktop keeps at most this many, and so does Android, so a full set moves both ways. */
         const val MAX_COUNT = 24
         const val MAX_NAME_LENGTH = 48
         const val ID_PREFIX = "custom-"

@@ -71,7 +71,7 @@ private val CheckerCell = 4.dp
 private const val PERCENT = 100
 
 /**
- * Edits one custom theme, style by style, over the thirteen roles Flow Desktop's editor offers.
+ * Edits one custom theme, style by style, over the thirteen roles ViblyHz Desktop's editor offers.
  * Edits stay a draft until Save; saving a theme that is not the one in use offers to switch to it.
  */
 @Composable

@@ -44,9 +44,9 @@ private val BadgeIconSize = 40.dp
 private val ContentMaxWidth = 360.dp
 
 /**
- * What Flow shows while locked, over everything else and blocking touches. The phone's prompt opens by
- * itself once per lock, when Flow is in front; the button opens it again after a cancel. Back leaves
- * Flow rather than reaching the screen underneath.
+ * What ViblyHz shows while locked, over everything else and blocking touches. The phone's prompt opens by
+ * itself once per lock, when ViblyHz is in front; the button opens it again after a cancel. Back leaves
+ * ViblyHz rather than reaching the screen underneath.
  */
 @Composable
 internal fun AppLockScreen(

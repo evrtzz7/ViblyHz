@@ -37,7 +37,7 @@ private val SheetPadding = 16.dp
 val LocalPlayOn = staticCompositionLocalOf<PlayOnViewModel?> { null }
 
 /**
- * Opens "Play on" (Flow-Tube/Flow#1412), when the group can reach another device. Tinted while
+ * Opens "Play on" (evrtzz7/ViblyHz#1412), when the group can reach another device. Tinted while
  * the players drive another device, so they show that it isn't playing here. A host with its own
  * button size passes [buttonSize] and [iconSize].
  */

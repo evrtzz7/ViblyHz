@@ -121,7 +121,7 @@ internal fun FlowRoot(
         return
     }
 
-    // Initialize Flow Neuro Engine
+    // Initialize ViblyHz Neuro Engine
     LaunchedEffect(Unit) {
         FlowNeuroEngine.initialize(applicationContext)
     }

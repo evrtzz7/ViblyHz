@@ -77,7 +77,7 @@ private const val DISABLED_CONTENT_ALPHA = 0.38f
 /**
  * The recognised song in the colours of its cover, which lands in the cookie the listening shapes
  * formed. Play and Radio need the [track] that was looked up: they wait, disabled, while
- * [lookingUp], and without a track found Search in Flow leads.
+ * [lookingUp], and without a track found Search in ViblyHz leads.
  */
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable

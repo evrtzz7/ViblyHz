@@ -17,7 +17,7 @@ import kotlinx.serialization.json.encodeToJsonElement
 import kotlin.math.roundToInt
 
 /**
- * Flow Desktop's `ThemeColors`, field for field. Colours are `#rrggbb`, or a `color-mix(in srgb, …)`
+ * ViblyHz Desktop's `ThemeColors`, field for field. Colours are `#rrggbb`, or a `color-mix(in srgb, …)`
  * expression, which is how desktop stores the derived surface steps of a theme cloned from a preset.
  */
 @Serializable
@@ -37,7 +37,7 @@ data class DesktopThemeColors(
     val error: String,
 )
 
-/** Flow Desktop's `CustomThemeDefinition`: the shape both apps store, export and import. */
+/** ViblyHz Desktop's `CustomThemeDefinition`: the shape both apps store, export and import. */
 @Serializable
 data class DesktopCustomTheme(
     val id: String,
@@ -47,7 +47,7 @@ data class DesktopCustomTheme(
 )
 
 /**
- * Reads and writes custom themes in Flow Desktop's format, so a theme exported from either app
+ * Reads and writes custom themes in ViblyHz Desktop's format, so a theme exported from either app
  * imports into the other. Validation matches desktop's `parseCustomThemes`: an id starting with
  * `custom-`, a name of 1 to 48 characters, `custom: true`, and every role in all three styles.
  */
@@ -141,7 +141,7 @@ private val ColorMix = Regex("""^color-mix\(\s*in\s+srgb\s*,\s*(.+?)\s*,\s*(.+?)
 private val MixStop = Regex("""^(.+?)(?:\s+(\d+(?:\.\d+)?)%)?$""")
 
 /**
- * A colour as Flow Desktop writes one: `#rrggbb`, or `color-mix(in srgb, A p%, B)` with the
+ * A colour as ViblyHz Desktop writes one: `#rrggbb`, or `color-mix(in srgb, A p%, B)` with the
  * percentage on either side, as CSS allows, where a stop may be `transparent`. Anything else is
  * rejected, as desktop rejects it.
  */
@@ -175,7 +175,7 @@ private const val TENTHS_PER_UNIT = 1000f
 private const val TENTHS_PER_PERCENT = 10
 
 /**
- * `#rrggbb`, or for a translucent colour `color-mix(in srgb, #rrggbb N%, transparent)`, which Flow
+ * `#rrggbb`, or for a translucent colour `color-mix(in srgb, #rrggbb N%, transparent)`, which ViblyHz
  * Desktop accepts and CSS draws at N % opacity. N keeps one decimal so every alpha step survives
  * a round trip, and never reaches 0 so a fully transparent colour keeps its hue.
  */
@@ -199,7 +199,7 @@ internal fun Color.toThemeColor(): String {
 /**
  * The single custom palette older versions kept per style, keyed by Material role name, turned into
  * a named theme. The thirteen roles both apps share carry over; the divider colour older versions
- * called OUTLINE_VARIANT is what desktop calls outline. Anything missing falls back to Flow Default.
+ * called OUTLINE_VARIANT is what desktop calls outline. Anything missing falls back to ViblyHz Default.
  */
 internal fun legacyCustomTheme(
     stored: Map<ThemeVariant, Map<String, Long>>,

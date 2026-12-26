@@ -73,7 +73,7 @@ private const val MAX_FILE_NAME_LENGTH = 80
 private const val SECONDS_PER_HOUR = 3600
 private const val SECONDS_PER_MINUTE = 60
 
-/** "Title 1h02m03s.png", the name Flow Desktop gives a saved frame. */
+/** "Title 1h02m03s.png", the name ViblyHz Desktop gives a saved frame. */
 internal fun frameFileName(
     title: String?,
     positionMs: Long,
@@ -89,7 +89,7 @@ internal fun frameFileName(
             minutes > 0 -> "${minutes}m${pad(seconds)}s"
             else -> "${seconds}s"
         }
-    val named = "${title?.trim()?.ifEmpty { null } ?: "Flow"} $stamp"
+    val named = "${title?.trim()?.ifEmpty { null } ?: "ViblyHz"} $stamp"
     val safe =
         named
             .replace(UNSAFE_FILE_NAME_CHARS, "_")

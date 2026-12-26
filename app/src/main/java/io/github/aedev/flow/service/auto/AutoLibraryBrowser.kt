@@ -183,7 +183,7 @@ internal class AutoLibraryBrowser(
     private suspend fun expand(item: MediaItem): Picked {
         val query = item.requestMetadata.searchQuery
         if (query != null && item.mediaId.isBlank()) {
-            // "Play music on Flow" arrives with no words, and plays what the user has on repeat.
+            // "Play music on ViblyHz" arrives with no words, and plays what the user has on repeat.
             val tracks =
                 if (query.isBlank()) {
                     withContext(PerformanceDispatcher.diskIO) {

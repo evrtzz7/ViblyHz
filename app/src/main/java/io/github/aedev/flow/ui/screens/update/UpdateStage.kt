@@ -36,7 +36,7 @@ sealed interface UpdateStage {
 }
 
 /**
- * The stage for a download state. A finished download still needs Flow to be allowed to install
+ * The stage for a download state. A finished download still needs ViblyHz to be allowed to install
  * apps, an install in progress keeps the page locked, a waiting confirmation can be shown again,
  * and an install the system rejected keeps its reason and is offered again as a retry.
  */

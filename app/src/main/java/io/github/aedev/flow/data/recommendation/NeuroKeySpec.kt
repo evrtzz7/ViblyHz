@@ -7,7 +7,7 @@
 package io.github.aedev.flow.data.recommendation
 
 /**
- * Key spec 3: how text becomes the keys the engine learns, ranks and syncs by. Flow Desktop
+ * Key spec 3: how text becomes the keys the engine learns, ranks and syncs by. ViblyHz Desktop
  * implements the same stages, and both pass app/src/test/resources/neuro/key_spec_golden.json.
  *
  * 1. Fold ([NeuroText.fold]): NFKC, small capitals, lowercase. ’ ‘ ʼ ` ´ read as ', Turkish İ as i,

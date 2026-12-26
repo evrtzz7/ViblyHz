@@ -296,7 +296,7 @@ internal class HomeFeedLoader(
 
                     Log.d(
                         HOME_LOG_TAG,
-                        "Flow candidates: subs=${lanes.subsPoolSize}, discovery=${lanes.discoveryPoolSize}, " +
+                        "ViblyHz candidates: subs=${lanes.subsPoolSize}, discovery=${lanes.discoveryPoolSize}, " +
                             "memory=${lanes.memoryPoolSize}, related=${rawRelated.size}, subCount=${userSubs.size}",
                     )
 
@@ -339,7 +339,7 @@ internal class HomeFeedLoader(
 
                     Log.d(
                         HOME_LOG_TAG,
-                        "Flow mix: freshLane=${mix.freshAdded}, final=${finalMix.size}, " +
+                        "ViblyHz mix: freshLane=${mix.freshAdded}, final=${finalMix.size}, " +
                             "quotas=${mix.quotas}, selected=${mix.sourceMix.sourceCounts}",
                     )
 

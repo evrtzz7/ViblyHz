@@ -8,7 +8,7 @@ import io.github.aedev.flow.sync2.roster.EpochField
 import kotlinx.serialization.Serializable
 import java.io.IOException
 
-/** What the sync engine needs from a store: the Flow server, plain file stores through [FileLayout], and what a device holds. */
+/** What the sync engine needs from a store: the ViblyHz server, plain file stores through [FileLayout], and what a device holds. */
 interface Store {
     suspend fun rosterAfter(after: Long): List<Entry>
 
@@ -56,12 +56,12 @@ interface Store {
     ) = Unit
 }
 
-/** A group's shared store: a Flow server, or files through [FileLayout]. Both carry the pairing mailbox. */
+/** A group's shared store: a ViblyHz server, or files through [FileLayout]. Both carry the pairing mailbox. */
 interface Remote :
     Store,
     Mailbox
 
-/** A store that lists what arrived after a cursor: what a device holds, and the Flow server. File stores keep no such list. */
+/** A store that lists what arrived after a cursor: what a device holds, and the ViblyHz server. File stores keep no such list. */
 interface ChangeList : Store {
     /** Objects that arrived after [cursor], and the cursor to pass next time. */
     suspend fun changes(cursor: Long): Pair<List<ChangedObject>, Long>
@@ -156,13 +156,13 @@ sealed class StoreException(
         val rateLimited: Boolean get() = status == 429
     }
 
-    /** The Flow server refused the admin token. */
+    /** The ViblyHz server refused the admin token. */
     class AdminRefused : StoreException("The server refused the admin token")
 
-    /** The Flow server blocks admin requests from this address for a while after repeated wrong tokens. */
+    /** The ViblyHz server blocks admin requests from this address for a while after repeated wrong tokens. */
     class AdminBlocked : StoreException("The server is blocking admin requests for now")
 
-    /** The Flow server issues this device no token: it is no longer in the group, and can't read the roster to see that. */
+    /** The ViblyHz server issues this device no token: it is no longer in the group, and can't read the roster to see that. */
     class SignInRefused : StoreException("The server refused this device's sign-in")
 
     /** A file store refused the user name or password; nothing more is sent with them. */

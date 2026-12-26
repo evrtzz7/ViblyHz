@@ -26,7 +26,7 @@ import io.github.aedev.flow.utils.RichTextLinkActions
 import io.github.aedev.flow.utils.clickAction
 
 /**
- * The songs the video credits. A card opens only when it names a destination Flow has; most song
+ * The songs the video credits. A card opens only when it names a destination ViblyHz has; most song
  * cards carry none, only a credits dialog, so most stay plain.
  */
 @Composable

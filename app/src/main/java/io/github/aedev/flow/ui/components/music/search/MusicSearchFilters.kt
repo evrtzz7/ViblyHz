@@ -21,7 +21,7 @@ internal val DefaultMusicSearchFilters =
 
 /**
  * The chips for one search: those YouTube offers for the query, in its order, so a kind with no
- * results gets no chip. A chip's params differ from Flow's in their tail, but the head names the
+ * results gets no chip. A chip's params differ from ViblyHz's in their tail, but the head names the
  * kind, so they are matched on that. With no chip bar in the answer, every filter shows.
  */
 internal fun musicSearchFilters(offeredParams: List<String>): List<SearchFilter> =

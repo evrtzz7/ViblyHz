@@ -60,7 +60,7 @@ class DailyLimitGuard
     ) {
         private val _pageRequested = MutableStateFlow(false)
 
-        /** The Time's up page should open the next time Flow is on screen. */
+        /** The Time's up page should open the next time ViblyHz is on screen. */
         val pageRequested: StateFlow<Boolean> = _pageRequested.asStateFlow()
 
         private var tally: DailyTally? = null

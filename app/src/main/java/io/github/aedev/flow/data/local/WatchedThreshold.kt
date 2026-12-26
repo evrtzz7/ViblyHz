@@ -34,7 +34,7 @@ enum class WatchedThreshold(
 
 /**
  * A row from a YouTube history import: Takeout lists what was watched but not how far, so the row
- * has neither a position nor a duration (#2060). A live stream opened in Flow looks the same.
+ * has neither a position nor a duration (#2060). A live stream opened in ViblyHz looks the same.
  */
 fun isImportedWatch(
     positionMs: Long,

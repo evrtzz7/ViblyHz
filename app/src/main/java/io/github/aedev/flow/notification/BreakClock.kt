@@ -3,7 +3,7 @@ package io.github.aedev.flow.notification
 import java.util.concurrent.TimeUnit
 
 /**
- * How long Flow has been on screen since the last break. Times are elapsed realtime, so a clock change can't move it.
+ * How long ViblyHz has been on screen since the last break. Times are elapsed realtime, so a clock change can't move it.
  * A short look away keeps the count; [breakLengthMs] or more away is the break, and the count starts over.
  */
 internal class BreakClock(
@@ -27,7 +27,7 @@ internal class BreakClock(
         hiddenAtMs = nowMs
     }
 
-    /** Starts the count over from [nowMs]; Flow is on screen when this is called. */
+    /** Starts the count over from [nowMs]; ViblyHz is on screen when this is called. */
     fun restart(nowMs: Long) {
         countedMs = 0L
         hiddenAtMs = null

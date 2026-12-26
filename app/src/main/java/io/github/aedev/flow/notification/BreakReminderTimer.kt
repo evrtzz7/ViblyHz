@@ -23,7 +23,7 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * Reminds the viewer to take a break after the chosen time with Flow on screen. It only runs while Flow is on screen, so
+ * Reminds the viewer to take a break after the chosen time with ViblyHz on screen. It only runs while ViblyHz is on screen, so
  * nothing wakes the device when it isn't: leaving cancels the one pending delay, and coming back waits out the rest.
  */
 @Singleton

@@ -13,7 +13,7 @@ internal object AppMemoryTrim {
 
     /**
      * Caches that are cheap to refetch (watch responses other than the playing video's, music lists) also go
-     * when the system runs low while Flow is in use. UI_HIDDEN, which sits between those levels, is left out
+     * when the system runs low while ViblyHz is in use. UI_HIDDEN, which sits between those levels, is left out
      * for the same reason as above.
      */
     @Suppress("DEPRECATION")

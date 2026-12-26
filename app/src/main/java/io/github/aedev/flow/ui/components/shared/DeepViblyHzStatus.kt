@@ -17,7 +17,7 @@ data class DeepFlowState(
     val showOnSearch: Boolean = false,
 )
 
-/** The Deep Flow row's supporting text while it is on, or null while it is off. */
+/** The Deep ViblyHz row's supporting text while it is on, or null while it is off. */
 @Composable
 fun deepFlowStatus(state: DeepFlowState): String? {
     if (!state.active) return null

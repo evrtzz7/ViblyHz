@@ -88,7 +88,7 @@ class DownloadsViewModel
         private val query = MutableStateFlow("")
         private val sort = MutableStateFlow(DownloadSort.NEWEST)
 
-        // Each pull to refresh reads the lists again, so a file deleted outside Flow drops out and
+        // Each pull to refresh reads the lists again, so a file deleted outside ViblyHz drops out and
         // the free space is measured again, not only when the database changes.
         private val refreshTick = MutableStateFlow(0)
 
@@ -282,7 +282,7 @@ class DownloadsViewModel
             viewModelScope.launch { collections.remove(id, deleteFiles) }
         }
 
-        /** The system's delete prompt for files an earlier install owns, which Flow can't remove itself. */
+        /** The system's delete prompt for files an earlier install owns, which ViblyHz can't remove itself. */
         val deleteConsent: Flow<IntentSender> =
             videoDownloadManager.undeletable.mapNotNull { context.deleteRequestFor(it) }.flowOn(Dispatchers.IO)
 
@@ -301,7 +301,7 @@ class DownloadsViewModel
             if (recoveryScanner.needsScan()) scan(reportNone = false)
         }
 
-        /** A picked download folder Flow can no longer open, to be picked again; null when there is none. */
+        /** A picked download folder ViblyHz can no longer open, to be picked again; null when there is none. */
         val lostFolder: StateFlow<String?> =
             combine(
                 preferences.downloadLocation,

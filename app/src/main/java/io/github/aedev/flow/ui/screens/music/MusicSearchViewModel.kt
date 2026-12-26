@@ -50,7 +50,7 @@ class MusicSearchViewModel
         private val aiList: AiListRepository,
         private val preferences: PlayerPreferences,
     ) : ViewModel() {
-        /** Deep Flow asks the keyboard not to learn what is typed here. */
+        /** Deep ViblyHz asks the keyboard not to learn what is typed here. */
         val deepFlowActive: StateFlow<Boolean> =
             preferences.deepFlowActive.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), false)
 

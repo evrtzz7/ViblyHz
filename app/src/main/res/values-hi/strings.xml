@@ -2138,11 +2138,7 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">प्रवाह-tube.org</string>
     <string name="about_reddit">reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_notices">ओपन सोर्स नोटिस</string>
     <string name="about_notices_summary">अन्य परियोजनाओं से शब्द सूचियाँ और कोड</string>
     <string name="about_license_name">जीएनयू जीपीएल v3</string>
@@ -3554,11 +3550,7 @@
     <string name="update_action_allow">इंस्टॉल की अनुमति दें</string>
     <string name="update_action_install">अद्यतन स्थापित करें</string>
     <string name="update_action_installing">स्थापित कर रहा है</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Flow को अपडेट इंस्टॉल करने की अनुमति दें। Android एक बार इसके लिए पूछता है।</string>
-=======
     <string name="update_permission_notice">ViblyHz को अपडेट इंस्टॉल करने की अनुमति दें। Android एक बार इसके लिए पूछता है।</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">डाउनलोड रुक गया. अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
     <string name="update_failed_storage">अद्यतन के लिए पर्याप्त स्थान नहीं है।</string>
     <string name="update_failed_checksum">फ़ाइल रिलीज़ से मेल नहीं खाती, इसलिए इसे हटा दिया गया। पुनः प्रयास करें।</string>

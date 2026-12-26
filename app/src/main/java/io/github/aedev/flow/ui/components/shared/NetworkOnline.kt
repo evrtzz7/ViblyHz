@@ -23,8 +23,8 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.merge
 
 /**
- * Whether Flow can reach the internet, from the app's one connectivity callback; a network Android
- * holds Flow off (Data Saver, a standby bucket, a firewall) counts as offline. Defaults to online,
+ * Whether ViblyHz can reach the internet, from the app's one connectivity callback; a network Android
+ * holds ViblyHz off (Data Saver, a standby bucket, a firewall) counts as offline. Defaults to online,
  * so a surface outside the app scaffold (a preview, a test) never sees a reconnect.
  */
 val LocalNetworkOnline = staticCompositionLocalOf<State<Boolean>> { mutableStateOf(true) }

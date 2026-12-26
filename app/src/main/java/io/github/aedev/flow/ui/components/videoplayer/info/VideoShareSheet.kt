@@ -57,7 +57,7 @@ internal class ShareSubject(
 /**
  * What the one Share button opens: a start time, the apps shared to recently, Copy link, and the
  * system share sheet for everything else, and Open in another player, which hands the video to an
- * app on this phone through [onOpenInPlayer]. The system sheet tells Flow which app was picked, which is
+ * app on this phone through [onOpenInPlayer]. The system sheet tells ViblyHz which app was picked, which is
  * how the recent apps are learned; nothing here guesses at apps.
  */
 @Composable

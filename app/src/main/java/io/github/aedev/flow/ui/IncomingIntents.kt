@@ -35,7 +35,7 @@ internal class IncomingIntents(
     private var heldJob: Job? = null
 
     /**
-     * Opens [intent] once Flow is unlocked, so nothing opens or starts playing behind the lock (#1858).
+     * Opens [intent] once ViblyHz is unlocked, so nothing opens or starts playing behind the lock (#1858).
      * It also waits while the lock setting is still being read at start.
      */
     fun handleWhenUnlocked(

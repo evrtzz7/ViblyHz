@@ -15,7 +15,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
 /**
- * Told by the system share sheet which app the user picked, so Flow's own share sheet can offer that
+ * Told by the system share sheet which app the user picked, so ViblyHz's own share sheet can offer that
  * app first next time. The system fills the pick into the intent, which is why the callback is mutable.
  */
 class ShareTargetChosenReceiver : BroadcastReceiver() {
@@ -39,7 +39,7 @@ class ShareTargetChosenReceiver : BroadcastReceiver() {
         private const val REQUEST_CODE = 2589
         private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
-        /** Moves an app picked from Flow's own sheet to the front; the sheet is gone before this finishes. */
+        /** Moves an app picked from ViblyHz's own sheet to the front; the sheet is gone before this finishes. */
         fun record(
             context: Context,
             component: ComponentName,

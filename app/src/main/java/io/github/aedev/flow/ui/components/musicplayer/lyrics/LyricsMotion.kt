@@ -47,7 +47,7 @@ internal class LyricsMotion(
     val heldWordEmphasis: Boolean = false,
 )
 
-/** Flow's own: letters rise as the front reaches them, held notes grow, sung-apart runs climb. */
+/** ViblyHz's own: letters rise as the front reaches them, held notes grow, sung-apart runs climb. */
 internal val CadenceMotion =
     LyricsMotion(
         letters = LetterSplit.ALL,

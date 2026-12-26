@@ -1767,11 +1767,7 @@
     <string name="about_website">網站</string>
     <string name="about_website_address">流管 . org</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">源碼同問題</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">核心提取庫</string>
@@ -3463,11 +3459,7 @@
     <string name="update_action_allow">允許安裝</string>
     <string name="update_action_install">安裝更新</string>
     <string name="update_action_installing">安裝緊</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">允許 Flow 安裝更新。 Android 要求呢個一次。</string>
-=======
     <string name="update_permission_notice">允許 ViblyHz 安裝更新。 Android 要求呢個一次。</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">下載停止咗。檢查你嘅連線，然後試多一次。</string>
     <string name="update_failed_storage">更新嘅空間唔夠。</string>
     <string name="update_failed_checksum">個檔案同發佈版本唔啱，所以刪除咗。再試多次。</string>

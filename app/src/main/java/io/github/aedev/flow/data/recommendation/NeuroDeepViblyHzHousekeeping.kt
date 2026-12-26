@@ -1,9 +1,9 @@
 package io.github.aedev.flow.data.recommendation
 
 /**
- * Keeps the engine's own bookkeeping from a Deep Flow session off disk. The session's feed memory,
+ * Keeps the engine's own bookkeeping from a Deep ViblyHz session off disk. The session's feed memory,
  * seen Shorts and query rotation keep working in memory, so the feed does not start repeating, but
- * saves write the state from before Deep Flow and that state comes back once Deep Flow ends.
+ * saves write the state from before Deep ViblyHz and that state comes back once Deep ViblyHz ends.
  * Call everything under the engine's brain lock.
  */
 internal class NeuroDeepFlowHousekeeping {

@@ -23,7 +23,7 @@ import androidx.compose.ui.text.font.FontFamily
  * or [SYSTEM] to follow the device's light and dark setting.
  *
  * Stored by name, so a name is never reused or renamed; retired palettes are mapped in [fromStored].
- * [LIGHT] and [OLED] are older spellings of Flow Default's light and AMOLED styles.
+ * [LIGHT] and [OLED] are older spellings of ViblyHz Default's light and AMOLED styles.
  */
 enum class ThemeMode {
     SYSTEM,
@@ -61,7 +61,7 @@ enum class ThemeMode {
 
     companion object {
         /**
-         * Palettes retired when the catalogue moved to Flow Desktop's, and the palette and style each
+         * Palettes retired when the catalogue moved to ViblyHz Desktop's, and the palette and style each
          * one lands on. Stored preferences and old backups still carry these names.
          */
         private val retired: Map<String, Pair<ThemeMode, ThemeVariant>> =

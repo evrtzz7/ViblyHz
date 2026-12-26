@@ -12,7 +12,7 @@ private const val ANY = "*/*"
 private val CsvTypes = arrayOf("text/comma-separated-values", "text/csv", "text/plain")
 private val ZipTypes = arrayOf(ZIP, BINARY, ANY)
 
-/** Something Flow can export, with the file type and name the system save dialog is offered. */
+/** Something ViblyHz can export, with the file type and name the system save dialog is offered. */
 enum class ExportKind(
     @StringRes val titleRes: Int,
     @StringRes val descriptionRes: Int,
@@ -55,7 +55,7 @@ enum class ExportKind(
 }
 
 /**
- * Something Flow can import, and the file types the system picker should offer for it. With
+ * Something ViblyHz can import, and the file types the system picker should offer for it. With
  * [takesSeveralFiles], the picker lets the viewer choose several files that make up one import.
  */
 enum class ImportKind(

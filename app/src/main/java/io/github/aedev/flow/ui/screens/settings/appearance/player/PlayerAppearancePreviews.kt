@@ -173,7 +173,7 @@ internal fun SeekbarWidthPreview(padding: Dp) {
 }
 
 /**
- * The music player's own background in [style], painted around Flow's icon in place of album art,
+ * The music player's own background in [style], painted around ViblyHz's icon in place of album art,
  * so the preview is exactly what the player draws rather than a sketch of it. [followLightTheme]
  * is the player's light switch, so a light app theme previews the light version.
  */
@@ -210,7 +210,7 @@ internal fun ImmersiveLookPreview(
             followLightTheme = followLightTheme,
             immersiveArt = art,
             modifier = Modifier.height(ImmersiveLookPreviewHeight).aspectRatio(PHONE_PREVIEW_ASPECT),
-            cover = R.drawable.ic_flow_logo,
+            cover = R.drawable.ic_viblyhz_logo,
         )
     }
 }

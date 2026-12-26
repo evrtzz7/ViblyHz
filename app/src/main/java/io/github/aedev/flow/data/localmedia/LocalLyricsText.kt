@@ -3,7 +3,7 @@ package io.github.aedev.flow.data.localmedia
 private val OffsetTag = Regex("""^\s*\[offset:\s*([+-]?\d+)\s*]\s*$""", setOf(RegexOption.IGNORE_CASE, RegexOption.MULTILINE))
 private val HeaderTag = Regex("""^\s*\[[a-zA-Z#]+:[^\]]*]\s*$""")
 
-/** An `[offset:+500]` tag in milliseconds; positive shows the lines sooner, as Flow's sync offset does. */
+/** An `[offset:+500]` tag in milliseconds; positive shows the lines sooner, as ViblyHz's sync offset does. */
 internal fun lrcOffsetMs(text: String): Long =
     OffsetTag
         .find(text)

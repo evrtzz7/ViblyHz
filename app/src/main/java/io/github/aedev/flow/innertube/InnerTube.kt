@@ -790,7 +790,7 @@ class InnerTube {
      * accepts the Timed filter without a login; Android answers it with HTTP 400 and the web has no
      * Timed order at all. The web section's token works here as it is. The comments and their times
      * are all in the entity mutations; asking for those alone takes about 0.7 s and 18 KB, against
-     * 15 s and 600 KB for the server-drawn rows Flow doesn't read.
+     * 15 s and 600 KB for the server-drawn rows ViblyHz doesn't read.
      */
     suspend fun timedComments(continuation: String) =
         withRetry {

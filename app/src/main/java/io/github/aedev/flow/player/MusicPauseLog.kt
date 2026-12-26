@@ -12,7 +12,7 @@ private const val CAUSE_WINDOW_MS = 2_000L
 
 /**
  * Says in the diagnostics report why the music stopped playing. A pause from a headset button, an
- * audio focus loss, a Bluetooth drop or Flow's own mute pause all look the same to the user: the
+ * audio focus loss, a Bluetooth drop or ViblyHz's own mute pause all look the same to the user: the
  * music just stops, and none of them is an error, so nothing else records them (#1973).
  */
 @UnstableApi
@@ -24,7 +24,7 @@ internal class MusicPauseLog(
 
     /**
      * Who asked for the pause about to happen: a media button, a controller's package, or one of
-     * Flow's own reasons. A media button arrives first and then as a command from Flow's own session,
+     * ViblyHz's own reasons. A media button arrives first and then as a command from ViblyHz's own session,
      * so a later, vaguer cause doesn't replace one noted a moment before unless [replace] says so.
      */
     fun noteCause(

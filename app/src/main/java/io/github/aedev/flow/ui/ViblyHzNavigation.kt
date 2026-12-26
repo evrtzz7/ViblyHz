@@ -405,12 +405,6 @@ fun NavGraphBuilder.flowAppGraph(
         }
     }
 
-    page("donations") {
-        io.github.aedev.flow.ui.screens.settings.about.DonationsScreen(
-            onNavigateBack = { navController.popBackStack() },
-        )
-    }
-
     page(
         route = "channel?url={channelUrl}",
         arguments = listOf(navArgument("channelUrl") { type = NavType.StringType }),

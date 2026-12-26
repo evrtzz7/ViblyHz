@@ -9,7 +9,7 @@ enum class KeyHoldStep {
 }
 
 /**
- * Space and K, as on Flow Desktop: a tap toggles playback when the key comes up, and holding the key
+ * Space and K, as on ViblyHz Desktop: a tap toggles playback when the key comes up, and holding the key
  * until it repeats holds a faster speed until it comes up. The first repeat arrives after the
  * system's long-press delay, so a keyboard that sends no repeats keeps the tap only.
  */

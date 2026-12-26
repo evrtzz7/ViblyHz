@@ -4,8 +4,8 @@
  * This file is part of Flow (https://github.com/Flow-Tube/Flow).
  *
  * This recommendation algorithm (FlowNeuroEngine) is the intellectual property
- * of the Flow project. Any use of this code in other projects must
- * explicitly credit "Flow Android Client" and link back to the original repository.
+ * of the ViblyHz project. Any use of this code in other projects must
+ * explicitly credit "ViblyHz Android Client" and link back to the original repository.
  */
 
 package io.github.aedev.flow.data.recommendation
@@ -13,7 +13,7 @@ package io.github.aedev.flow.data.recommendation
 /**
  * The word lists [NeuroTitleReader] reads English titles by, from `resources/neuro/title/rules.txt`:
  * one `[name]` block per list, one entry per line, maps as `key=value`. They live in a data file so
- * Flow Desktop can read the same ones. Read once per process.
+ * ViblyHz Desktop can read the same ones. Read once per process.
  */
 internal class NeuroTitleRules private constructor(
     private val blocks: Map<String, List<String>>,

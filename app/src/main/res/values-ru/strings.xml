@@ -1917,13 +1917,9 @@
     <string name="content_settings_hide_unplayable_subscriptions_title">Скрывать неподдерживаемые видео из подписок</string>
     <string name="content_settings_hide_unplayable_subscriptions_subtitle">Скрыть частные, удаленные и ограниченные видео, которые не воспроизводятся</string>
     <string name="about_creator_name">A-EDev</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="equalizer">Эквалайзер</string>
     <string name="action_save_preset">Сохранить пресет</string>
@@ -3444,11 +3440,7 @@
     <string name="update_action_allow">Разрешить установку</string>
     <string name="update_action_install">Установить обновление</string>
     <string name="update_action_installing">Установка</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Разрешите приложению Flow устанавливать обновления. Android запрашивает это один раз.</string>
-=======
     <string name="update_permission_notice">Разрешите приложению ViblyHz устанавливать обновления. Android запрашивает это один раз.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Загрузка остановилась. Проверьте подключение и попробуйте снова.</string>
     <string name="update_failed_storage">Для обновления недостаточно места.</string>
     <string name="update_failed_checksum">Файл не соответствовал релизу, поэтому был удален. Попробуйте еще раз.</string>

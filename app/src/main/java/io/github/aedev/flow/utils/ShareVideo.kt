@@ -25,7 +25,7 @@ fun youtubeWatchUrl(
     return if (positionSeconds == null) watchUrl else "$watchUrl&t=${positionSeconds}s"
 }
 
-/** The link YouTube apps register for themselves. Unlike a web link, Android never hands it back to Flow (#1420). */
+/** The link YouTube apps register for themselves. Unlike a web link, Android never hands it back to ViblyHz (#1420). */
 internal fun youtubeAppUrl(videoId: String): String = "vnd.youtube:$videoId"
 
 /**
@@ -43,7 +43,7 @@ fun openInYouTube(
     }
 }
 
-/** The selector matches browsers only, so a link Flow also handles doesn't come back to it. */
+/** The selector matches browsers only, so a link ViblyHz also handles doesn't come back to it. */
 private fun openInBrowser(
     context: Context,
     url: String,
@@ -178,7 +178,7 @@ private fun chooser(
 ): Intent = if (onChosen == null) Intent.createChooser(send, title) else Intent.createChooser(send, title, onChosen)
 
 /**
- * Shares a playlist file, which another Flow imports when it is opened. Flow itself is left out of
+ * Shares a playlist file, which another ViblyHz imports when it is opened. ViblyHz itself is left out of
  * the chooser so the sheet never offers to import the file back into the playlist it came from.
  */
 fun sharePlaylistFile(

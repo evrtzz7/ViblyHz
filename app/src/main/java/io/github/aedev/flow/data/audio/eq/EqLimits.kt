@@ -47,7 +47,7 @@ fun EqCurve.sanitized(): EqCurve =
         bands = bands.mapNotNull { it.sanitized() }.take(EqLimits.MAX_BANDS),
     )
 
-/** Ten octave bands, 31 Hz to 16 kHz, as on Flow Desktop. */
+/** Ten octave bands, 31 Hz to 16 kHz, as on ViblyHz Desktop. */
 object GraphicEq {
     val FREQUENCIES = listOf(31.0, 63.0, 125.0, 250.0, 500.0, 1_000.0, 2_000.0, 4_000.0, 8_000.0, 16_000.0)
     const val Q = 1.41

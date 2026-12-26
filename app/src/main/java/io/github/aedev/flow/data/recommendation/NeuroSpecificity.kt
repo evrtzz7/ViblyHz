@@ -4,8 +4,8 @@
  * This file is part of Flow (https://github.com/Flow-Tube/Flow).
  *
  * This recommendation algorithm (FlowNeuroEngine) is the intellectual property
- * of the Flow project. Any use of this code in other projects must
- * explicitly credit "Flow Android Client" and link back to the original repository.
+ * of the ViblyHz project. Any use of this code in other projects must
+ * explicitly credit "ViblyHz Android Client" and link back to the original repository.
  */
 
 package io.github.aedev.flow.data.recommendation

@@ -16,7 +16,7 @@ import io.github.aedev.flow.ui.screens.settings.index.WidgetsIndex
 import io.github.aedev.flow.widget.core.FlowWidgets
 import kotlinx.coroutines.launch
 
-/** Every Flow widget, each one tap from the launcher's own add-widget dialog. */
+/** Every ViblyHz widget, each one tap from the launcher's own add-widget dialog. */
 @Composable
 internal fun WidgetsSettingsScreen(
     onBack: (() -> Unit)?,

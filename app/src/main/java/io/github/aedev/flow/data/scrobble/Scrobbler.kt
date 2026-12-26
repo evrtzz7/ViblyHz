@@ -18,7 +18,7 @@ import javax.inject.Singleton
 
 /**
  * Sends what the music player plays to every signed-in service and webhook. Finished listens are queued on the
- * device first and sent by [ScrobbleWorker], so listening offline loses nothing. During Deep Flow
+ * device first and sent by [ScrobbleWorker], so listening offline loses nothing. During Deep ViblyHz
  * nothing is sent unless the user allowed it.
  */
 @Singleton

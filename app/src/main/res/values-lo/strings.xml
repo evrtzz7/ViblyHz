@@ -1648,13 +1648,9 @@
     <string name="about_creator">ຜູ້ສ້າງ</string>
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website">ເວັບໄຊທ໌</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">ລະຫັດແຫຼ່ງ &amp; ບັນຫາ</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">ຫໍສະຫມຸດສະກັດຫຼັກ</string>
@@ -3274,11 +3270,7 @@
     <string name="update_action_allow">ອະນຸຍາດໃຫ້ຕິດຕັ້ງ</string>
     <string name="update_action_install">ຕິດຕັ້ງອັບເດດ</string>
     <string name="update_action_installing">ການຕິດຕັ້ງ</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">ອະນຸຍາດໃຫ້ Flow ຕິດຕັ້ງການອັບເດດ. Android ຂໍຄັ້ງນີ້.</string>
-=======
     <string name="update_permission_notice">ອະນຸຍາດໃຫ້ ViblyHz ຕິດຕັ້ງການອັບເດດ. Android ຂໍຄັ້ງນີ້.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">ການດາວໂຫຼດຢຸດ. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່ອີກຄັ້ງ.</string>
     <string name="update_failed_storage">ບໍ່ມີພື້ນທີ່ພຽງພໍສໍາລັບການອັບເດດ.</string>
     <string name="update_failed_checksum">ໄຟລ໌ບໍ່ກົງກັບການປ່ອຍ, ສະນັ້ນມັນຖືກລຶບຖິ້ມ. ລອງອີກຄັ້ງ.</string>

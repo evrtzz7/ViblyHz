@@ -26,7 +26,7 @@ internal fun appendCapped(
 
 /**
  * The latest music playback failures, kept across restarts: session logs only cover the running
- * process, so a report made after reopening Flow would otherwise hold nothing about them.
+ * process, so a report made after reopening ViblyHz would otherwise hold nothing about them.
  */
 @Singleton
 class PlaybackErrorLog

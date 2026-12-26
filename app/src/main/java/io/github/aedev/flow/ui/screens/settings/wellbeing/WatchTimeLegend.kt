@@ -25,7 +25,7 @@ private val LegendSpacing = 16.dp
 /**
  * The colour of device [index] in the week chart: 0 is this device, then the other devices in order.
  * A chosen day takes each role's full colour, the other days its container. Alone, this device keeps the
- * chart's original pair. Not tertiary: Flow's palettes make it the same as secondary.
+ * chart's original pair. Not tertiary: ViblyHz's palettes make it the same as secondary.
  */
 @Composable
 internal fun watchTimeSeriesColor(

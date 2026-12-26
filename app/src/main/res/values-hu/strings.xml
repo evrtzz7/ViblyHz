@@ -1811,13 +1811,9 @@
     <string name="about_creator">Teremtő</string>
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Weboldal</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Forráskód és problémák</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Magkivonat könyvtár</string>
@@ -3536,11 +3532,7 @@
     <string name="update_action_allow">Telepítések engedélyezése</string>
     <string name="update_action_install">Frissítés telepítése</string>
     <string name="update_action_installing">Telepítés</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Engedélyezze az Flow számára a frissítések telepítését. Az Android ezt egyszer kéri.</string>
-=======
     <string name="update_permission_notice">Engedélyezze az ViblyHz számára a frissítések telepítését. Az Android ezt egyszer kéri.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">A letöltés leállt. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
     <string name="update_failed_storage">Nincs elég hely a frissítéshez.</string>
     <string name="update_failed_checksum">A fájl nem egyezik a kiadással, ezért törölték. Próbáld újra.</string>

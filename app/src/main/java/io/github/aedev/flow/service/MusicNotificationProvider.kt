@@ -15,7 +15,7 @@ internal class MusicNotificationProvider(
     private val context: Context,
 ) : DefaultMediaNotificationProvider(context) {
     init {
-        setSmallIcon(R.drawable.ic_notification_logo)
+        setSmallIcon(R.drawable.ic_launcher_monochrome)
     }
 
     override fun getMediaButtons(

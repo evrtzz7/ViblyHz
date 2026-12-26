@@ -120,7 +120,7 @@ class CustomThemesViewModel
                     }
             }
 
-        /** Writes [exported] to [uri]: one theme as an object, several as a list, as Flow Desktop stores them. */
+        /** Writes [exported] to [uri]: one theme as an object, several as a list, as ViblyHz Desktop stores them. */
         fun export(
             uri: Uri,
             exported: List<CustomTheme>,

@@ -16,7 +16,7 @@ import kotlinx.coroutines.launch
 /**
  * Keeps the periodic background checks in step with the notification and automatic download
  * switches, wherever they are changed (settings, onboarding, a restored backup). A check nothing
- * wants is cancelled, so Flow is never woken for a result it would throw away. That includes new
+ * wants is cancelled, so ViblyHz is never woken for a result it would throw away. That includes new
  * video alerts with no channel's bell on.
  */
 internal object BackgroundCheckScheduler {

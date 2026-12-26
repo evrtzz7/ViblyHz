@@ -173,7 +173,7 @@ private val ExpressiveSplashes =
 
 /**
  * The starting style for a launcher alias on a tone. The ghost icon is a white outline, so on a
- * light splash it falls back to the Flow badge rather than vanish.
+ * light splash it falls back to the ViblyHz badge rather than vanish.
  */
 @StyleRes
 fun splashThemeFor(

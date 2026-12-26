@@ -1,6 +1,6 @@
 package io.github.aedev.flow.platform
 
-/** User-selected interface mode for the shared Flow APK. */
+/** User-selected interface mode for the shared ViblyHz APK. */
 enum class AppUiMode {
     AUTOMATIC,
     MOBILE,

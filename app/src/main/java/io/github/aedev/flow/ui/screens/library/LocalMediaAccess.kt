@@ -11,7 +11,7 @@ import android.provider.Settings
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 
-/** How much of one kind of media Flow may read. */
+/** How much of one kind of media ViblyHz may read. */
 internal enum class MediaAccess { FULL, PARTIAL, NONE }
 
 /** The permissions the local library asks for together, for the kinds it reads. */
@@ -35,7 +35,7 @@ internal fun localMediaPermissions(
             ).toTypedArray()
         }
 
-        // Write shares the read prompt here, and lets downloads go to Download/Flow instead of the app's own folder.
+        // Write shares the read prompt here, and lets downloads go to Download/ViblyHz instead of the app's own folder.
         Build.VERSION.SDK_INT <= Build.VERSION_CODES.Q -> {
             arrayOf(Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE)
         }
@@ -87,7 +87,7 @@ internal fun downloadReadPermissions(): Array<String> =
         arrayOf(Manifest.permission.READ_EXTERNAL_STORAGE)
     }
 
-/** Flow's page in system settings, the only place left to grant a permission after "Don't allow". */
+/** ViblyHz's page in system settings, the only place left to grant a permission after "Don't allow". */
 internal fun Context.openAppPermissionSettings() {
     runCatching { startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null))) }
 }

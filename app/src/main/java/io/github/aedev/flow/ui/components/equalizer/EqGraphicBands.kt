@@ -30,7 +30,7 @@ import kotlin.math.roundToInt
 private val SliderHeight = 200.dp
 private val ThumbSize = DpSize(28.dp, 4.dp)
 
-/** Ten octave bands on M3 vertical sliders with a centred track, as on Flow Desktop. */
+/** Ten octave bands on M3 vertical sliders with a centred track, as on ViblyHz Desktop. */
 @Composable
 internal fun EqGraphicBands(
     gains: List<Double>,

@@ -105,7 +105,7 @@ internal fun ColumnScope.LyricsShareStyler(
             pendingSave = null
             if (uri != null) {
                 if (image == null) {
-                    // The card held for the picker is gone when Flow was recreated behind it.
+                    // The card held for the picker is gone when ViblyHz was recreated behind it.
                     report(R.string.lyrics_share_image_failed)
                 } else {
                     scope.launch {

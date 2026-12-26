@@ -58,7 +58,7 @@ import io.github.aedev.flow.ui.theme.ThemeMode
 import io.github.aedev.flow.ui.utils.backdropBlurSupported
 import kotlinx.coroutines.launch
 
-/** Everything about how Flow looks: theme, icon, layout, and the sub-pages for finer control. */
+/** Everything about how ViblyHz looks: theme, icon, layout, and the sub-pages for finer control. */
 @Composable
 internal fun AppearanceScreen(
     onBack: (() -> Unit)?,

@@ -18,8 +18,8 @@ import kotlinx.coroutines.withTimeoutOrNull
 import javax.inject.Inject
 
 /**
- * Reads the tags Flow embedded into a download (see [Mp4Remuxer] and [Mp4TagWriter]) back from a
- * file or content Uri. Files without Flow ids still yield their title, artist, album and cover,
+ * Reads the tags ViblyHz embedded into a download (see [Mp4Remuxer] and [Mp4TagWriter]) back from a
+ * file or content Uri. Files without ViblyHz ids still yield their title, artist, album and cover,
  * falling back to the platform retriever when Media3 finds nothing.
  */
 @OptIn(UnstableApi::class)

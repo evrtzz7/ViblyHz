@@ -27,7 +27,7 @@ import io.github.aedev.flow.ui.screens.settings.index.DestinationIndex
 import io.github.aedev.flow.ui.screens.settings.index.IntegrationsIndex
 
 /**
- * The outside services Flow can talk to: SponsorBlock, DeArrow, the AiSList channel list, Return
+ * The outside services ViblyHz can talk to: SponsorBlock, DeArrow, the AiSList channel list, Return
  * YouTube Dislike and, in builds that include it, Discord Rich Presence. Each service's first row
  * is its own switch, and the rows that depend on it wait for it.
  */

@@ -343,7 +343,7 @@ internal fun VideoInfoSection(
     }
 }
 
-/** The hashtags or the place above the title; a hashtag searches for itself, as Flow has no hashtag page. */
+/** The hashtags or the place above the title; a hashtag searches for itself, as ViblyHz has no hashtag page. */
 @Composable
 private fun VideoSuperTitle(line: RichText) {
     val navigator = LocalMediaNavigator.current

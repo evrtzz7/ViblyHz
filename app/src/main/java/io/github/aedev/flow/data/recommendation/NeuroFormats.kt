@@ -12,7 +12,7 @@ package io.github.aedev.flow.data.recommendation
  * Chinese surfaces are Hans.
  */
 internal object NeuroFormats {
-    /** Format id to the folded words that announce it, in the languages Flow can vouch for. */
+    /** Format id to the folded words that announce it, in the languages ViblyHz can vouch for. */
     internal val SURFACES: Map<String, List<String>> =
         mapOf(
             "review" to listOf("review", "reviews", "reseña", "análisis", "análise", "обзор", "inceleme", "评测", "测评", "点评"),

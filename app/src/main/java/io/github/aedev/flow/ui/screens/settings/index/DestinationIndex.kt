@@ -20,7 +20,6 @@ internal object DestinationIndex {
             SettingsDestination.LOCAL_MEDIA,
             SettingsDestination.CHANNEL_AUTO_DOWNLOAD,
             SettingsDestination.NOTIFICATIONS,
-            SettingsDestination.SECURITY,
         )
 
     fun entry(destination: SettingsDestination): SettingEntry =
@@ -98,10 +97,7 @@ internal object DestinationIndex {
             SettingsDestination.NOTIFICATIONS -> R.string.settings_item_notifications_subtitle
             SettingsDestination.NETWORK -> R.string.settings_network_summary
             SettingsDestination.WELLBEING -> R.string.settings_wellbeing_summary
-            SettingsDestination.SECURITY -> R.string.settings_security_summary
             SettingsDestination.WIDGETS -> R.string.settings_widgets_summary
-            SettingsDestination.ABOUT -> R.string.settings_about_summary
-            SettingsDestination.DIAGNOSTICS -> R.string.settings_item_diagnostics_subtitle
             SettingsDestination.REMOTE_GUIDE -> R.string.tv_remote_guide_subtitle
         }
 }

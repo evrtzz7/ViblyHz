@@ -8,7 +8,7 @@ import kotlinx.coroutines.launch
 import java.io.File
 
 /**
- * Whether a Play button on headphones may start the saved music queue after Flow was closed (#1450).
+ * Whether a Play button on headphones may start the saved music queue after ViblyHz was closed (#1450).
  * It is off after Close, after a video plays, and while the setting is off; music playing with the
  * setting on turns it back on. Media3 asks in `onGetSession`, on the main thread of a process the
  * button just started and before a DataStore read could finish, so the answer is a marker file.

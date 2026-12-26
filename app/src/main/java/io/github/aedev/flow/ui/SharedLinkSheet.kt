@@ -20,7 +20,7 @@ import io.github.aedev.flow.utils.ThumbnailUrlResolver
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-/** Whether a video shared to Flow opens its menu instead of playing; links tapped elsewhere never ask. */
+/** Whether a video shared to ViblyHz opens its menu instead of playing; links tapped elsewhere never ask. */
 internal fun sharedLinkAsks(
     action: SharedLinkAction,
     mediaLoaded: Boolean,
@@ -35,7 +35,7 @@ internal fun sharedLinkAsks(
 internal fun mediaLoaded(): Boolean = GlobalPlayerState.currentVideo.value != null || EnhancedMusicPlayerManager.currentTrack.value != null
 
 /**
- * Plays a video or short handed in from outside, except that a video shared to Flow may first open
+ * Plays a video or short handed in from outside, except that a video shared to ViblyHz may first open
  * [SharedLinkSheet], as the Shared links setting says. The sheet survives a recreation; Play now waits
  * for the navigation graph, which a cold start may not have yet.
  */
@@ -101,7 +101,7 @@ internal fun SharedLinkSheet(
     )
 }
 
-/** Opens the download menu for a video shared to Download with Flow, as the menu's Download does. */
+/** Opens the download menu for a video shared to Download with ViblyHz, as the menu's Download does. */
 @Composable
 internal fun HandleIncomingDownload(
     videoId: String?,

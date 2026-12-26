@@ -36,10 +36,6 @@ internal object SettingsIndex {
             NotificationsIndex.all +
             NetworkIndex.all +
             HistoryIndex.all +
-            WellbeingIndex.all +
-            SecurityIndex.all +
-            WidgetsIndex.all +
-            DiagnosticsIndex.all +
-            AboutIndex.all
+            WidgetsIndex.all
     }
 }

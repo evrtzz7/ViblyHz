@@ -31,11 +31,11 @@ data class PlaylistFileHeader(
     val description: String = "",
     /** A music playlist imports into the Music library; absent in files older than music export. */
     val isMusic: Boolean = false,
-    /** Set when the file holds one of Flow's own lists, which an import adds to instead of making a new playlist. */
+    /** Set when the file holds one of ViblyHz's own lists, which an import adds to instead of making a new playlist. */
     val kind: String? = null,
 )
 
-/** Flow's own lists, each of which a file can say it holds. */
+/** ViblyHz's own lists, each of which a file can say it holds. */
 enum class PlaylistFileKind(
     val wire: String,
 ) {
@@ -46,7 +46,7 @@ enum class PlaylistFileKind(
     ;
 
     companion object {
-        /** Null for an ordinary playlist, and for a list only a newer Flow knows, which then imports as a playlist. */
+        /** Null for an ordinary playlist, and for a list only a newer ViblyHz knows, which then imports as a playlist. */
         fun of(file: PlaylistFile): PlaylistFileKind? = entries.firstOrNull { it.wire == file.playlist.kind }
     }
 }
@@ -94,7 +94,7 @@ sealed interface PlaylistFileRead {
     /** Not JSON, or JSON of some other kind. */
     data object NotAPlaylist : PlaylistFileRead
 
-    /** Written by a newer Flow in a format this one cannot read. */
+    /** Written by a newer ViblyHz in a format this one cannot read. */
     data object TooNew : PlaylistFileRead
 }
 

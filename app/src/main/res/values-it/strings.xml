@@ -1899,11 +1899,7 @@
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow.aedev.me</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="about_license_name">GNU GPL v3</string>
     <string name="equalizer">Equalizzatore</string>
     <string name="action_save_preset">Salva preset</string>
@@ -3735,11 +3731,7 @@
     <string name="update_action_allow">Consenti installazioni</string>
     <string name="update_action_install">Installa l\'aggiornamento</string>
     <string name="update_action_installing">Installazione</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Consenti a Flow di installare gli aggiornamenti. Android lo richiede una volta.</string>
-=======
     <string name="update_permission_notice">Consenti a ViblyHz di installare gli aggiornamenti. Android lo richiede una volta.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Il download è stato interrotto. Controlla la connessione e riprova.</string>
     <string name="update_failed_storage">Spazio insufficiente per l\'aggiornamento.</string>
     <string name="update_failed_checksum">Il file non corrispondeva alla versione, quindi è stato eliminato. Riprova.</string>
@@ -4887,11 +4879,7 @@
         <item quantity="many">%d annunci rimossi dalla cronologia</item>
         <item quantity="other">%d annunci rimossi dalla cronologia</item>
     </plurals>
-<<<<<<< HEAD
-    <string name="newpipe_extractor_credit">Dove ha inizio l\'estrazione di YouTube di Flow</string>
-=======
     <string name="newpipe_extractor_credit">Dove ha inizio l\'estrazione di YouTube di ViblyHz</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="error_members_only">Video riservato ai membri</string>
     <string name="error_members_only_hint">Unisciti a questo canale su YouTube per guardarlo.</string>
     <string name="error_copyright_removed">Rimosso per motivi di copyright</string>

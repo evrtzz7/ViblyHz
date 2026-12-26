@@ -35,7 +35,7 @@ import io.github.aedev.flow.ui.components.settings.switch
 import io.github.aedev.flow.ui.components.shared.FlowNavRow
 import io.github.aedev.flow.ui.screens.settings.index.NotificationsIndex
 
-/** The background feed check, which kinds of alert Flow may post, and the system channel settings. */
+/** The background feed check, which kinds of alert ViblyHz may post, and the system channel settings. */
 @Composable
 internal fun NotificationSettingsScreen(
     onBack: (() -> Unit)?,

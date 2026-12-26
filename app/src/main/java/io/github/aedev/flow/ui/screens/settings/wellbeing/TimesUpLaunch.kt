@@ -27,7 +27,7 @@ class TimesUpLaunchViewModel
     }
 
 /**
- * Opens the Time's up page when the daily limit runs out, or the next time Flow is on screen when it ran out in the
+ * Opens the Time's up page when the daily limit runs out, or the next time ViblyHz is on screen when it ran out in the
  * background or in a car. [enabled] holds it back during onboarding and picture-in-picture.
  */
 @Composable

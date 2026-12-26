@@ -112,7 +112,7 @@ private fun SafeAsyncImage(
     var networkRetries by remember(models) { mutableIntStateOf(0) }
     val currentModel = models.getOrNull(index)
 
-    // A load that failed for want of a network keeps its address and tries again once Flow can reach
+    // A load that failed for want of a network keeps its address and tries again once ViblyHz can reach
     // the internet, instead of walking on to the grey box for good (#2708).
     if (waitingForNetwork) {
         val online = LocalNetworkOnline.current.value

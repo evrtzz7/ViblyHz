@@ -1866,13 +1866,9 @@
     <string name="about_creator">Kreator</string>
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website">Website</string>
-    <string name="about_website_address">flow-tube.org</string>
+    <string name="about_website_address">github.com/evrtzz7/ViblyHz</string>
     <string name="about_reddit">Reddit</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="github_subtitle">Izvorni kod i problemi</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
     <string name="newpipe_extractor_subtitle">Biblioteka ekstrakcije jezgra</string>
@@ -3618,11 +3614,7 @@
     <string name="update_action_allow">Dozvoli instalacije</string>
     <string name="update_action_install">Instalirajte ažuriranje</string>
     <string name="update_action_installing">Instaliranje</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Dozvolite Flow da instalira ažuriranja. Android traži ovo jednom.</string>
-=======
     <string name="update_permission_notice">Dozvolite ViblyHz da instalira ažuriranja. Android traži ovo jednom.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="update_failed_network">Preuzimanje je zaustavljeno. Provjerite vezu i pokušajte ponovo.</string>
     <string name="update_failed_storage">Nema dovoljno prostora za ažuriranje.</string>
     <string name="update_failed_checksum">Fajl nije odgovarao izdanju, pa je izbrisan. Pokušajte ponovo.</string>

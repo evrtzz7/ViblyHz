@@ -389,7 +389,7 @@ internal fun LazyListScope.newReleases(
 }
 
 /**
- * The titles InnerTube's dynamic home shares with shelves Flow already renders itself.
+ * The titles InnerTube's dynamic home shares with shelves ViblyHz already renders itself.
  */
 internal fun String.isDuplicateOfADedicatedShelf(): Boolean =
     listOf(

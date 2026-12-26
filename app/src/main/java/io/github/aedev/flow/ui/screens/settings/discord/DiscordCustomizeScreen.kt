@@ -33,7 +33,7 @@ import io.github.aedev.flow.ui.components.shared.FlowChoiceDialog
 import io.github.aedev.flow.ui.components.shared.FlowNavRow
 import io.github.aedev.flow.ui.screens.settings.index.DiscordPresenceIndex
 
-/** One line of the status a template can replace, with the text Flow sends when it is left empty. */
+/** One line of the status a template can replace, with the text ViblyHz sends when it is left empty. */
 private enum class DiscordTextField(
     val entry: SettingEntry,
     val icon: ImageVector,

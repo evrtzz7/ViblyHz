@@ -119,7 +119,7 @@ class AiListRepository
                 AiListSettings(block, warn, music, decodeAllowed(allowed))
             }.distinctUntilChanged()
 
-        /** Where the list is downloaded from; Flow's own mirror unless the viewer set another. */
+        /** Where the list is downloaded from; ViblyHz's own mirror unless the viewer set another. */
         val source: Flow<AiListSource> =
             preferences.aiListSource
                 .map { (url, key) -> AiListSource.from(url, key) }
@@ -218,7 +218,7 @@ class AiListRepository
             }
 
         /**
-         * Saves a custom source, or goes back to Flow's own mirror when [url] is blank. Returns false,
+         * Saves a custom source, or goes back to ViblyHz's own mirror when [url] is blank. Returns false,
          * saving nothing, when the URL is not https or the key is not an Ed25519 public key.
          */
         suspend fun setSource(

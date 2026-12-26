@@ -1347,11 +1347,7 @@
     <string name="subtitle_bold_text">Pogrubiony Tekst</string>
     <string name="subtitle_reset_default">Przywróć Domyślne</string>
     <string name="done">Gotowe</string>
-<<<<<<< HEAD
-    <string name="about_reddit_subtitle">r/Flow_Official</string>
-=======
     <string name="about_reddit_subtitle">r/ViblyHz_Official</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="off">Wyłącz</string>
     <string name="cast_to_tv">Prześlij na TV</string>
     <string name="loop_video">Zapętl Film</string>
@@ -2138,11 +2134,7 @@
     <string name="onboarding_alerts_title">Bądź zawsze na bieżąco</string>
     <string name="onboarding_alerts_subtitle">Włącz powiadomienia i miej stały wgląd w nowości ze swoich subskrypcji.</string>
     <string name="onboarding_alerts_allow">Zezwól na powiadomienia</string>
-<<<<<<< HEAD
-    <string name="update_permission_notice">Zezwól Flow na instalowanie aktualizacji. Android wyświetli tę prośbę tylko raz.</string>
-=======
     <string name="update_permission_notice">Zezwól ViblyHz na instalowanie aktualizacji. Android wyświetli tę prośbę tylko raz.</string>
->>>>>>> 3259484 (Build 99: marca ViblyHz (download, strings, URLs), icone da ilha, remove Sobre/Diagnosticos/Seguranca/Apoio e Bem-estar do menu)
     <string name="onboarding_alerts_allow_summary">Android zapyta Cię o to tylko raz</string>
     <string name="onboarding_alerts_new_videos">Powiadomienia o nowych filmach</string>
     <string name="onboarding_alerts_new_videos_summary">Z subskrybowanych kanałów</string>

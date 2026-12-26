@@ -11,7 +11,7 @@ import javax.inject.Singleton
  * Counts each Home card once when it is first seen and once when it is opened, per lane, so the
  * first page can lean toward the lanes the viewer opens ([HomeLaneYield]). Subscription and search
  * cards are counted per live-interest tier as well ([HomeLiveYield]). Nothing is counted while
- * Deep Flow has learning paused. One for the whole app, so a rebuilt screen does not count its cards again.
+ * Deep ViblyHz has learning paused. One for the whole app, so a rebuilt screen does not count its cards again.
  */
 @Singleton
 class HomeLaneYieldRecorder
