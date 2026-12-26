@@ -1,5 +1,6 @@
 package com.viblyhz.sync.mapping
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.recommendation.TimeBucket
 import com.viblyhz.sync.canonical.BrainCounters
 import com.viblyhz.sync.canonical.BrainFlags

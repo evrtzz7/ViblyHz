@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.changes
 
+import kotlinx.serialization.SerialName
 import android.util.Log
 import com.viblyhz.sync.apply.ReceivedCollection
 import com.viblyhz.sync.protocol.CollectionWire

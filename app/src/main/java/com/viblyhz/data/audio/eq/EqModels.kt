@@ -1,5 +1,6 @@
 package com.viblyhz.data.audio.eq
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 @Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqFilterType")

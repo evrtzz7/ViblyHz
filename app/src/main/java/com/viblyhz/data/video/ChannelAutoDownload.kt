@@ -1,5 +1,6 @@
 package com.viblyhz.data.video
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.model.Video
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.SerializationException

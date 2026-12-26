@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models.response
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.Button
 import com.viblyhz.innertube.models.Continuation
 import com.viblyhz.innertube.models.GridRenderer

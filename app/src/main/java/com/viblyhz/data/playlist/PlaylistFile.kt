@@ -1,5 +1,6 @@
 package com.viblyhz.data.playlist
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.model.Video
 import com.viblyhz.utils.ThumbnailUrlResolver
 import kotlinx.serialization.Serializable

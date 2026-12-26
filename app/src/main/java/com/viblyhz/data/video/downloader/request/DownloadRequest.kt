@@ -1,5 +1,6 @@
 package com.viblyhz.data.video.downloader.request
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.video.downloader.tags.DownloadKind
 import com.viblyhz.data.video.downloader.tags.DownloadTags
 import kotlinx.serialization.Serializable

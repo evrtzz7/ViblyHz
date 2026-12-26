@@ -1,5 +1,6 @@
 package com.viblyhz.data.contentfilter.aislist
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import android.util.Log
 import androidx.core.util.AtomicFile

@@ -1,5 +1,6 @@
 package com.viblyhz.data.local
 
+import kotlinx.serialization.SerialName
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import com.viblyhz.ui.theme.CustomTheme

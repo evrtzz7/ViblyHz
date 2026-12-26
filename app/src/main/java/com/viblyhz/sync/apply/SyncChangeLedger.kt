@@ -1,5 +1,6 @@
 package com.viblyhz.sync.apply
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** How long a deletion keeps being announced, matching the subscription and desktop tombstones. */

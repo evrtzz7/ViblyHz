@@ -60,7 +60,7 @@ android {
         applicationId = "com.viblyhz"
         minSdk = 26
         targetSdk = 36
-        versionCode = 103
+        versionCode = 104
         versionName = "0.0.1"
 
         buildConfigField("int", "NIGHTLY_RUN", "0")

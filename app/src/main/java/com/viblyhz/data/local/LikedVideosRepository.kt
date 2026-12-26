@@ -1,5 +1,6 @@
 package com.viblyhz.data.local
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.MutablePreferences

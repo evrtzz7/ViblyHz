@@ -7,6 +7,7 @@
 
 package com.viblyhz.data.recommendation
 
+import kotlinx.serialization.SerialName
 import com.google.common.truth.Truth.assertThat
 import com.google.common.truth.Truth.assertWithMessage
 import kotlinx.serialization.Serializable

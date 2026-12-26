@@ -1,5 +1,6 @@
 package com.viblyhz.data.music.artwork
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.music.model.MusicTrack
 import com.viblyhz.data.music.model.musicArtistKey
 import com.viblyhz.data.music.model.musicBaseTitle

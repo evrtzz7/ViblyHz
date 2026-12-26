@@ -7,6 +7,7 @@
 
 package com.viblyhz.data.recommendation
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import java.text.Normalizer
 

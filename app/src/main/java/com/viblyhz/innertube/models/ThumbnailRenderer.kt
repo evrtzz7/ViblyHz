@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonNames

@@ -8,6 +8,7 @@
 
 package com.viblyhz.data.recommendation.eval
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.recommendation.ViblyHzPersona
 import com.viblyhz.data.recommendation.NeuroClusters
 import com.viblyhz.data.recommendation.NeuroDiscovery

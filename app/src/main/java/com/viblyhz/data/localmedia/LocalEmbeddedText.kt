@@ -1,5 +1,6 @@
 package com.viblyhz.data.localmedia
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** The title, artist and album a file's container carries, exactly as written; null where it has none. */

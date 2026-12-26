@@ -7,6 +7,7 @@
 
 package com.viblyhz.data.recommendation.music
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import android.util.Log
 import androidx.datastore.core.CorruptionException
@@ -57,7 +58,7 @@ internal class MusicBrainStorage(
         val thumbnail: String = "",
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.SerializableMusicBrain")
+    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.MusicBrainStorage.SerializableMusicBrain")
     data class SerializableMusicBrain(
         val schemaVersion: Int = MusicBrainParams.SCHEMA_VERSION,
         val artistAffinity: Map<String, SerializableAffinity> = emptyMap(),

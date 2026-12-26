@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.store
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.sync.crypto.SyncBytes
 import com.viblyhz.sync2.crypto.ProtocolError
 import com.viblyhz.sync2.crypto.reject

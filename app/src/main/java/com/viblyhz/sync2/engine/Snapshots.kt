@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.engine
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.sync.crypto.SyncBytes
 import com.viblyhz.sync.protocol.CollectionWire
 import com.viblyhz.sync.protocol.RecordPages

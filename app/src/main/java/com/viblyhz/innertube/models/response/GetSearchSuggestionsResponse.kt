@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models.response
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.SearchSuggestionsSectionRenderer
 import kotlinx.serialization.Serializable
 

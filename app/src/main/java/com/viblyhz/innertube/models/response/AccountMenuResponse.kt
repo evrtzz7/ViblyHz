@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models.response
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.AccountInfo
 import com.viblyhz.innertube.models.Runs
 import com.viblyhz.innertube.models.Thumbnails

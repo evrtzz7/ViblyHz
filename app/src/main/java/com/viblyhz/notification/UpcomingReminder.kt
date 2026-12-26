@@ -1,5 +1,6 @@
 package com.viblyhz.notification
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** A premiere reminder as the profile keeps it, so it can be queued again after a switch cancelled it. */

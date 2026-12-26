@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.linking
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.sync.qr.LocalNetworkAddress
 import com.viblyhz.sync.transport.SyncConnection
 import com.viblyhz.sync.transport.WsClient

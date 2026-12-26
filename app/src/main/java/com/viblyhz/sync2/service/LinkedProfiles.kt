@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.service
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import dagger.hilt.android.qualifiers.ApplicationContext
 import com.viblyhz.data.profile.CreateResult

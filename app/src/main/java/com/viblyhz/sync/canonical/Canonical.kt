@@ -1,5 +1,6 @@
 package com.viblyhz.sync.canonical
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.sync.identity.Hlc
 import kotlinx.serialization.EncodeDefault
 import kotlinx.serialization.ExperimentalSerializationApi

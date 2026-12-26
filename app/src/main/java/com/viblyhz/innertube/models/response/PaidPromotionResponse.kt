@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models.response
 
+import kotlinx.serialization.SerialName
 import androidx.compose.runtime.Immutable
 import kotlinx.serialization.Serializable
 

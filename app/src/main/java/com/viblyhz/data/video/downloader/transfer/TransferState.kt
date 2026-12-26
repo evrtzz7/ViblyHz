@@ -1,5 +1,6 @@
 package com.viblyhz.data.video.downloader.transfer
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.io.File

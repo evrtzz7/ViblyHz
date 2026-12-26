@@ -1,5 +1,6 @@
 package com.viblyhz.data.music.model
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.images.MusicArtwork
 import com.viblyhz.data.model.Video
 import com.viblyhz.utils.ThumbnailUrlResolver

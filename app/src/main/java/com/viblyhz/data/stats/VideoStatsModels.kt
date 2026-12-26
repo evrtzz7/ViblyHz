@@ -1,5 +1,6 @@
 package com.viblyhz.data.stats
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** How a video was watched. Local files and music are never in this ledger. */

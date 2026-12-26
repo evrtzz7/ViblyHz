@@ -1,5 +1,6 @@
 package com.viblyhz.data.scrobble
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** The services ViblyHz can scrobble to. The names are stored, so never rename them. */

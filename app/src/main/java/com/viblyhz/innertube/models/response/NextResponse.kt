@@ -1,5 +1,6 @@
 package com.viblyhz.innertube.models.response
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.NavigationEndpoint
 import com.viblyhz.innertube.models.PlaylistPanelRenderer
 import com.viblyhz.innertube.models.Tabs

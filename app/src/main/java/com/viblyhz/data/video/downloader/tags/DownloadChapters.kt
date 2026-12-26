@@ -1,5 +1,6 @@
 package com.viblyhz.data.video.downloader.tags
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.response.VideoChapter
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer

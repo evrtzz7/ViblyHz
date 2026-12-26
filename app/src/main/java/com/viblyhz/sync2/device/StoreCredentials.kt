@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.device
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey

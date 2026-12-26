@@ -7,6 +7,7 @@
 
 package com.viblyhz.data.recommendation.snapshot
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.model.Video
 import com.viblyhz.data.recommendation.NeuroCategoryStore
 import com.viblyhz.data.recommendation.NeuroCoWatchStore

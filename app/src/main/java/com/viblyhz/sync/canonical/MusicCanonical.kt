@@ -1,5 +1,6 @@
 package com.viblyhz.sync.canonical
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /**

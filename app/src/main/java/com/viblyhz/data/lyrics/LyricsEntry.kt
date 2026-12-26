@@ -1,5 +1,6 @@
 package com.viblyhz.data.lyrics
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /**

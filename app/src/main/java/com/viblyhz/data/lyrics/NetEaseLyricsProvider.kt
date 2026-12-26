@@ -1,5 +1,6 @@
 package com.viblyhz.data.lyrics
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.music.match.SongMatching
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

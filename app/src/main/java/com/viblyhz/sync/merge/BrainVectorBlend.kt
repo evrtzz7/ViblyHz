@@ -1,5 +1,6 @@
 package com.viblyhz.sync.merge
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.sync.canonical.CanonicalBrain
 import com.viblyhz.sync.canonical.CanonicalBrainVectors
 import com.viblyhz.sync.canonical.CanonicalVector

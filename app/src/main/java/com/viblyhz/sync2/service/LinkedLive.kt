@@ -1,5 +1,6 @@
 package com.viblyhz.sync2.service
 
+import kotlinx.serialization.SerialName
 import android.util.Log
 import com.viblyhz.di.ApplicationScope
 import com.viblyhz.sync2.data.GroupRecord

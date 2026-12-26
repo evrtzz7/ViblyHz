@@ -1,5 +1,6 @@
 package com.viblyhz.data.stats
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.data.recommendation.music.MusicStatsStorage
 import kotlinx.serialization.Serializable
 import java.time.LocalDate

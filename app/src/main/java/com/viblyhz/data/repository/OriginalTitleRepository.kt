@@ -1,5 +1,6 @@
 package com.viblyhz.data.repository
 
+import kotlinx.serialization.SerialName
 import com.viblyhz.di.NetworkIoDispatcher
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope

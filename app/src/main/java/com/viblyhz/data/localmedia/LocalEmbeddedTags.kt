@@ -1,5 +1,6 @@
 package com.viblyhz.data.localmedia
 
+import kotlinx.serialization.SerialName
 import android.content.Context
 import android.media.MediaMetadataRetriever
 import android.net.Uri

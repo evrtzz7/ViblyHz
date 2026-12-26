@@ -4,6 +4,7 @@
 
 package com.viblyhz.data.lyrics.paxsenix
 
+import kotlinx.serialization.SerialName
 import android.util.Log
 import com.google.gson.Gson
 import com.viblyhz.BuildConfig
