@@ -71,7 +71,7 @@ internal fun ImportStep(
 
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val columns = if (maxWidth >= WideGridWidth) WIDE_COLUMNS else NARROW_COLUMNS
-        val rows = ImportSource.entries.chunked(columns)
+        val rows = ImportSource.entries.filter { it != ImportSource.SPOTIFY }.chunked(columns)
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
             contentPadding = contentPadding,
