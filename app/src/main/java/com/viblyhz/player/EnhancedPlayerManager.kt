@@ -150,7 +150,7 @@ class EnhancedPlayerManager private constructor() {
         private const val TAG = PlayerConfig.TAG
         private const val SABR_QUALITY_KEY_PREFIX = "sabr:"
         private const val LIVE_QUALITY_KEY_PREFIX = "live:"
-        private const val AUTO_NEXT_TAG = "FlowVideoAutoNext"
+        private const val AUTO_NEXT_TAG = "ViblyHzVideoAutoNext"
 
         // Deliberately the error handler's tag: these lines are what a user's diagnostics dump is read for.
         private const val DENIAL_TAG = "PlayerErrorHandler"
@@ -1236,7 +1236,7 @@ class EnhancedPlayerManager private constructor() {
                     pendingSurfaceFirstFrameStartedAtMs.takeIf { it > 0L }?.let { startedAtMs ->
                         pendingSurfaceFirstFrameStartedAtMs = 0L
                         Log.w(
-                            "FlowVideoLifecycle",
+                            "ViblyHzVideoLifecycle",
                             "firstFrameAfterSurfaceAttach latencyMs=${SystemClock.elapsedRealtime() - startedAtMs} " +
                                 "video=$currentVideoId pos=${player?.currentPosition} pwr=${player?.playWhenReady}",
                         )
@@ -3546,7 +3546,7 @@ class EnhancedPlayerManager private constructor() {
             if (!wasSurfaceValid) {
                 pendingSurfaceFirstFrameStartedAtMs = SystemClock.elapsedRealtime()
                 Log.w(
-                    "FlowVideoLifecycle",
+                    "ViblyHzVideoLifecycle",
                     "surfaceAttached video=$currentVideoId pos=${player?.currentPosition} " +
                         "pwr=${player?.playWhenReady} force=$forceAttach",
                 )
@@ -3610,7 +3610,7 @@ class EnhancedPlayerManager private constructor() {
                 if (surfaceManager?.isSurfaceValid() != true) return@launch
                 if (p.playbackState != Player.STATE_READY || !p.playWhenReady) return@launch
                 Log.w(
-                    "FlowVideoLifecycle",
+                    "ViblyHzVideoLifecycle",
                     "surfaceFirstFrameTimeout video=$currentVideoId pos=${p.currentPosition} — forcing a flush",
                 )
                 resyncAfterSurfaceReattach(p)
@@ -3630,7 +3630,7 @@ class EnhancedPlayerManager private constructor() {
         val position = p.currentPosition
         val target = VideoSurfacePolicy.resyncSeekTargetMs(position)
         Log.w(
-            "FlowVideoLifecycle",
+            "ViblyHzVideoLifecycle",
             "surfaceReattachResync video=$currentVideoId pos=$position target=$target",
         )
         p.setSeekParameters(SeekParameters.EXACT)
@@ -3647,7 +3647,7 @@ class EnhancedPlayerManager private constructor() {
             surfaceFirstFrameWatchdog = null
             pendingSurfaceFirstFrameStartedAtMs = 0L
             Log.w(
-                "FlowVideoLifecycle",
+                "ViblyHzVideoLifecycle",
                 "surfaceDetached video=$currentVideoId pos=${player?.currentPosition} pwr=${player?.playWhenReady}",
             )
         }

@@ -4956,7 +4956,7 @@
     <string name="linked_where_webdav_body">Nextcloud أو خادم WebDAV آخر. يحتاج إلى عنوان المجلد واسم المستخدم وكلمة المرور</string>
     <string name="linked_webdav_body">استخدم مجلدًا فارغًا مخصصًا لـ ViblyHz فقط. تُحفَظ بيانات تسجيل الدخول في وحدة التخزين الآمنة على هذا الجهاز فقط، وتُنقَل إلى الأجهزة التي تربطها.</string>
     <string name="linked_webdav_url">عنوان المجلد</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">اسم المستخدم</string>
     <string name="linked_webdav_password">كلمة المرور</string>
     <string name="linked_webdav_password_hint">كلمة مرور خاصة بالتطبيق، إذا كان خادمك يوفّرها</string>

@@ -84,7 +84,7 @@ class DiscordPresenceMapperTest {
 
         assertThat(result?.startTimestampSeconds).isNull()
         assertThat(result?.endTimestampSeconds).isNull()
-        assertThat(result?.largeImage).isEqualTo("flow_logo")
+        assertThat(result?.largeImage).isEqualTo("viblyhz_logo")
     }
 
     @Test

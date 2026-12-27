@@ -24,7 +24,7 @@ class LrcRedLyricsProvider(
 ) : LyricsProvider {
     override val name = NAME
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Hit")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Hit")
     internal data class Hit(
         @SerialName("track_name") val trackName: String? = null,
         @SerialName("artist_name") val artistName: String? = null,
@@ -33,7 +33,7 @@ class LrcRedLyricsProvider(
         val lyricsUrl: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.SearchResponse")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.SearchResponse")
     private data class SearchResponse(
         val results: List<Hit> = emptyList(),
     )

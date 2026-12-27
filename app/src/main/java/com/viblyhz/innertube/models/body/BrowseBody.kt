@@ -4,7 +4,7 @@ import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.Context
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.body.BrowseBody")
+@Serializable @SerialName("com.viblyhz.innertube.models.body.BrowseBody")
 data class BrowseBody(
     val context: Context,
     val browseId: String?,
@@ -14,7 +14,7 @@ data class BrowseBody(
     val canonicalBaseUrl: String? = null,
     val formData: FormData? = null,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.body.FormData")
+    @Serializable @SerialName("com.viblyhz.innertube.models.body.FormData")
     data class FormData(
         val selectedValues: List<String>,
     )

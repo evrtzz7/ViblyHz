@@ -16,7 +16,7 @@ import java.io.File
  * the three Appearance switches of #2037 were added to the store and to neither hand-written list.
  */
 class SettingsBackupCoverageTest {
-    private val sourceRoot = File("src/main/java/io/github/aedev/flow")
+    private val sourceRoot = File("src/main/java/com/viblyhz")
 
     private fun declaredKeyNames(vararg paths: String): Set<String> =
         paths

@@ -21,7 +21,7 @@ import kotlinx.serialization.Serializable
 internal class MusicStatsStorage(
     appContext: Context,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.SerializableMonth")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.music.SerializableMonth")
     data class SerializableMonth(
         val plays: Int = 0,
         val sessions: Int = 0,
@@ -43,7 +43,7 @@ internal class MusicStatsStorage(
         val artistArt: Map<String, String> = emptyMap(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.SerializableStats")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.music.SerializableStats")
     data class SerializableStats(
         val schemaVersion: Int = MusicStatsParams.SCHEMA_VERSION,
         val months: Map<String, SerializableMonth> = emptyMap(),

@@ -194,7 +194,7 @@ private val TranslationJson =
         explicitNulls = false
     }
 
-@Serializable @SerialName("io.github.aedev.flow.data.translation.LibreTranslateRequest")
+@Serializable @SerialName("com.viblyhz.data.translation.LibreTranslateRequest")
 private data class LibreTranslateRequest(
     val q: String,
     val source: String = "auto",
@@ -203,12 +203,12 @@ private data class LibreTranslateRequest(
     @SerialName("api_key") val apiKey: String? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.translation.LibreTranslateResponse")
+@Serializable @SerialName("com.viblyhz.data.translation.LibreTranslateResponse")
 private data class LibreTranslateResponse(
     val translatedText: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.translation.LingvaResponse")
+@Serializable @SerialName("com.viblyhz.data.translation.LingvaResponse")
 private data class LingvaResponse(
     val translation: String,
 )

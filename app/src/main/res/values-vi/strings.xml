@@ -3269,7 +3269,7 @@
     <string name="linked_where_webdav_body">Nextcloud hoặc máy chủ WebDAV khác. Cần địa chỉ thư mục, tên người dùng và mật khẩu</string>
     <string name="linked_webdav_body">Dùng một thư mục trống chỉ dành cho ViblyHz. Thông tin đăng nhập chỉ được lưu trong kho bảo mật của thiết bị này và được chuyển cho các thiết bị bạn liên kết.</string>
     <string name="linked_webdav_url">Địa chỉ thư mục</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Tên người dùng</string>
     <string name="linked_webdav_password">Mật khẩu</string>
     <string name="linked_webdav_password_hint">Mật khẩu ứng dụng nếu máy chủ của bạn có hỗ trợ</string>

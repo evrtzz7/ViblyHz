@@ -38,13 +38,13 @@ internal object BrainDiagnostic {
 
     // ── Machine-readable report (for visualization) ──
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.eval.BrainDiagnostic.TopicDto")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.eval.BrainDiagnostic.TopicDto")
     data class TopicDto(
         val name: String,
         val score: Double,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.eval.BrainDiagnostic.ClusterDto")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.eval.BrainDiagnostic.ClusterDto")
     data class ClusterDto(
         val representative: String,
         val mass: Double,
@@ -54,13 +54,13 @@ internal object BrainDiagnostic {
         val topics: List<TopicDto>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.eval.BrainDiagnostic.SessionDto")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.eval.BrainDiagnostic.SessionDto")
     data class SessionDto(
         val queries: List<String>,
         val servedClusters: List<String>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.eval.BrainDiagnostic.GateStatsDto")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.eval.BrainDiagnostic.GateStatsDto")
     data class GateStatsDto(
         val feedHistoryEntries: Int,
         val impressedWithin6h: Int,
@@ -68,7 +68,7 @@ internal object BrainDiagnostic {
         val showCountHistogram: Map<Int, Int>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.eval.BrainDiagnostic.ReportDto")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.eval.BrainDiagnostic.ReportDto")
     data class ReportDto(
         val totalInteractions: Int,
         val persona: String,

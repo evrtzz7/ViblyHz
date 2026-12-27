@@ -10,7 +10,7 @@ import java.util.zip.ZipInputStream
 import java.util.zip.ZipOutputStream
 
 /** Which profiles a master backup holds, and which it couldn't, so a restore can say so. */
-@Serializable @SerialName("io.github.aedev.flow.data.profile.MasterManifest")
+@Serializable @SerialName("com.viblyhz.data.profile.MasterManifest")
 data class MasterManifest(
     val format: String = FORMAT,
     val version: Int = VERSION,

@@ -10,7 +10,7 @@ import java.util.TreeMap
 import java.util.TreeSet
 
 /** One device's learned vectors as it last sent them, weighted by its experience (idf documents). */
-@Serializable @SerialName("io.github.aedev.flow.sync.merge.DeviceVectors")
+@Serializable @SerialName("com.viblyhz.sync.merge.DeviceVectors")
 data class DeviceVectors(
     val hlc: String = "",
     val weight: Long = 0,

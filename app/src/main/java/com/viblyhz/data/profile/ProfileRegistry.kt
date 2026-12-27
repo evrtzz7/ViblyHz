@@ -24,7 +24,7 @@ import java.io.OutputStream
 import java.util.UUID
 
 /** One profile as the registry keeps it. A blank [name] is shown as the localized default name. */
-@Serializable @SerialName("io.github.aedev.flow.data.profile.Profile")
+@Serializable @SerialName("com.viblyhz.data.profile.Profile")
 data class Profile(
     val id: String,
     val name: String = "",
@@ -42,7 +42,7 @@ fun Profile.displayName(context: Context): String = name.ifBlank { context.getSt
  * Flat rather than sealed, so an older build that meets an avatar kind it doesn't know shows the initial instead
  * of treating the whole registry as corrupt.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.profile.ProfileAvatar")
+@Serializable @SerialName("com.viblyhz.data.profile.ProfileAvatar")
 data class ProfileAvatar(
     val kind: String = INITIAL,
     val emoji: String = "",
@@ -55,7 +55,7 @@ data class ProfileAvatar(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.profile.ProfileRegistryState")
+@Serializable @SerialName("com.viblyhz.data.profile.ProfileRegistryState")
 data class ProfileRegistryState(
     val profiles: List<Profile> = emptyList(),
     val defaultId: String? = null,

@@ -2585,7 +2585,7 @@
     <string name="linked_where_webdav_body">Nextcloud ਜਾਂ ਕੋਈ ਹੋਰ WebDAV ਸਰਵਰ। ਫੋਲਡਰ ਦਾ ਪਤਾ, ਉਪਭੋਗਤਾ ਨਾਮ ਅਤੇ ਪਾਸਵਰਡ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="linked_webdav_body">ਸਿਰਫ਼ ViblyHz ਲਈ ਇੱਕ ਖਾਲੀ ਫੋਲਡਰ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਲੌਗਇਨ ਨੂੰ ਸਿਰਫ਼ ਇਸ ਡੀਵਾਈਸ ਦੇ ਸੁਰੱਖਿਅਤ ਸਟੋਰੇਜ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਉਹਨਾਂ ਡੀਵਾਈਸਾਂ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਲਿੰਕ ਕਰਦੇ ਹੋ।</string>
     <string name="linked_webdav_url">ਫੋਲਡਰ ਪਤਾ</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">ਉਪਭੋਗਤਾ ਨਾਮ</string>
     <string name="linked_webdav_password">ਪਾਸਵਰਡ</string>
     <string name="linked_webdav_password_hint">ਇੱਕ ਐਪ ਪਾਸਵਰਡ ਜੇਕਰ ਤੁਹਾਡਾ ਸਰਵਰ ਇੱਕ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ</string>

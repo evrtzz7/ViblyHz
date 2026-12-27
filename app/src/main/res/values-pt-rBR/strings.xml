@@ -462,7 +462,7 @@
     <string name="appearance_role_secondary">Secundário</string>
     <string name="appearance_role_background">Plano de fundo</string>
     <string name="appearance_role_outline">Contorno</string>
-    <string name="icon_name_viblyhz_red">ViblyHz Roxo</string>
+    <string name="icon_name_viblyhz_red">ViblyHz Vermelho</string>
     <string name="icon_name_amoled">Preto AMOLED</string>
     <string name="settings_item_player_appearance_subtitle">Personalizar o estilo da barra de progresso</string>
     <string name="player_fullscreen_seekbar_width_full">Largura total</string>
@@ -3873,7 +3873,7 @@
     <string name="player_appearance_follow_light_theme_title">Luz no tema claro</string>
     <string name="player_appearance_sleep_timer_button_title">Botão do temporizador de sono</string>
     <string name="search_watch_empty_unwatched">Não há vídeos não assistidos aqui</string>
-    <string name="icon_name_expressive_segmented">VH segmentado</string>
+    <string name="icon_name_expressive_segmented">F segmentado</string>
     <string name="queue_swipe_left">Deslize para a esquerda na fila</string>
     <string name="queue_swipe_right">Deslize para a direita na fila</string>
     <string name="player_appearance_scrub_preview_frame">Quadro único</string>
@@ -4876,7 +4876,7 @@
     <string name="linked_where_webdav_body">Nextcloud ou qualquer servidor WebDAV. Precisa do endereço da pasta, nome de usuário e senha</string>
     <string name="linked_webdav_body">Use uma pasta vazia só para o ViblyHz. O login é mantido apenas no armazenamento seguro deste dispositivo e é entregue aos dispositivos que você vincular.</string>
     <string name="linked_webdav_url">Endereço da pasta</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Usuário</string>
     <string name="linked_webdav_password">Senha</string>
     <string name="linked_webdav_password_hint">Um aplicativo de senhas caso seu servidor ofereça um</string>

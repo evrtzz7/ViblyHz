@@ -21,7 +21,7 @@ import java.util.UUID
 import javax.inject.Inject
 import javax.inject.Singleton
 
-@Serializable @SerialName("io.github.aedev.flow.data.stats.StoredLinkedTime")
+@Serializable @SerialName("com.viblyhz.data.stats.StoredLinkedTime")
 internal data class StoredLinkedTime(
     val ledger: String? = null,
     val days: Map<String, DeviceDayTime> = emptyMap(),

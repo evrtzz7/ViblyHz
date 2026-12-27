@@ -3120,7 +3120,7 @@
     <string name="linked_where_webdav_body">Nextcloud və ya başqa WebDAV serveri. Qovluğun ünvanı, istifadəçi adı və şifrəsi tələb olunur</string>
     <string name="linked_webdav_body">Yalnız ViblyHz üçün boş qovluq istifadə edin. Giriş məlumatları yalnız bu cihazın təhlükəsiz yaddaşında saxlanılır və əlaqələndirdiyiniz cihazlara ötürülür.</string>
     <string name="linked_webdav_url">Qovluq ünvanı</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">İstifadəçi adı</string>
     <string name="linked_webdav_password">Şifrə</string>
     <string name="linked_webdav_password_hint">Serveriniz təqdim edirsə, tətbiq şifrəsi</string>

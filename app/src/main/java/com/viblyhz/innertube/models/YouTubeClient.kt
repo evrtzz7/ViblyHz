@@ -25,7 +25,7 @@ enum class AttestationPlatform {
     IOSGUARD,
 }
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.YouTubeClient")
+@Serializable @SerialName("com.viblyhz.innertube.models.YouTubeClient")
 data class YouTubeClient(
     val clientName: String,
     val clientVersion: String,

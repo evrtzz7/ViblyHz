@@ -5,25 +5,25 @@ import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonNames
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.SectionListRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.SectionListRenderer")
 data class SectionListRenderer(
     val header: Header?,
     val contents: List<Content>?,
     val continuations: List<Continuation>?,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Header")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Header")
     data class Header(
         val chipCloudRenderer: ChipCloudRenderer?,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.ChipCloudRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.ChipCloudRenderer")
         data class ChipCloudRenderer(
             val chips: List<Chip>,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.Chip")
+            @Serializable @SerialName("com.viblyhz.innertube.models.Chip")
             data class Chip(
                 val chipCloudChipRenderer: ChipCloudChipRenderer,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.ChipCloudChipRenderer")
+                @Serializable @SerialName("com.viblyhz.innertube.models.ChipCloudChipRenderer")
                 data class ChipCloudChipRenderer(
                     val isSelected: Boolean = false,
                     val navigationEndpoint: NavigationEndpoint,
@@ -37,7 +37,7 @@ data class SectionListRenderer(
     }
 
     @OptIn(ExperimentalSerializationApi::class)
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Content")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Content")
     data class Content(
         @JsonNames("musicImmersiveCarouselShelfRenderer")
         val musicCarouselShelfRenderer: MusicCarouselShelfRenderer?,
@@ -51,7 +51,7 @@ data class SectionListRenderer(
         val itemSectionRenderer: ItemSectionRenderer? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.ItemSectionRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.ItemSectionRenderer")
     data class ItemSectionRenderer(
         val contents: List<MusicShelfRenderer.Content>?,
     )

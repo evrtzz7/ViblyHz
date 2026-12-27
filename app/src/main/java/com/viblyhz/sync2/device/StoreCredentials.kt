@@ -20,7 +20,7 @@ private val KEY_PENDING = stringPreferencesKey("webdav_login_pending")
  * A WebDAV login. [conditional]: the setup probe found the server honours `If-None-Match`.
  * [refused]: the server refused it, so nothing is sent with it until the user enters it again.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync2.device.WebDavLogin")
+@Serializable @SerialName("com.viblyhz.sync2.device.WebDavLogin")
 data class WebDavLogin(
     val user: String,
     val password: String,

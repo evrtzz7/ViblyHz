@@ -3,11 +3,11 @@ package com.viblyhz.data.video.downloader.tags
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.data.video.downloader.tags.DownloadKind")
+@Serializable @SerialName("com.viblyhz.data.video.downloader.tags.DownloadKind")
 enum class DownloadKind { VIDEO, MUSIC, SHORT }
 
 /** Everything ViblyHz embeds into a downloaded file so it can be identified and re-imported later. */
-@Serializable @SerialName("io.github.aedev.flow.data.video.downloader.tags.DownloadTags")
+@Serializable @SerialName("com.viblyhz.data.video.downloader.tags.DownloadTags")
 data class DownloadTags(
     val schema: Int = SCHEMA_VERSION,
     val kind: DownloadKind,

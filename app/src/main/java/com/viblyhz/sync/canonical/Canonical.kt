@@ -25,7 +25,7 @@ import kotlinx.serialization.json.JsonElement
  * from both DB schemas. Keep field names in sync with the desktop `canonical.rs`.
  */
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalWatchHistory")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalWatchHistory")
 data class CanonicalWatchHistory(
     val videoId: String,
     val title: String = "",
@@ -41,7 +41,7 @@ data class CanonicalWatchHistory(
     val deleted: Boolean = false,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalPlaylistItem")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalPlaylistItem")
 data class CanonicalPlaylistItem(
     val videoId: String,
     /** Ascending display rank (0-based).*/
@@ -57,7 +57,7 @@ data class CanonicalPlaylistItem(
     val hlc: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalPlaylist")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalPlaylist")
 data class CanonicalPlaylist(
     val syncId: String,
     val origin: String = ORIGIN_LOCAL,
@@ -82,14 +82,14 @@ data class CanonicalPlaylist(
 }
 
 /** Minimal display metadata for a like (desktop §6.3 `meta`). `artist` ⇄ Android `channelName`. */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalLikeMeta")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalLikeMeta")
 data class CanonicalLikeMeta(
     val title: String = "",
     val artist: String = "",
     val thumbnailUrl: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalLike")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalLike")
 data class CanonicalLike(
     val kind: String, // "video" | "music"
     val id: String,
@@ -111,14 +111,14 @@ data class CanonicalLike(
 }
 
 /** A single synced setting. [value] is a typed JSON primitive; the mapper coerces per key. */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalSetting")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalSetting")
 data class CanonicalSetting(
     val key: String,
     val value: JsonElement,
     val hlc: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalNote")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalNote")
 data class CanonicalNote(
     val id: String,
     val targetId: String = "",
@@ -137,7 +137,7 @@ data class CanonicalNote(
 )
 
 /** One day of one device's recap time; FLOW-SYNC/2 only (spec/protocol.md, `watch_time`). */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalWatchTime")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalWatchTime")
 data class CanonicalWatchTime(
     val id: String,
     val ledger: String,
@@ -148,7 +148,7 @@ data class CanonicalWatchTime(
     val hlc: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalSubscriptionGroup")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalSubscriptionGroup")
 data class CanonicalSubscriptionGroup(
     val name: String,
     val channelIds: List<String> = emptyList(),
@@ -161,7 +161,7 @@ data class CanonicalSubscriptionGroup(
     val members: List<CanonicalGroupMember> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalGroupMember")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalGroupMember")
 data class CanonicalGroupMember(
     val channelId: String,
     val hlc: String = "",
@@ -176,7 +176,7 @@ data class CanonicalGroupMember(
  * Per-device concerns (notification opt-in, feed-fetch bookkeeping) are deliberately not on the
  * wire: whether a channel should buzz *this* phone is not a property of the subscription.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalSubscribedChannel")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalSubscribedChannel")
 data class CanonicalSubscribedChannel(
     val channelId: String,
     val name: String = "",
@@ -232,7 +232,7 @@ object GCounterSerializer : KSerializer<GCounter> {
  * The tombstones are the point: a plain `Set<String>` can express "blocked" but has no way to say
  * "explicitly unblocked", so an unblock on one device could never propagate to the other.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.OrSet")
+@Serializable @SerialName("com.viblyhz.sync.canonical.OrSet")
 data class OrSet(
     val adds: Map<String, String> = emptyMap(),
     val removes: Map<String, String> = emptyMap(),
@@ -274,7 +274,7 @@ data class OrSet(
 }
 
 /** Last-write-wins register; the higher HLC wins, the device id inside it breaking ties. */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.Lww")
+@Serializable @SerialName("com.viblyhz.sync.canonical.Lww")
 data class Lww<T>(
     val value: T,
     val hlc: String = "",
@@ -289,7 +289,7 @@ data class Lww<T>(
  * map (`duration`/`pacing`/`complexity`/`isLive`, camelCase); Android used to inline them as
  * siblings of [topics], so serde dropped every one of them on ingest.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalVector")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalVector")
 data class CanonicalVector(
     val topics: Map<String, Double> = emptyMap(),
     val dims: Map<String, Double> = emptyMap(),
@@ -324,13 +324,13 @@ data class CanonicalVector(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalRejectionSignal")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalRejectionSignal")
 data class CanonicalRejectionSignal(
     val count: Int = 0,
     val lastRejectedAt: Long = 0,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalFeedEntry")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalFeedEntry")
 data class CanonicalFeedEntry(
     val lastShown: Long = 0,
     val showCount: Int = 0,
@@ -341,7 +341,7 @@ data class CanonicalFeedEntry(
  * map empty — but the field must exist, or a round-trip through a phone would silently erase the
  * desktop's strikes.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalChannelStrike")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalChannelStrike")
 data class CanonicalChannelStrike(
     val count: Int = 0,
     val firstAt: Long = 0,
@@ -352,7 +352,7 @@ data class CanonicalChannelStrike(
  * [negativeSignals] is carried for wire parity with the desktop only: Android's on-disk brain does
  * not persist it (addendum §10), so Android always emits 0 and never reads it back.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalTopicEvidence")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalTopicEvidence")
 data class CanonicalTopicEvidence(
     val positiveSignals: Int = 0,
     val negativeSignals: Int = 0,
@@ -369,7 +369,7 @@ data class CanonicalTopicEvidence(
  * The blendable, experience-weighted learned vectors. [shortsVector] is null for a device that has
  * none (the desktop), which the blend must skip rather than average in as zeros.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalBrainVectors")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalBrainVectors")
 data class CanonicalBrainVectors(
     val globalVector: CanonicalVector = CanonicalVector(),
     val timeVectors: Map<String, CanonicalVector> = emptyMap(),
@@ -379,27 +379,27 @@ data class CanonicalBrainVectors(
     val channelTopicProfiles: Map<String, Map<String, Double>> = emptyMap(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.BrainCounters")
+@Serializable @SerialName("com.viblyhz.sync.canonical.BrainCounters")
 data class BrainCounters(
     val idfTotalDocuments: GCounter = GCounter(),
     val totalInteractions: GCounter = GCounter(),
 )
 
 /** Max-register merge per key. Android has no `watchSignalProgress`; it round-trips untouched. */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.BrainPerVideo")
+@Serializable @SerialName("com.viblyhz.sync.canonical.BrainPerVideo")
 data class BrainPerVideo(
     val watchHistoryMap: Map<String, Float> = emptyMap(),
     val watchSignalProgress: Map<String, Float> = emptyMap(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.BrainSets")
+@Serializable @SerialName("com.viblyhz.sync.canonical.BrainSets")
 data class BrainSets(
     val blockedTopics: OrSet = OrSet(),
     val blockedChannels: OrSet = OrSet(),
     val preferredTopics: OrSet = OrSet(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.BrainLwwMaps")
+@Serializable @SerialName("com.viblyhz.sync.canonical.BrainLwwMaps")
 data class BrainLwwMaps(
     val suppressedVideoIds: Map<String, Lww<Long>> = emptyMap(),
     val suppressedChannels: Map<String, Lww<Long>> = emptyMap(),
@@ -409,7 +409,7 @@ data class BrainLwwMaps(
     val channelStrikes: Map<String, Lww<CanonicalChannelStrike>> = emptyMap(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.BrainFlags")
+@Serializable @SerialName("com.viblyhz.sync.canonical.BrainFlags")
 data class BrainFlags(
     val hasCompletedOnboarding: Boolean = false,
 )
@@ -424,7 +424,7 @@ data class BrainFlags(
  * desktop counterpart, which the desktop discarded silently. Cross-device shorts dedup needs a
  * spec change (a `perVideo` entry) before it can go back on the wire.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalBrain")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalBrain")
 data class CanonicalBrain(
     val schema: Int = 13,
     val deviceId: String = "",

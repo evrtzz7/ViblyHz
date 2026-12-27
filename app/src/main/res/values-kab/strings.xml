@@ -2583,7 +2583,7 @@
     <string name="linked_where_webdav_body">Nextcloud neɣ yiwen n uselkim WebDAV nniḍen. Yeswa adlis n uselkim, isem n umseqdac d usefru</string>
     <string name="linked_webdav_body">Sseqdec amaru yeffus kan i ViblyHz. Taɣawsa-nni tettwaḥrez kan deg usemmam yettunefken n uselkim-a, yerna tettwassen i uselkim i d-tessekcem.</string>
     <string name="linked_webdav_url">Tansa n teɣlamt</string>
-    <string name="linked_webdav_url_hint">cctess/cloud.example.org/remote.php/dav/files/you/flow-sinc/</string>
+    <string name="linked_webdav_url_hint">cctess/cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Isem n usseqdac</string>
     <string name="linked_webdav_password">Awal uffir</string>
     <string name="linked_webdav_password_hint">Awal n uffir n usnas ma yella uqeddac-ik yefka-d yiwen.</string>

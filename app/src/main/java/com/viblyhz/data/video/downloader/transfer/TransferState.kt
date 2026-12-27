@@ -13,11 +13,11 @@ import java.io.FileOutputStream
  * A block map only fits the stream it was written for, so it is keyed by itag, audio track and exact
  * size: a re-extracted URL for the same itag serves the same bytes, anything else starts from zero.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.video.downloader.transfer.TransferState")
+@Serializable @SerialName("com.viblyhz.data.video.downloader.transfer.TransferState")
 data class TransferState(
     val streams: List<StreamState>,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.data.video.downloader.transfer.StreamState")
+    @Serializable @SerialName("com.viblyhz.data.video.downloader.transfer.StreamState")
     data class StreamState(
         val role: StreamRole,
         val itag: Int,

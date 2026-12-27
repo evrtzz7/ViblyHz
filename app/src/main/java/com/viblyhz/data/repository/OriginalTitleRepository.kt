@@ -131,7 +131,7 @@ class OriginalTitleRepository
 
             private val json = Json { ignoreUnknownKeys = true }
 
-            @Serializable @SerialName("io.github.aedev.flow.data.repository.OEmbed")
+            @Serializable @SerialName("com.viblyhz.data.repository.OEmbed")
             private data class OEmbed(
                 val title: String? = null,
             )

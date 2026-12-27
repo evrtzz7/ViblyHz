@@ -7,10 +7,10 @@ import com.viblyhz.innertube.models.BrowseEndpoint.BrowseEndpointContextSupporte
 import com.viblyhz.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_PLAYLIST
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Endpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.Endpoint")
 sealed class Endpoint
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.WatchEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.WatchEndpoint")
 data class WatchEndpoint(
     val videoId: String? = null,
     val playlistId: String? = null,
@@ -19,11 +19,11 @@ data class WatchEndpoint(
     val index: Int? = null,
     val watchEndpointMusicSupportedConfigs: WatchEndpointMusicSupportedConfigs? = null,
 ) : Endpoint() {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.WatchEndpointMusicSupportedConfigs")
+    @Serializable @SerialName("com.viblyhz.innertube.models.WatchEndpointMusicSupportedConfigs")
     data class WatchEndpointMusicSupportedConfigs(
         val watchEndpointMusicConfig: WatchEndpointMusicConfig,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.WatchEndpointMusicConfig")
+        @Serializable @SerialName("com.viblyhz.innertube.models.WatchEndpointMusicConfig")
         data class WatchEndpointMusicConfig(
             val musicVideoType: String,
         ) {
@@ -36,7 +36,7 @@ data class WatchEndpoint(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.BrowseEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.BrowseEndpoint")
 data class BrowseEndpoint(
     val browseId: String,
     val params: String? = null,
@@ -51,11 +51,11 @@ data class BrowseEndpoint(
     val isPlaylistEndpoint: Boolean
         get() = browseEndpointContextSupportedConfigs?.browseEndpointContextMusicConfig?.pageType == MUSIC_PAGE_TYPE_PLAYLIST
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.BrowseEndpointContextSupportedConfigs")
+    @Serializable @SerialName("com.viblyhz.innertube.models.BrowseEndpointContextSupportedConfigs")
     data class BrowseEndpointContextSupportedConfigs(
         val browseEndpointContextMusicConfig: BrowseEndpointContextMusicConfig,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.BrowseEndpointContextMusicConfig")
+        @Serializable @SerialName("com.viblyhz.innertube.models.BrowseEndpointContextMusicConfig")
         data class BrowseEndpointContextMusicConfig(
             val pageType: String,
         ) {
@@ -75,47 +75,47 @@ data class BrowseEndpoint(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.SearchEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.SearchEndpoint")
 data class SearchEndpoint(
     val params: String?,
     val query: String,
 ) : Endpoint()
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.FeedbackEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.FeedbackEndpoint")
 data class FeedbackEndpoint(
     val feedbackToken: String,
 ) : Endpoint()
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.QueueAddEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.QueueAddEndpoint")
 data class QueueAddEndpoint(
     val queueInsertPosition: String,
     val queueTarget: QueueTarget,
 ) : Endpoint() {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.QueueTarget")
+    @Serializable @SerialName("com.viblyhz.innertube.models.QueueTarget")
     data class QueueTarget(
         val videoId: String? = null,
         val playlistId: String? = null,
     )
 }
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.ShareEntityEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.ShareEntityEndpoint")
 data class ShareEntityEndpoint(
     val serializedShareEntity: String,
 ) : Endpoint()
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.DefaultServiceEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.DefaultServiceEndpoint")
 data class DefaultServiceEndpoint(
     var subscribeEndpoint: SubscribeEndpoint?,
     var feedbackEndpoint: FeedbackEndpoint?,
 ) : Endpoint() {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.SubscribeEndpoint")
+    @Serializable @SerialName("com.viblyhz.innertube.models.SubscribeEndpoint")
     data class SubscribeEndpoint(
         val channelIds: List<String>,
         val params: String? = null,
     ) : Endpoint()
 }
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.ToggledServiceEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.ToggledServiceEndpoint")
 data class ToggledServiceEndpoint(
     var feedbackEndpoint: FeedbackEndpoint?,
 ) : Endpoint()

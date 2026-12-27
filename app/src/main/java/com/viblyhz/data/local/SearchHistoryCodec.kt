@@ -31,7 +31,7 @@ internal object SearchHistoryCodec {
     fun encode(items: List<SearchHistoryItem>): String = json.encodeToString(listSerializer, items.map(::StoredSearch))
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.StoredSearch")
+@Serializable @SerialName("com.viblyhz.data.local.StoredSearch")
 private data class StoredSearch(
     val id: String? = null,
     val query: String? = null,
@@ -60,7 +60,7 @@ private data class StoredSearch(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.StoredSearchFilter")
+@Serializable @SerialName("com.viblyhz.data.local.StoredSearchFilter")
 private data class StoredSearchFilter(
     val contentType: String? = null,
     val duration: String? = null,

@@ -33,7 +33,7 @@ class BlockedChannelNameStore
             const val TAG = "BlockedChannelNames"
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.data.recommendation.Index")
+        @Serializable @SerialName("com.viblyhz.data.recommendation.Index")
         data class Index(
             val names: Map<String, String> = emptyMap(),
         )

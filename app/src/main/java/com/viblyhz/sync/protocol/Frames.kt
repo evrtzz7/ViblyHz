@@ -44,7 +44,7 @@ object SyncCollection {
     const val PLAYLISTS = "playlists"
     const val LIKES = "likes"
     const val SETTINGS = "settings"
-    const val VIBLYHZ_NEURO_BRAIN = "flow_neuro_brain"
+    const val VIBLYHZ_NEURO_BRAIN = "viblyhz_neuro_brain"
     const val MUSIC_BRAIN = "music_brain"
 
     /** The user's own notes on channels and videos. */
@@ -81,7 +81,7 @@ object SyncCollection {
 
 // --- Control-frame payloads (JSON; gzip+sealed by SyncCodec) ---
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Hello")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Hello")
 data class Hello(
     val deviceId: String,
     val deviceName: String,
@@ -90,7 +90,7 @@ data class Hello(
     val protocol: Int = 1,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.HelloAck")
+@Serializable @SerialName("com.viblyhz.sync.protocol.HelloAck")
 data class HelloAck(
     val deviceId: String,
     val deviceName: String,
@@ -99,7 +99,7 @@ data class HelloAck(
     val sasConfirmRequired: Boolean = true,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Capability")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Capability")
 data class Capability(
     val schema: Int,
     val produce: Boolean,
@@ -110,37 +110,37 @@ data class Capability(
     val keyLanguage: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Capabilities")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Capabilities")
 data class Capabilities(
     val collections: Map<String, Capability>,
 )
 
 /** Which collections this side will SEND and which it will ACCEPT */
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Selection")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Selection")
 data class Selection(
     val send: List<String> = emptyList(),
     val accept: List<String> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Consent")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Consent")
 data class Consent(
     val accepted: Boolean,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ManifestEntry")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ManifestEntry")
 data class ManifestEntry(
     val records: Int,
     val bytes: Long,
     val hash: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Manifest")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Manifest")
 data class Manifest(
     val collections: Map<String, ManifestEntry>,
 )
 
 /** Header line that precedes the NDJSON body inside a CHUNK plaintext */
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ChunkHeader")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ChunkHeader")
 data class ChunkHeader(
     val collection: String,
     val seq: Int,
@@ -187,20 +187,20 @@ object ChunkFraming {
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ChunkAck")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ChunkAck")
 data class ChunkAck(
     val collection: String,
     val seq: Int,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Complete")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Complete")
 data class Complete(
     val collection: String,
     val recordsSent: Int,
     val hash: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ApplyStats")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ApplyStats")
 data class ApplyStats(
     val added: Int = 0,
     val updated: Int = 0,
@@ -208,17 +208,17 @@ data class ApplyStats(
     val tombstoned: Int = 0,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ApplyResult")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ApplyResult")
 data class ApplyResult(
     val collections: Map<String, ApplyStats>,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.Ping")
+@Serializable @SerialName("com.viblyhz.sync.protocol.Ping")
 data class Ping(
     val pong: Boolean = false,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.protocol.ErrorFrame")
+@Serializable @SerialName("com.viblyhz.sync.protocol.ErrorFrame")
 data class ErrorFrame(
     @SerialName("code") val code: String,
     @SerialName("message") val message: String,

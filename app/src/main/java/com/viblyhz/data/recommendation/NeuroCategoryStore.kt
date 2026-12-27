@@ -41,13 +41,13 @@ internal class NeuroCategoryStore(
         private const val MAX_CHANNELS = 1000
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredChannel")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.StoredChannel")
     data class StoredChannel(
         val counts: Map<String, Int> = emptyMap(),
         val at: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.CategoryIndex")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.CategoryIndex")
     data class CategoryIndex(
         val channels: Map<String, StoredChannel> = emptyMap(),
     )

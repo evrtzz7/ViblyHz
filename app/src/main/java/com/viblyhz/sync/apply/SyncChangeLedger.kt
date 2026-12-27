@@ -12,7 +12,7 @@ const val TOMBSTONE_TTL_MS: Long = 365L * 24 * 60 * 60 * 1000
  * [record] holds the canonical JSON to send for it (verbatim when [fromPeer]), and for a live
  * playlist the template a later tombstone is built from.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.apply.LedgerEntry")
+@Serializable @SerialName("com.viblyhz.sync.apply.LedgerEntry")
 data class LedgerEntry(
     val hash: Int = 0,
     val atMs: Long = 0,
@@ -34,7 +34,7 @@ data class PeerTombstone(
  * Without it, every edit was stamped with the time of the sync (always beating the peer) and every
  * deletion was simply undone by the peer's copy.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.apply.CollectionLedger")
+@Serializable @SerialName("com.viblyhz.sync.apply.CollectionLedger")
 data class CollectionLedger(
     val initialized: Boolean = false,
     val entries: Map<String, LedgerEntry> = emptyMap(),

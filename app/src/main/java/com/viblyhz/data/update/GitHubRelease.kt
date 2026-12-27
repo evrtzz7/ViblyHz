@@ -12,7 +12,7 @@ private const val UNIVERSAL_APK = "flow.apk"
 private const val APK_SUFFIX = ".apk"
 private val NightlyApk = Regex("""flow-nightly-(\d+)\.apk""", RegexOption.IGNORE_CASE)
 
-@Serializable @SerialName("io.github.aedev.flow.data.update.GitHubRelease")
+@Serializable @SerialName("com.viblyhz.data.update.GitHubRelease")
 internal data class GitHubRelease(
     @SerialName("tag_name") val tagName: String = "",
     val body: String? = null,
@@ -21,7 +21,7 @@ internal data class GitHubRelease(
     val assets: List<GitHubAsset> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.update.GitHubAsset")
+@Serializable @SerialName("com.viblyhz.data.update.GitHubAsset")
 internal data class GitHubAsset(
     val name: String = "",
     @SerialName("browser_download_url") val downloadUrl: String = "",

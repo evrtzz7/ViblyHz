@@ -7,7 +7,7 @@ import kotlinx.serialization.Serializable
  * A wide row with a title over a second, linked title.
  * Used in [MusicCarouselShelfRenderer] for podcast episodes, whose second title links the show.
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicMultiRowListItemRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.MusicMultiRowListItemRenderer")
 data class MusicMultiRowListItemRenderer(
     val title: Runs,
     val secondTitle: Runs?,

@@ -48,26 +48,26 @@ object NewPipeSubscriptionCodec {
 
     private val reader = Json { ignoreUnknownKeys = true }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodec.Export")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodec.Export")
     private data class Export(
         @SerialName("app_version") val appVersion: String,
         @SerialName("app_version_int") val appVersionInt: Int,
         val subscriptions: List<Item>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodec.Item")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodec.Item")
     private data class Item(
         @SerialName("service_id") val serviceId: Int,
         val url: String,
         val name: String,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodec.Import")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodec.Import")
     private data class Import(
         val subscriptions: List<ImportItem>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodec.ImportItem")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodec.ImportItem")
     private data class ImportItem(
         @SerialName("service_id") val serviceId: Int = YOUTUBE_SERVICE_ID,
         val url: String = "",

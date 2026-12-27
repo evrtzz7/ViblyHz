@@ -498,12 +498,12 @@ class Paxsenix(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.paxsenix.ItunesSearch")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.paxsenix.ItunesSearch")
     private data class ItunesSearch(
         val results: List<ItunesSong> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.paxsenix.ItunesSong")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.paxsenix.ItunesSong")
     private data class ItunesSong(
         val trackId: Long = 0,
         val trackName: String? = null,

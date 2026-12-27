@@ -4,7 +4,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import java.util.Locale
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.YouTubeLocale")
+@Serializable @SerialName("com.viblyhz.innertube.models.YouTubeLocale")
 data class YouTubeLocale(
     val gl: String, // geolocation
     val hl: String, // host language

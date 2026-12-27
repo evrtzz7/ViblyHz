@@ -27,7 +27,7 @@ private const val MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000L
 /** spec/store.md asks for at most 2 MiB of payload per blob. */
 private const val BLOB_CONTENT_LIMIT = 2 * 1024 * 1024
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.engine.Part")
+@Serializable @SerialName("com.viblyhz.sync2.engine.Part")
 data class Part(
     val blob: String,
     val collection: String,
@@ -35,13 +35,13 @@ data class Part(
 )
 
 /** The last object of a log that a snapshot includes, so reading can go on from it. */
-@Serializable @SerialName("io.github.aedev.flow.sync2.engine.Tip")
+@Serializable @SerialName("com.viblyhz.sync2.engine.Tip")
 data class Tip(
     val hash: String,
     val seq: Long,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.engine.Manifest")
+@Serializable @SerialName("com.viblyhz.sync2.engine.Manifest")
 data class Manifest(
     val head: String,
     val link: String?,

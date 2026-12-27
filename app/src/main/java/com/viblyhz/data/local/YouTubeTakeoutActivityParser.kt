@@ -39,7 +39,7 @@ internal data class TakeoutActivity(
     val watches: List<TakeoutWatch>,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.MyActivityRecord")
+@Serializable @SerialName("com.viblyhz.data.local.MyActivityRecord")
 private data class MyActivityRecord(
     val header: String? = null,
     val title: String? = null,
@@ -49,7 +49,7 @@ private data class MyActivityRecord(
     val time: String? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.MyActivitySubtitle")
+@Serializable @SerialName("com.viblyhz.data.local.MyActivitySubtitle")
 private data class MyActivitySubtitle(
     val name: String? = null,
     val url: String? = null,

@@ -7,7 +7,7 @@ import kotlinx.serialization.Serializable
 enum class ViewFormat { LONG, SHORT, LIVE }
 
 /** A thumbs-down, kept with enough to name it in a recap after the video is long gone. */
-@Serializable @SerialName("io.github.aedev.flow.data.stats.DislikedVideo")
+@Serializable @SerialName("com.viblyhz.data.stats.DislikedVideo")
 data class DislikedVideo(
     val videoId: String,
     val title: String,
@@ -86,7 +86,7 @@ object VideoStatsParams {
     const val TOPICS_PER_VIEW = 3
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.stats.VideoMonthRecord")
+@Serializable @SerialName("com.viblyhz.data.stats.VideoMonthRecord")
 data class VideoMonthRecord(
     val views: Int = 0,
     val sessions: Int = 0,
@@ -114,7 +114,7 @@ data class VideoMonthRecord(
 )
 
 /** An immutable copy of the whole video ledger, for the recap surfaces and for backup. */
-@Serializable @SerialName("io.github.aedev.flow.data.stats.VideoStatsSnapshot")
+@Serializable @SerialName("com.viblyhz.data.stats.VideoStatsSnapshot")
 data class VideoStatsSnapshot(
     val months: Map<String, VideoMonthRecord> = emptyMap(),
     val seedChannels: List<String> = emptyList(),

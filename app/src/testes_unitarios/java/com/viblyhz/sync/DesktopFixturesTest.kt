@@ -108,7 +108,7 @@ class DesktopFixturesTest {
                 "subscriptions_members" to SyncCollection.SUBSCRIPTIONS,
                 "music_brain" to SyncCollection.MUSIC_BRAIN,
             )
-        val brain = "flow_neuro_brain" to SyncCollection.VIBLYHZ_NEURO_BRAIN
+        val brain = "viblyhz_neuro_brain" to SyncCollection.VIBLYHZ_NEURO_BRAIN
         for ((name, collection) in fixtures + brain) {
             val records = if (name == brain.first) lines(name, folder = "/sync") else lines(name)
             val header = """{"collection":"$collection","head":"${"ab".repeat(32)}","link":"link"}"""

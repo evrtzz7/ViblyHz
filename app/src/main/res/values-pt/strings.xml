@@ -2651,7 +2651,7 @@
     <string name="linked_where_webdav_body">Nextcloud ou outro servidor WebDAV. Necessita do endereço da pasta, nome de utilizador e palavra-passe</string>
     <string name="linked_webdav_body">Utilize uma pasta vazia apenas para ViblyHz. O login é mantido apenas no armazenamento seguro deste dispositivo e é entregue aos dispositivos vinculados.</string>
     <string name="linked_webdav_url">Endereço da pasta</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Nome de utilizador</string>
     <string name="linked_webdav_password">Palavra-passe</string>
     <string name="linked_webdav_password_hint">Uma palavra-passe de aplicação, se o seu servidor oferecer uma</string>

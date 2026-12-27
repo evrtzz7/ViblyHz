@@ -7,7 +7,7 @@ import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 
 /** A new upload held back until the device is on Wi-Fi, with what its download row shows. */
-@Serializable @SerialName("io.github.aedev.flow.data.video.PendingChannelDownload")
+@Serializable @SerialName("com.viblyhz.data.video.PendingChannelDownload")
 internal data class PendingChannelDownload(
     val videoId: String,
     val channelId: String,

@@ -6,12 +6,12 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonNames
 
 @OptIn(ExperimentalSerializationApi::class)
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Continuation")
+@Serializable @SerialName("com.viblyhz.innertube.models.Continuation")
 data class Continuation(
     @JsonNames("nextContinuationData", "nextRadioContinuationData")
     val nextContinuationData: NextContinuationData?,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.NextContinuationData")
+    @Serializable @SerialName("com.viblyhz.innertube.models.NextContinuationData")
     data class NextContinuationData(
         val continuation: String,
     )

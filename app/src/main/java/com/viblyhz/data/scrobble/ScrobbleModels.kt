@@ -11,7 +11,7 @@ enum class ScrobbleService {
 }
 
 /** One finished listen, as every service needs it. */
-@Serializable @SerialName("io.github.aedev.flow.data.scrobble.ScrobbleEntry")
+@Serializable @SerialName("com.viblyhz.data.scrobble.ScrobbleEntry")
 data class ScrobbleEntry(
     val artist: String,
     val title: String,
@@ -24,7 +24,7 @@ data class ScrobbleEntry(
 )
 
 /** A like or unlike to mirror as a love on Last.fm and Libre.fm. */
-@Serializable @SerialName("io.github.aedev.flow.data.scrobble.LoveEntry")
+@Serializable @SerialName("com.viblyhz.data.scrobble.LoveEntry")
 data class LoveEntry(
     val artist: String,
     val title: String,
@@ -33,7 +33,7 @@ data class LoveEntry(
 )
 
 /** An address of the viewer's own that gets every listen as a Web Scrobbler webhook event. */
-@Serializable @SerialName("io.github.aedev.flow.data.scrobble.ScrobbleWebhook")
+@Serializable @SerialName("com.viblyhz.data.scrobble.ScrobbleWebhook")
 data class ScrobbleWebhook(
     val id: String,
     val name: String,

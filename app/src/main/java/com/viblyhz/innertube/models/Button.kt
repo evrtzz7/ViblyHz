@@ -3,11 +3,11 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Button")
+@Serializable @SerialName("com.viblyhz.innertube.models.Button")
 data class Button(
     val buttonRenderer: ButtonRenderer,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.ButtonRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.ButtonRenderer")
     data class ButtonRenderer(
         val text: Runs,
         val navigationEndpoint: NavigationEndpoint?,

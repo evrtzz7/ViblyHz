@@ -9,7 +9,7 @@ import kotlinx.serialization.Serializable
  * than adding to it: restoring a device's own backup must not double every count. [ledger] is the
  * id linked devices know these days by, so they don't count them a second time (#2675).
  */
-@Serializable @SerialName("io.github.aedev.flow.data.stats.RecapBackup")
+@Serializable @SerialName("com.viblyhz.data.stats.RecapBackup")
 internal data class RecapBackup(
     val version: Int = VERSION,
     val video: VideoStatsSnapshot? = null,

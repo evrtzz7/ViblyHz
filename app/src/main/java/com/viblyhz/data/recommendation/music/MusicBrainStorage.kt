@@ -41,7 +41,7 @@ internal class MusicBrainStorage(
         private val exportJson = Json { encodeDefaults = true }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.SerializableAffinity")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.music.SerializableAffinity")
     data class SerializableAffinity(
         val plays: Int = 0,
         val score: Double = 0.0,
@@ -50,7 +50,7 @@ internal class MusicBrainStorage(
         val display: String = "",
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.SerializableTrackMeta")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.music.SerializableTrackMeta")
     data class SerializableTrackMeta(
         val title: String = "",
         val artist: String = "",
@@ -58,7 +58,7 @@ internal class MusicBrainStorage(
         val thumbnail: String = "",
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.MusicBrainStorage.SerializableMusicBrain")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.music.MusicBrainStorage.SerializableMusicBrain")
     data class SerializableMusicBrain(
         val schemaVersion: Int = MusicBrainParams.SCHEMA_VERSION,
         val artistAffinity: Map<String, SerializableAffinity> = emptyMap(),

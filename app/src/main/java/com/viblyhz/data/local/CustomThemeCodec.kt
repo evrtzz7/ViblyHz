@@ -21,7 +21,7 @@ import kotlin.math.roundToInt
  * ViblyHz Desktop's `ThemeColors`, field for field. Colours are `#rrggbb`, or a `color-mix(in srgb, …)`
  * expression, which is how desktop stores the derived surface steps of a theme cloned from a preset.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.local.DesktopThemeColors")
+@Serializable @SerialName("com.viblyhz.data.local.DesktopThemeColors")
 data class DesktopThemeColors(
     val primary: String,
     val onPrimary: String,
@@ -39,7 +39,7 @@ data class DesktopThemeColors(
 )
 
 /** ViblyHz Desktop's `CustomThemeDefinition`: the shape both apps store, export and import. */
-@Serializable @SerialName("io.github.aedev.flow.data.local.DesktopCustomTheme")
+@Serializable @SerialName("com.viblyhz.data.local.DesktopCustomTheme")
 data class DesktopCustomTheme(
     val id: String,
     val name: String,
@@ -240,14 +240,14 @@ internal fun legacyCustomTheme(
     )
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.LegacyStoredPalettes")
+@Serializable @SerialName("com.viblyhz.data.local.LegacyStoredPalettes")
 private data class LegacyStoredPalettes(
     val light: LegacyStoredPalette? = null,
     val dark: LegacyStoredPalette? = null,
     val amoled: LegacyStoredPalette? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.LegacyStoredPalette")
+@Serializable @SerialName("com.viblyhz.data.local.LegacyStoredPalette")
 private data class LegacyStoredPalette(
     val values: Map<String, Long> = emptyMap(),
 )

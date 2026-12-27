@@ -20,7 +20,7 @@ import kotlinx.serialization.json.JsonNames
  * Used in [MusicCarouselShelfRenderer], [MusicShelfRenderer]
  * Appears in quick picks, search results, table items, etc.
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicResponsiveListItemRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.MusicResponsiveListItemRenderer")
 data class MusicResponsiveListItemRenderer(
     val badges: List<Badges>?,
     val fixedColumns: List<FlexColumn>?,
@@ -136,36 +136,36 @@ data class MusicResponsiveListItemRenderer(
         const val MUSIC_VIDEO_TYPE_PODCAST_EPISODE = "MUSIC_VIDEO_TYPE_PODCAST_EPISODE"
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.FlexColumn")
+    @Serializable @SerialName("com.viblyhz.innertube.models.FlexColumn")
     data class FlexColumn(
         @JsonNames("musicResponsiveListItemFixedColumnRenderer")
         val musicResponsiveListItemFlexColumnRenderer: MusicResponsiveListItemFlexColumnRenderer,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicResponsiveListItemFlexColumnRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicResponsiveListItemFlexColumnRenderer")
         data class MusicResponsiveListItemFlexColumnRenderer(
             val text: Runs?,
         )
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.PlaylistItemData")
+    @Serializable @SerialName("com.viblyhz.innertube.models.PlaylistItemData")
     data class PlaylistItemData(
         val playlistSetVideoId: String?,
         val videoId: String,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Overlay")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Overlay")
     data class Overlay(
         val musicItemThumbnailOverlayRenderer: MusicItemThumbnailOverlayRenderer,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicItemThumbnailOverlayRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicItemThumbnailOverlayRenderer")
         data class MusicItemThumbnailOverlayRenderer(
             val content: Content,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.Content")
+            @Serializable @SerialName("com.viblyhz.innertube.models.Content")
             data class Content(
                 val musicPlayButtonRenderer: MusicPlayButtonRenderer,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicPlayButtonRenderer")
+                @Serializable @SerialName("com.viblyhz.innertube.models.MusicPlayButtonRenderer")
                 data class MusicPlayButtonRenderer(
                     val playNavigationEndpoint: NavigationEndpoint?,
                 )

@@ -4,7 +4,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** A premiere reminder as the profile keeps it, so it can be queued again after a switch cancelled it. */
-@Serializable @SerialName("io.github.aedev.flow.notification.UpcomingReminder")
+@Serializable @SerialName("com.viblyhz.notification.UpcomingReminder")
 data class UpcomingReminder(
     val videoId: String,
     val releaseTimeMs: Long,

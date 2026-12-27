@@ -35,7 +35,7 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /** A channel the viewer chose to see despite the list; the name lets Hidden from you show it offline. */
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AllowedAiChannel")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AllowedAiChannel")
 data class AllowedAiChannel(
     val id: String,
     val name: String,

@@ -26,7 +26,7 @@ import java.io.OutputStream
  * ledger shipped). The field names match the music ledger's original single-file format, so that
  * file reads back unchanged as a cold file.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.stats.StoredLedger")
+@Serializable @SerialName("com.viblyhz.data.stats.StoredLedger")
 data class StoredLedger<M>(
     val schemaVersion: Int = 1,
     val months: Map<String, M> = emptyMap(),

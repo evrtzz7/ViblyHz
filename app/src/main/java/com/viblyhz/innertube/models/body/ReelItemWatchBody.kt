@@ -4,7 +4,7 @@ import kotlinx.serialization.SerialName
 import com.viblyhz.innertube.models.Context
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.body.ReelItemWatchBody")
+@Serializable @SerialName("com.viblyhz.innertube.models.body.ReelItemWatchBody")
 data class ReelItemWatchBody(
     val context: Context,
     val playerRequest: PlayerRequest,
@@ -12,7 +12,7 @@ data class ReelItemWatchBody(
     val disablePlayerResponse: Boolean = true,
     val inputType: String? = null,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.body.PlayerRequest")
+    @Serializable @SerialName("com.viblyhz.innertube.models.body.PlayerRequest")
     data class PlayerRequest(
         val videoId: String,
         val params: String? = null,

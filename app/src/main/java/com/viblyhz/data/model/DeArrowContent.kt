@@ -3,7 +3,7 @@ package com.viblyhz.data.model
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.data.model.DeArrowTitle")
+@Serializable @SerialName("com.viblyhz.data.model.DeArrowTitle")
 data class DeArrowTitle(
     val title: String = "",
     val votes: Int = 0,
@@ -11,7 +11,7 @@ data class DeArrowTitle(
     val original: Boolean = false,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.model.DeArrowThumbnail")
+@Serializable @SerialName("com.viblyhz.data.model.DeArrowThumbnail")
 data class DeArrowThumbnail(
     val timestamp: Double? = null,
     val votes: Int = 0,
@@ -20,7 +20,7 @@ data class DeArrowThumbnail(
 )
 
 /** The `/api/branding` answer. Submissions arrive best first, as the server ranks them. */
-@Serializable @SerialName("io.github.aedev.flow.data.model.DeArrowContent")
+@Serializable @SerialName("com.viblyhz.data.model.DeArrowContent")
 data class DeArrowContent(
     val titles: List<DeArrowTitle> = emptyList(),
     val thumbnails: List<DeArrowThumbnail> = emptyList(),

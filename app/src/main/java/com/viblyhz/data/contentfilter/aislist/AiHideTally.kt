@@ -59,7 +59,7 @@ interface AiHideSink {
 }
 
 /** A channel or artist the filter hid, with the time it was first hidden. */
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiHiddenEntry")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiHiddenEntry")
 data class AiHiddenEntry(
     val id: String,
     val name: String,
@@ -93,7 +93,7 @@ data class AiHiddenEntries(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.StoredAiHideTally")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.StoredAiHideTally")
 internal data class StoredAiHideTally(
     val sinceMs: Long = 0,
     val channels: List<AiHiddenEntry> = emptyList(),

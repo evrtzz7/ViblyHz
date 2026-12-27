@@ -13,7 +13,7 @@ import kotlinx.serialization.Serializable
  * Used in [GridRenderer] and [MusicCarouselShelfRenderer]
  * Item type: song, video, album, playlist, artist
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicTwoRowItemRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.MusicTwoRowItemRenderer")
 data class MusicTwoRowItemRenderer(
     val title: Runs,
     val subtitle: Runs?,

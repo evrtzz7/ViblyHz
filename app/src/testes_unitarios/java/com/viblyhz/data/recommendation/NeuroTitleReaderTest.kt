@@ -21,7 +21,7 @@ import java.io.File
  * the rules of the title-reading test make of it (#907). The reader must match every line.
  */
 class NeuroTitleReaderTest {
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.NeuroTitleReaderTest.Case")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.NeuroTitleReaderTest.Case")
     private data class Case(
         val title: String,
         val phrase: String,
@@ -34,14 +34,14 @@ class NeuroTitleReaderTest {
         val action: List<String>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.NeuroTitleReaderTest.History")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.NeuroTitleReaderTest.History")
     private data class History(
         val titles: List<String>,
         val limit: Int,
         val queries: List<String>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.NeuroTitleReaderTest.Golden")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.NeuroTitleReaderTest.Golden")
     private data class Golden(
         val cases: List<Case>,
         val history: History,

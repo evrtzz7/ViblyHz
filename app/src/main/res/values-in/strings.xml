@@ -4351,7 +4351,7 @@
     <string name="linked_where_webdav_body">Nextcloud atau server WebDAV lainnya. Memerlukan alamat folder, nama pengguna, dan kata sandi</string>
     <string name="linked_webdav_body">Gunakan folder kosong khusus untuk ViblyHz. Kredensial login hanya disimpan di penyimpanan aman perangkat ini dan diteruskan ke perangkat yang Anda tautkan.</string>
     <string name="linked_webdav_url">Alamat folder</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Nama pengguna</string>
     <string name="linked_webdav_password">Kata sandi</string>
     <string name="linked_webdav_password_hint">Kata sandi aplikasi jika server Anda menyediakannya</string>

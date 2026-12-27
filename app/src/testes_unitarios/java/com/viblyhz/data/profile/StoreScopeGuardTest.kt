@@ -332,7 +332,7 @@ class StoreScopeGuardTest {
 
     private companion object {
         val FLAVORS = listOf("main", "github", "foss")
-        const val PACKAGE_PATH = "io/github/aedev/flow"
+        const val PACKAGE_PATH = "com/viblyhz"
         const val APP_DATABASE = "main:data/local/AppDatabase.kt"
         const val DATABASE_MODULE = "main:di/DatabaseModule.kt"
         val DAO_PROVIDER = Regex("""fun\s+provide\w+Dao\(\s*@(\w+)\s+database:\s*AppDatabase\s*,?\s*\)\s*:\s*([\w.]+)""")

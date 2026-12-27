@@ -3,14 +3,14 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Context")
+@Serializable @SerialName("com.viblyhz.innertube.models.Context")
 data class Context(
     val client: Client,
     val thirdParty: ThirdParty? = null,
     private val request: Request = Request(),
     private val user: User = User(),
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Client")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Client")
     data class Client(
         val clientName: String,
         val clientVersion: String,
@@ -29,18 +29,18 @@ data class Context(
         val userAgent: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.ThirdParty")
+    @Serializable @SerialName("com.viblyhz.innertube.models.ThirdParty")
     data class ThirdParty(
         val embedUrl: String,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Request")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Request")
     data class Request(
         val internalExperimentFlags: Array<String> = emptyArray(),
         val useSsl: Boolean = true,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.User")
+    @Serializable @SerialName("com.viblyhz.innertube.models.User")
     data class User(
         val lockedSafetyMode: Boolean = false,
         val onBehalfOfUser: String? = null,

@@ -33,7 +33,7 @@ import javax.inject.Singleton
  * One file's read, kept until the file changes. [titleless] is whether the platform's reader finds
  * no title either; it is asked only when a file without one is no longer titled by its name.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.localmedia.StoredEmbeddedText")
+@Serializable @SerialName("com.viblyhz.data.localmedia.StoredEmbeddedText")
 internal data class StoredEmbeddedText(
     val stamp: String,
     val text: EmbeddedText,

@@ -7,7 +7,7 @@ import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.json.Json
 
 /** One chapter a download keeps, so the video can be navigated offline. */
-@Serializable @SerialName("io.github.aedev.flow.data.video.downloader.tags.DownloadChapter")
+@Serializable @SerialName("com.viblyhz.data.video.downloader.tags.DownloadChapter")
 data class DownloadChapter(
     val title: String,
     val startSeconds: Int,

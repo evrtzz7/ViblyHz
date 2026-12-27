@@ -39,7 +39,7 @@ private val Context.brainCrdtDataStore by safePreferencesDataStore(name = "sync_
  * - **The LWW values as last merged** ([syncedLww]), so a value that has not changed since keeps
  *   its stamp instead of being restamped on every export and beating a newer edit from a peer.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.merge.BrainCrdtState")
+@Serializable @SerialName("com.viblyhz.sync.merge.BrainCrdtState")
 data class BrainCrdtState(
     val idfDocs: Map<String, Long> = emptyMap(),
     val interactions: Map<String, Long> = emptyMap(),

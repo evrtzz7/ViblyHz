@@ -17,7 +17,7 @@ private val UnsafeFileNameChars = Regex("""[\\/:*?"<>|\p{Cntrl}]""")
  * metadata a list row needs, in the playlist's own order. Device files are left out; their ids name
  * nothing on another phone.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.playlist.PlaylistFile")
+@Serializable @SerialName("com.viblyhz.data.playlist.PlaylistFile")
 data class PlaylistFile(
     val format: String,
     val version: Int,
@@ -26,7 +26,7 @@ data class PlaylistFile(
     val videos: List<PlaylistFileVideo>,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.playlist.PlaylistFileHeader")
+@Serializable @SerialName("com.viblyhz.data.playlist.PlaylistFileHeader")
 data class PlaylistFileHeader(
     val name: String,
     val description: String = "",
@@ -52,7 +52,7 @@ enum class PlaylistFileKind(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.playlist.PlaylistFileVideo")
+@Serializable @SerialName("com.viblyhz.data.playlist.PlaylistFileVideo")
 data class PlaylistFileVideo(
     val id: String,
     val title: String = "",

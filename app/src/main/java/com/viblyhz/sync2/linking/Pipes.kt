@@ -45,7 +45,7 @@ private const val LAN_ADDRESSES = 3
 internal const val KEY_SIZE = 32
 
 /** One entry of a code's `l`: where the device showing it listens. */
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.LanEndpoint")
+@Serializable @SerialName("com.viblyhz.sync2.linking.LanEndpoint")
 data class LanEndpoint(
     val a: String,
     val p: Int,

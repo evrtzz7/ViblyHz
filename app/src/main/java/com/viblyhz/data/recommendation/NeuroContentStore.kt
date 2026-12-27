@@ -47,20 +47,20 @@ internal class NeuroContentStore(
     }
 
     /** A noun group of the video's title as [NeuroTitleReader] read it; [words] are lowercase, joined by spaces. */
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredPart")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.StoredPart")
     data class StoredPart(
         val role: String = "",
         val words: String = "",
     )
 
     /** The title's noun groups in title order and the formats it announces, for [NeuroTitlePhrases]. */
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredTitle")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.StoredTitle")
     data class StoredTitle(
         val parts: List<StoredPart> = emptyList(),
         val formats: List<String> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredVector")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.StoredVector")
     data class StoredVector(
         val topics: Map<String, Double> = emptyMap(),
         val at: Long = 0L,
@@ -69,13 +69,13 @@ internal class NeuroContentStore(
     )
 
     /** A played video for [NeuroLiveInterests]: the packed vector of its title and when it was played. No title is kept. */
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredPlay")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.StoredPlay")
     data class StoredPlay(
         val v: String = "",
         val at: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.ContentIndex")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.ContentIndex")
     data class ContentIndex(
         val vectors: Map<String, StoredVector> = emptyMap(),
         val keySpec: Int = 0,

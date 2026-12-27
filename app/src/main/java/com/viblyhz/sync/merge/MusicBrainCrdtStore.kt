@@ -32,7 +32,7 @@ private val Context.musicBrainCrdtDataStore by safePreferencesDataStore(name = "
  *   locally becomes a remove tombstone, which is the only way "unblocked on the
  *   phone" can ever reach the desktop.
  */
-@Serializable @SerialName("io.github.aedev.flow.sync.merge.MusicBrainCrdtState")
+@Serializable @SerialName("com.viblyhz.sync.merge.MusicBrainCrdtState")
 data class MusicBrainCrdtState(
     val totalPlays: Map<String, Long> = emptyMap(),
     val lastTotalPlaysScalar: Long = 0,

@@ -2648,7 +2648,7 @@
     <string name="linked_where_webdav_body">Nextcloud ili neki drugi WebDAV server. Potrebna je adresa foldera, korisničko ime i lozinka</string>
     <string name="linked_webdav_body">Koristite praznu fasciklu samo za ViblyHz. Prijava se čuva samo u sigurnoj pohrani ovog uređaja i predaje se uređajima koje povežete.</string>
     <string name="linked_webdav_url">Adresa foldera</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Korisničko ime</string>
     <string name="linked_webdav_password">Lozinka</string>
     <string name="linked_webdav_password_hint">Lozinka aplikacije ako je vaš server nudi</string>

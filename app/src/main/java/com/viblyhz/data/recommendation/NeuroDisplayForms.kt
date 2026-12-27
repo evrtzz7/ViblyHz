@@ -12,7 +12,7 @@ import kotlinx.serialization.Serializable
 import java.text.Normalizer
 
 /** How titles write a key ("MMA", "Machine Learning"), and how sure that spelling is. */
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.DisplayForm")
+@Serializable @SerialName("com.viblyhz.data.recommendation.DisplayForm")
 data class DisplayForm(
     val form: String,
     val votes: Int = 1,

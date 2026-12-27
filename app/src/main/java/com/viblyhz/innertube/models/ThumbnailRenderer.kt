@@ -6,14 +6,14 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonNames
 
 @OptIn(ExperimentalSerializationApi::class)
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.ThumbnailRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.ThumbnailRenderer")
 data class ThumbnailRenderer(
     @JsonNames("croppedSquareThumbnailRenderer")
     val musicThumbnailRenderer: MusicThumbnailRenderer?,
     val musicAnimatedThumbnailRenderer: MusicAnimatedThumbnailRenderer?,
     val croppedSquareThumbnailRenderer: MusicThumbnailRenderer?,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicThumbnailRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.MusicThumbnailRenderer")
     data class MusicThumbnailRenderer(
         val thumbnail: Thumbnails,
         val thumbnailCrop: String?,
@@ -22,7 +22,7 @@ data class ThumbnailRenderer(
         fun getThumbnailUrl() = thumbnail.thumbnails.lastOrNull()?.url
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicAnimatedThumbnailRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.MusicAnimatedThumbnailRenderer")
     data class MusicAnimatedThumbnailRenderer(
         val animatedThumbnail: Thumbnails,
         val backupRenderer: MusicThumbnailRenderer,

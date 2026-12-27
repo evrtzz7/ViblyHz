@@ -37,7 +37,7 @@ object BrainMapper {
             encodeDefaults = true
         }
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.mapping.BrainMapper.SVector")
+    @Serializable @SerialName("com.viblyhz.sync.mapping.BrainMapper.SVector")
     data class SVector(
         val topics: Map<String, Double> = emptyMap(),
         val duration: Double = 0.5,
@@ -46,19 +46,19 @@ object BrainMapper {
         val isLive: Double = 0.0,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.mapping.BrainMapper.SFeedEntry")
+    @Serializable @SerialName("com.viblyhz.sync.mapping.BrainMapper.SFeedEntry")
     data class SFeedEntry(
         val lastShown: Long = 0L,
         val showCount: Int = 0,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.mapping.BrainMapper.SRejectionSignal")
+    @Serializable @SerialName("com.viblyhz.sync.mapping.BrainMapper.SRejectionSignal")
     data class SRejectionSignal(
         val count: Int = 0,
         val lastRejectedAt: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.mapping.BrainMapper.STopicEvidence")
+    @Serializable @SerialName("com.viblyhz.sync.mapping.BrainMapper.STopicEvidence")
     data class STopicEvidence(
         val positiveSignals: Int = 0,
         val watchSignals: Int = 0,
@@ -70,7 +70,7 @@ object BrainMapper {
         val lastSeenAt: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.mapping.BrainMapper.SBrain")
+    @Serializable @SerialName("com.viblyhz.sync.mapping.BrainMapper.SBrain")
     data class SBrain(
         val schemaVersion: Int = SCHEMA_VERSION,
         val timeVectors: Map<String, SVector> = emptyMap(),

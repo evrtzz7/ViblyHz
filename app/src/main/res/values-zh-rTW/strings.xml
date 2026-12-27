@@ -4421,7 +4421,7 @@
     <string name="linked_where_webdav_body">Nextcloud 或其他 WebDAV 伺服器。需要資料夾的位址、使用者名稱與密碼</string>
     <string name="linked_webdav_body">請使用專供 ViblyHz 使用的空資料夾。登入資訊僅會儲存在這部裝置的安全儲存空間，並會提供給你所連結的裝置。</string>
     <string name="linked_webdav_url">資料夾位址</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">使用者名稱</string>
     <string name="linked_webdav_password">密碼</string>
     <string name="linked_webdav_password_hint">若伺服器提供，請使用應用程式密碼</string>

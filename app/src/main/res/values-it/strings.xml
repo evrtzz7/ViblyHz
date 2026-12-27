@@ -3300,7 +3300,7 @@
     <string name="linked_where_webdav_body">Nextcloud o un altro server WebDAV. Richiede l\'indirizzo della cartella, il nome utente e la password</string>
     <string name="linked_webdav_body">Utilizza una cartella vuota solo per ViblyHz. L\'accesso viene conservato solo nell\'archivio sicuro di questo dispositivo e viene consegnato ai dispositivi collegati.</string>
     <string name="linked_webdav_url">Indirizzo della cartella</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Nome utente</string>
     <string name="linked_webdav_password">Password</string>
     <string name="linked_webdav_password_hint">Una password per l\'app se il tuo server ne offre una</string>

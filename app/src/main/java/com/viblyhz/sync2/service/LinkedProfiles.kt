@@ -52,7 +52,7 @@ data class ProfileChoices(
 )
 
 /** A record of the `profiles` collection (spec/protocol.md, Profiles). */
-@Serializable @SerialName("io.github.aedev.flow.sync2.service.ProfileRecord")
+@Serializable @SerialName("com.viblyhz.sync2.service.ProfileRecord")
 private data class ProfileRecord(
     val deleted: Boolean,
     val hlc: String,

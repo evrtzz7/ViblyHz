@@ -15,7 +15,7 @@ import kotlinx.serialization.json.Json
 import javax.inject.Inject
 import javax.inject.Singleton
 
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.music.FavouriteArtist")
+@Serializable @SerialName("com.viblyhz.data.recommendation.music.FavouriteArtist")
 data class FavouriteArtist(
     val id: String,
     val name: String,

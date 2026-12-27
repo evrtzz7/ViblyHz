@@ -32,7 +32,7 @@ interface SecretSlot {
 
 class DamagedKeysException : Exception("The device keys can't be read")
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.device.StoredKeys")
+@Serializable @SerialName("com.viblyhz.sync2.device.StoredKeys")
 private class StoredKeys(
     val sig: String,
     val kem: String,

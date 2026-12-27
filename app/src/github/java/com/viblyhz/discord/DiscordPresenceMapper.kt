@@ -119,6 +119,6 @@ class DiscordPresenceMapper(
     private companion object {
         const val MIN_TEXT_LENGTH = 2
         const val MAX_TEXT_LENGTH = 128
-        const val FALLBACK_IMAGE_KEY = "flow_logo"
+        const val FALLBACK_IMAGE_KEY = "viblyhz_logo"
     }
 }

@@ -2582,7 +2582,7 @@
     <string name="linked_where_webdav_body">Nextcloud vagy egy másik WebDAV szerver. Meg kell adni a mappa címét, felhasználónevét és jelszavát</string>
     <string name="linked_webdav_body">Használjon üres mappát csak az ViblyHz számára. A bejelentkezés csak ennek az eszköznek a biztonságos tárhelyén tárolódik, és az összekapcsolt eszközökhöz kerül átadásra.</string>
     <string name="linked_webdav_url">Mappa címe</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Felhasználónév</string>
     <string name="linked_webdav_password">Jelszó</string>
     <string name="linked_webdav_password_hint">Alkalmazásjelszó, ha a szerver kínál ilyet</string>

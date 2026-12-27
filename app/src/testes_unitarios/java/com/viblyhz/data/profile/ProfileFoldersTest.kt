@@ -31,7 +31,7 @@ class ProfileFoldersTest {
         listOf(
             file("files/profile_settings/$id/datastore/player_preferences.preferences_pb"),
             file("files/profile_library/$id/databases/flow_database"),
-            file("no_backup/profiles/$id/datastore/flow_neuro_brain_v10.json"),
+            file("no_backup/profiles/$id/datastore/viblyhz_neuro_brain_v10.json"),
             file("app_webview_$id/Default/Cookies"),
             file("shared_prefs/youtube_identity_$id.xml"),
             file("shared_prefs/music_home_cache_prefs_$id.xml"),

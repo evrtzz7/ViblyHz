@@ -9,14 +9,14 @@ import org.junit.Test
 
 class NewPipeSubscriptionCodecTest {
     /** The shape NewPipe's importer decodes, with its strict default [Json]: no unknown or missing keys. */
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodecTest.NewPipeSubscriptionData")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodecTest.NewPipeSubscriptionData")
     private data class NewPipeSubscriptionData(
         @SerialName("app_version") val appVersion: String,
         @SerialName("app_version_int") val appVersionInt: Int,
         val subscriptions: List<NewPipeSubscriptionItem>,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.backup.NewPipeSubscriptionCodecTest.NewPipeSubscriptionItem")
+    @Serializable @SerialName("com.viblyhz.data.backup.NewPipeSubscriptionCodecTest.NewPipeSubscriptionItem")
     private data class NewPipeSubscriptionItem(
         @SerialName("service_id") val serviceId: Int,
         val url: String,

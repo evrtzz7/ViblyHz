@@ -49,14 +49,14 @@ class LimusicLyricsProvider(
             }
         }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Lyrics")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Lyrics")
     private data class Lyrics(
         @SerialName("video_id") val videoId: String? = null,
         val instrumental: Boolean = false,
         val lines: List<Line> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Line")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Line")
     private data class Line(
         val text: String = "",
         @SerialName("time_ms") val start: Long? = null,
@@ -65,7 +65,7 @@ class LimusicLyricsProvider(
         val romanized: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Word")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Word")
     private data class Word(
         val text: String,
         @SerialName("start_ms") val start: Long,

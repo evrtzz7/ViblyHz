@@ -3,7 +3,7 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.NavigationEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.NavigationEndpoint")
 data class NavigationEndpoint(
     val watchEndpoint: WatchEndpoint? = null,
     val watchPlaylistEndpoint: WatchEndpoint? = null,
@@ -37,7 +37,7 @@ data class NavigationEndpoint(
 }
 
 /** A link out of YouTube, such as the Wikipedia source under an artist's bio. */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.UrlEndpoint")
+@Serializable @SerialName("com.viblyhz.innertube.models.UrlEndpoint")
 data class UrlEndpoint(
     val url: String,
 )

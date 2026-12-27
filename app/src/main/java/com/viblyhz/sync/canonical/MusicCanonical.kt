@@ -10,7 +10,7 @@ import kotlinx.serialization.Serializable
  * NOT on the wire; the write-back preserves them from the local brain.
  */
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalMusicAffinity")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalMusicAffinity")
 data class CanonicalMusicAffinity(
     /** Counted listens as a G-Counter (idempotent across re-syncs). */
     val plays: GCounter = GCounter(),
@@ -21,7 +21,7 @@ data class CanonicalMusicAffinity(
     val hlc: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalMusicTrackMeta")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalMusicTrackMeta")
 data class CanonicalMusicTrackMeta(
     val title: String = "",
     val artist: String = "",
@@ -29,7 +29,7 @@ data class CanonicalMusicTrackMeta(
     val thumbnail: String = "",
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync.canonical.CanonicalMusicBrain")
+@Serializable @SerialName("com.viblyhz.sync.canonical.CanonicalMusicBrain")
 data class CanonicalMusicBrain(
     val schema: Int = 1,
     val deviceId: String = "",

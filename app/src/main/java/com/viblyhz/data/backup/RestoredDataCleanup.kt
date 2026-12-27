@@ -11,10 +11,10 @@ internal object RestoredDataCleanup {
     private val FILES = listOf("user_neuro_brain.json")
     private val DATASTORE_FILES =
         listOf(
-            "flow_neuro_brain_v7.json",
-            "flow_neuro_brain_v8.json",
-            "flow_neuro_brain_v9.json",
-            "flow_neuro_brain_v10.json",
+            "viblyhz_neuro_brain_v7.json",
+            "viblyhz_neuro_brain_v8.json",
+            "viblyhz_neuro_brain_v9.json",
+            "viblyhz_neuro_brain_v10.json",
             "flow_neuro_content_v1.json",
             "flow_neuro_categories_v1.json",
             "flow_neuro_cowatch_v1.json",

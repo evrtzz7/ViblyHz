@@ -2378,7 +2378,7 @@
     <string name="linked_where_webdav_body">Nextcloud ຫຼືເຄື່ອງແມ່ຂ່າຍ WebDAV ອື່ນ. ຕ້ອງການທີ່ຢູ່ໂຟນເດີ, ຊື່ຜູ້ໃຊ້ແລະລະຫັດຜ່ານ</string>
     <string name="linked_webdav_body">ໃຊ້ໂຟນເດີຫວ່າງເປົ່າສໍາລັບ ViblyHz. ການເຂົ້າສູ່ລະບົບຈະຖືກເກັບໄວ້ໃນບ່ອນເກັບຂໍ້ມູນທີ່ປອດໄພຂອງອຸປະກອນນີ້ເທົ່ານັ້ນ, ແລະຖືກມອບໃຫ້ກັບອຸປະກອນທີ່ທ່ານເຊື່ອມຕໍ່.</string>
     <string name="linked_webdav_url">ທີ່ຢູ່ໂຟນເດີ</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">ຊື່ຜູ້ໃຊ້</string>
     <string name="linked_webdav_password">ລະຫັດຜ່ານ</string>
     <string name="linked_webdav_password_hint">ລະຫັດຜ່ານຂອງແອັບຯຫາກເຊີບເວີຂອງທ່ານສະເໜີໃຫ້</string>

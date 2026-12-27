@@ -92,7 +92,7 @@ internal class NeuroCoWatchStore(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.Source")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.Source")
     data class Source(
         val channelId: String = "",
         val related: List<String> = emptyList(),
@@ -101,7 +101,7 @@ internal class NeuroCoWatchStore(
         val names: Map<String, String> = emptyMap(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.CoWatchIndex")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.CoWatchIndex")
     data class CoWatchIndex(
         val sources: Map<String, Source> = emptyMap(),
     )

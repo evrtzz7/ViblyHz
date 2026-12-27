@@ -18,7 +18,7 @@ object EqLegacyMigration {
 
     private val json = Json { ignoreUnknownKeys = true }
 
-    @Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqLegacyMigration.LegacyBand")
+    @Serializable @SerialName("com.viblyhz.data.audio.eq.EqLegacyMigration.LegacyBand")
     private data class LegacyBand(
         val frequency: Double,
         val gain: Double,
@@ -27,7 +27,7 @@ object EqLegacyMigration {
         val enabled: Boolean = true,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqLegacyMigration.LegacyCurve")
+    @Serializable @SerialName("com.viblyhz.data.audio.eq.EqLegacyMigration.LegacyCurve")
     private data class LegacyCurve(
         val preamp: Double = 0.0,
         val bands: List<LegacyBand> = emptyList(),

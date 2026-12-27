@@ -40,7 +40,7 @@ object QrCodec {
             ignoreUnknownKeys = true
         }
 
-    @Serializable @SerialName("io.github.aedev.flow.sync.qr.QrCodec.QrPayload")
+    @Serializable @SerialName("com.viblyhz.sync.qr.QrCodec.QrPayload")
     private data class QrPayload(
         @SerialName("v") val version: Int = PROTOCOL_VERSION,
         @SerialName("sid") val sid: String,

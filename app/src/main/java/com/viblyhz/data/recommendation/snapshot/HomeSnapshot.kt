@@ -19,7 +19,7 @@ import kotlinx.serialization.json.JsonElement
  * fetched, and the page that was shown. Replaying it runs the real ranking offline, so a report of
  * an off-topic feed can be measured instead of guessed at (#907).
  */
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.HomeSnapshot")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.HomeSnapshot")
 internal data class HomeSnapshot(
     val format: String = FORMAT,
     val appVersion: String,
@@ -47,19 +47,19 @@ internal data class HomeSnapshot(
     }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotSearch")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotSearch")
 internal data class SnapshotSearch(
     val query: String,
     val videos: List<SnapshotVideo>,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotSeed")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotSeed")
 internal data class SnapshotSeed(
     val id: String,
     val title: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotRelated")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotRelated")
 internal data class SnapshotRelated(
     val video: SnapshotVideo,
     val seedId: String,
@@ -71,7 +71,7 @@ internal data class SnapshotRelated(
 )
 
 /** A shown card: the lane it came from and whether it only filled a short lane. */
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotCard")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotCard")
 internal data class SnapshotCard(
     val id: String,
     val source: String?,
@@ -79,7 +79,7 @@ internal data class SnapshotCard(
 )
 
 /** A card of the feed as the viewer scrolled it, load-more pages and late arrivals included. */
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotShown")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotShown")
 internal data class SnapshotShown(
     val video: SnapshotVideo,
     val origin: String?,
@@ -87,7 +87,7 @@ internal data class SnapshotShown(
     val detail: String? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.recommendation.snapshot.SnapshotVideo")
+@Serializable @SerialName("com.viblyhz.data.recommendation.snapshot.SnapshotVideo")
 internal data class SnapshotVideo(
     val id: String,
     val title: String,

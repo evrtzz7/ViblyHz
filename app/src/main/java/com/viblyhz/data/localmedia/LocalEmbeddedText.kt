@@ -4,7 +4,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** The title, artist and album a file's container carries, exactly as written; null where it has none. */
-@Serializable @SerialName("io.github.aedev.flow.data.localmedia.EmbeddedText")
+@Serializable @SerialName("com.viblyhz.data.localmedia.EmbeddedText")
 data class EmbeddedText(
     val title: String? = null,
     val artist: String? = null,

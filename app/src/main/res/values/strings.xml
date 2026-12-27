@@ -1217,7 +1217,7 @@
     <string name="app_icon_picker_subtitle">Choose a launcher icon style. The change takes effect immediately and the launcher will briefly refresh.</string>
     <string name="app_icon_picker_warning">Changing the icon may remove ViblyHz from your home screen for a moment. Add it back from the app drawer if needed.</string>
     <string name="app_icon_apply_toast">Icon updated - your launcher will refresh</string>
-    <string name="icon_name_viblyhz_red">ViblyHz Purple</string>
+    <string name="icon_name_viblyhz_red">ViblyHz Red</string>
     <string name="icon_name_viblyhz_light">ViblyHz Light</string>
     <string name="icon_name_viblyhz_play">ViblyHz Play</string>
     <string name="icon_name_amoled">AMOLED Dark</string>
@@ -1227,7 +1227,7 @@
     <string name="icon_name_material_sky">Material Sky</string>
     <string name="icon_name_material_mint">Material Mint</string>
     <string name="icon_name_expressive_scallop">Scallop</string>
-    <string name="icon_name_expressive_segmented">Segmented VH</string>
+    <string name="icon_name_expressive_segmented">Segmented F</string>
     <string name="icon_name_expressive_play">Sunny Play</string>
     <string name="icon_name_expressive_sky">Sky Clover</string>
     <string name="icon_name_expressive_mint">Mint Flower</string>
@@ -3442,7 +3442,7 @@
     <string name="linked_where_webdav_body">Nextcloud or another WebDAV server. Needs the folder\'s address, user name and password</string>
     <string name="linked_webdav_body">Use an empty folder just for ViblyHz. The login is kept only in this device\'s secure storage, and is handed to devices you link.</string>
     <string name="linked_webdav_url">Folder address</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">User name</string>
     <string name="linked_webdav_password">Password</string>
     <string name="linked_webdav_password_hint">An app password if your server offers one</string>

@@ -3,7 +3,7 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicShelfRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.MusicShelfRenderer")
 data class MusicShelfRenderer(
     val title: Runs?,
     val contents: List<Content>?,
@@ -12,47 +12,47 @@ data class MusicShelfRenderer(
     val moreContentButton: Button?,
     val subheaders: List<Subheader>? = null,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Content")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Content")
     data class Content(
         val musicResponsiveListItemRenderer: MusicResponsiveListItemRenderer?,
         val continuationItemRenderer: ContinuationItemRenderer?,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Subheader")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Subheader")
     data class Subheader(
         val musicSideAlignedItemRenderer: MusicSideAlignedItemRenderer?,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicSideAlignedItemRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicSideAlignedItemRenderer")
         data class MusicSideAlignedItemRenderer(
             val startItems: List<StartItem>?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.StartItem")
+        @Serializable @SerialName("com.viblyhz.innertube.models.StartItem")
         data class StartItem(
             val musicSortFilterButtonRenderer: MusicSortFilterButtonRenderer?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicSortFilterButtonRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicSortFilterButtonRenderer")
         data class MusicSortFilterButtonRenderer(
             val menu: SortFilterMenu?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.SortFilterMenu")
+        @Serializable @SerialName("com.viblyhz.innertube.models.SortFilterMenu")
         data class SortFilterMenu(
             val musicMultiSelectMenuRenderer: MusicMultiSelectMenuRenderer?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicMultiSelectMenuRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicMultiSelectMenuRenderer")
         data class MusicMultiSelectMenuRenderer(
             val options: List<Option>?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.Option")
+        @Serializable @SerialName("com.viblyhz.innertube.models.Option")
         data class Option(
             val musicMultiSelectMenuItemRenderer: MusicMultiSelectMenuItemRenderer?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicMultiSelectMenuItemRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicMultiSelectMenuItemRenderer")
         data class MusicMultiSelectMenuItemRenderer(
             val formItemEntityKey: String?,
         )

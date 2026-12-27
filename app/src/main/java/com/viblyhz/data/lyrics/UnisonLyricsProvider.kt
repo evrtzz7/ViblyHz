@@ -22,13 +22,13 @@ class UnisonLyricsProvider(
 ) : LyricsProvider {
     override val name = NAME
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Response")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Response")
     private data class Response(
         val success: Boolean? = null,
         val data: Entry? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Entry")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Entry")
     private data class Entry(
         val lyrics: String? = null,
         val format: String? = null,

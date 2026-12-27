@@ -37,7 +37,7 @@ internal fun brainUploadDue(
     nowMs: Long,
 ): Boolean = sentAt == null || nowMs - sentAt >= BRAIN_INTERVAL_MS
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.changes.BatchHeader")
+@Serializable @SerialName("com.viblyhz.sync2.changes.BatchHeader")
 private class BatchHeader(
     val collection: String,
     val head: String,

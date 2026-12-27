@@ -46,7 +46,7 @@ class NeuroNeighbourStore
             const val MAX_CHANNELS = 100
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.data.recommendation.StoredUpload")
+        @Serializable @SerialName("com.viblyhz.data.recommendation.StoredUpload")
         data class StoredUpload(
             val id: String,
             val title: String,
@@ -57,7 +57,7 @@ class NeuroNeighbourStore
             val viewCount: Long = 0L,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.data.recommendation.Entry")
+        @Serializable @SerialName("com.viblyhz.data.recommendation.Entry")
         data class Entry(
             val name: String = "",
             val fetchedAt: Long = 0L,
@@ -67,13 +67,13 @@ class NeuroNeighbourStore
         )
 
         /** Two numbers per Home lane, by lane name: cards shown and cards opened. No video or channel. */
-        @Serializable @SerialName("io.github.aedev.flow.data.recommendation.LaneCounts")
+        @Serializable @SerialName("com.viblyhz.data.recommendation.LaneCounts")
         data class LaneCounts(
             val shown: Map<String, Double> = emptyMap(),
             val opened: Map<String, Double> = emptyMap(),
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.data.recommendation.Index")
+        @Serializable @SerialName("com.viblyhz.data.recommendation.Index")
         data class Index(
             val channels: Map<String, Entry> = emptyMap(),
             val homeLanes: LaneCounts = LaneCounts(),

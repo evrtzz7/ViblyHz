@@ -18,33 +18,33 @@ data class PaidPromotionLabel(
  * The fields of an IOS player response that carry the label. The playing client's response has no
  * such field, so this is a request of its own, masked down to these two fields.
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PaidPromotionResponse")
+@Serializable @SerialName("com.viblyhz.innertube.models.response.PaidPromotionResponse")
 internal data class PaidPromotionResponse(
     val playabilityStatus: Status? = null,
     val miniPlayerByline: Byline? = null,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Status")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Status")
     data class Status(
         val status: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Byline")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Byline")
     data class Byline(
         val miniPlayerBylineRenderer: Renderer? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Renderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Renderer")
     data class Renderer(
         val text: Text? = null,
         val durationMs: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Text")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Text")
     data class Text(
         val runs: List<Run>? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Run")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Run")
     data class Run(
         val text: String? = null,
     )

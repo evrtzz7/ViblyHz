@@ -22,17 +22,17 @@ class NetEaseLyricsProvider(
 ) : LyricsProvider {
     override val name = NAME
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.SearchResponse")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.SearchResponse")
     private data class SearchResponse(
         val result: SearchResult? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.SearchResult")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.SearchResult")
     private data class SearchResult(
         val songs: List<Song> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Song")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Song")
     private data class Song(
         val id: Long,
         val name: String = "",
@@ -40,17 +40,17 @@ class NetEaseLyricsProvider(
         val dt: Long = 0,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Artist")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Artist")
     private data class Artist(
         val name: String = "",
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.LyricResponse")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.LyricResponse")
     private data class LyricResponse(
         val lrc: Lrc? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Lrc")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Lrc")
     private data class Lrc(
         val lyric: String? = null,
     )

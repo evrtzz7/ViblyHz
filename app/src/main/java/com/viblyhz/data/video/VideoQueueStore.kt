@@ -30,7 +30,7 @@ data class SavedVideoQueue(
     val source: QueueSourceSpec? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.video.StoredQueue")
+@Serializable @SerialName("com.viblyhz.data.video.StoredQueue")
 internal data class StoredQueue(
     val items: List<StoredQueueItem>,
     val index: Int,
@@ -38,7 +38,7 @@ internal data class StoredQueue(
     val source: QueueSourceSpec? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.video.StoredQueueItem")
+@Serializable @SerialName("com.viblyhz.data.video.StoredQueueItem")
 internal data class StoredQueueItem(
     val id: String,
     val title: String,

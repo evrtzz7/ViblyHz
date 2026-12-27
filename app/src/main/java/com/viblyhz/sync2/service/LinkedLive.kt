@@ -216,7 +216,7 @@ class LinkedLive
                 null
             }
 
-        @Serializable @SerialName("io.github.aedev.flow.sync2.service.ServerFrame")
+        @Serializable @SerialName("com.viblyhz.sync2.service.ServerFrame")
         private class ServerFrame(
             val type: String,
             val online: List<String> = emptyList(),

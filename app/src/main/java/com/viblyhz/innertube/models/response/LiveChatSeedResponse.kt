@@ -3,32 +3,32 @@ package com.viblyhz.innertube.models.response
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveChatSeedResponse")
+@Serializable @SerialName("com.viblyhz.innertube.models.response.LiveChatSeedResponse")
 data class LiveChatSeedResponse(
     val contents: Contents? = null,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Contents")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Contents")
     data class Contents(
         val twoColumnWatchNextResults: TwoColumnWatchNextResults? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.TwoColumnWatchNextResults")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.TwoColumnWatchNextResults")
         data class TwoColumnWatchNextResults(
             val conversationBar: ConversationBar? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ConversationBar")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.ConversationBar")
             data class ConversationBar(
                 val liveChatRenderer: LiveChatRenderer? = null,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveChatRenderer")
+                @Serializable @SerialName("com.viblyhz.innertube.models.response.LiveChatRenderer")
                 data class LiveChatRenderer(
                     val continuations: List<Continuation> = emptyList(),
                     val isReplay: Boolean? = null,
                 ) {
-                    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Continuation")
+                    @Serializable @SerialName("com.viblyhz.innertube.models.response.Continuation")
                     data class Continuation(
                         val reloadContinuationData: ReloadContinuationData? = null,
                     ) {
-                        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ReloadContinuationData")
+                        @Serializable @SerialName("com.viblyhz.innertube.models.response.ReloadContinuationData")
                         data class ReloadContinuationData(
                             val continuation: String? = null,
                         )

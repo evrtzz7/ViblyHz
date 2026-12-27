@@ -32,13 +32,13 @@ data class TimedSegment(
     val videoDurationSeconds: Double,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.repository.HashedVideo")
+@Serializable @SerialName("com.viblyhz.data.repository.HashedVideo")
 private class HashedVideo(
     @SerialName("videoID") val videoId: String,
     val segments: List<HashedSegment> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.repository.HashedSegment")
+@Serializable @SerialName("com.viblyhz.data.repository.HashedSegment")
 private class HashedSegment(
     val category: String = "",
     val actionType: String = "",
@@ -46,13 +46,13 @@ private class HashedSegment(
     val videoDuration: Double = 0.0,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.repository.HashedVideoSegments")
+@Serializable @SerialName("com.viblyhz.data.repository.HashedVideoSegments")
 private class HashedVideoSegments(
     @SerialName("videoID") val videoId: String,
     val segments: List<HashedFullSegment> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.repository.HashedFullSegment")
+@Serializable @SerialName("com.viblyhz.data.repository.HashedFullSegment")
 private class HashedFullSegment(
     val category: String,
     val segment: List<Float> = emptyList(),

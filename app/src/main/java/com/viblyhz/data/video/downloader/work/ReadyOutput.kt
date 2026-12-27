@@ -10,7 +10,7 @@ import java.io.FileOutputStream
  * A joined, tagged and checked file waiting in staging to be copied into its folder. Its parts are
  * gone by then, so a copy that fails is retried from this file alone rather than downloaded again.
  */
-@Serializable @SerialName("io.github.aedev.flow.data.video.downloader.work.ReadyOutput")
+@Serializable @SerialName("com.viblyhz.data.video.downloader.work.ReadyOutput")
 internal data class ReadyOutput(
     val extension: String,
     val quality: String,

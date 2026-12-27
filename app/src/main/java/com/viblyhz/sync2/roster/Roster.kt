@@ -17,7 +17,7 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.Role")
+@Serializable @SerialName("com.viblyhz.sync2.roster.Role")
 enum class Role {
     @SerialName("device")
     DEVICE,
@@ -26,7 +26,7 @@ enum class Role {
     RECOVERY,
 }
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.Op")
+@Serializable @SerialName("com.viblyhz.sync2.roster.Op")
 enum class Op(
     val rank: Int,
 ) {
@@ -55,7 +55,7 @@ enum class Op(
     GENESIS(7),
 }
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.Subject")
+@Serializable @SerialName("com.viblyhz.sync2.roster.Subject")
 data class Subject(
     val did: String,
     val sig: String,
@@ -63,7 +63,7 @@ data class Subject(
     val role: Role,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.EpochField")
+@Serializable @SerialName("com.viblyhz.sync2.roster.EpochField")
 data class EpochField(
     val n: Int,
     val kc: String,
@@ -71,13 +71,13 @@ data class EpochField(
 )
 
 /** The last object of a removed device's log that its removal accepts. */
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.Cut")
+@Serializable @SerialName("com.viblyhz.sync2.roster.Cut")
 data class Cut(
     val seq: Long,
     val hash: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.roster.Entry")
+@Serializable @SerialName("com.viblyhz.sync2.roster.Entry")
 data class Entry(
     val v: Int,
     val group: String,

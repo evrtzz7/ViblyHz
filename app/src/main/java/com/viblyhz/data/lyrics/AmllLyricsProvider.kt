@@ -21,29 +21,29 @@ class AmllLyricsProvider(
 ) : LyricsProvider {
     override val name = NAME
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.Item")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.Item")
     internal data class Item(
         val id: Long,
         val musicNames: List<String> = emptyList(),
         val artistNames: List<String> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.SearchResponse")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.SearchResponse")
     private data class SearchResponse(
         val data: SearchData? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.SearchData")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.SearchData")
     private data class SearchData(
         val items: List<Item> = emptyList(),
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.LyricResponse")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.LyricResponse")
     private data class LyricResponse(
         val data: LyricData? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.lyrics.LyricData")
+    @Serializable @SerialName("com.viblyhz.data.lyrics.LyricData")
     private data class LyricData(
         val lyrics: String? = null,
     )

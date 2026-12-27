@@ -24,7 +24,7 @@ private const val BUDGET = 500
 
 typealias VersionVector = Map<String, Long>
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.engine.Ack")
+@Serializable @SerialName("com.viblyhz.sync2.engine.Ack")
 private class Ack(
     val vv: VersionVector,
 )

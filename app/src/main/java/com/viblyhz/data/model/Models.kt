@@ -3,7 +3,7 @@ package com.viblyhz.data.model
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.data.model.VideoCollaborator")
+@Serializable @SerialName("com.viblyhz.data.model.VideoCollaborator")
 data class VideoCollaborator(
     val name: String,
     val channelId: String = "",

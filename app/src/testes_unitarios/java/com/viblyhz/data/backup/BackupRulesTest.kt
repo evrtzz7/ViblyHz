@@ -53,10 +53,10 @@ class BackupRulesTest {
     /** Stores that belong to this install: the engine, sync, secrets, queues, widgets and caches. */
     private val installOnly =
         setOf(
-            "flow_neuro_brain_v7.json",
-            "flow_neuro_brain_v8.json",
-            "flow_neuro_brain_v9.json",
-            "flow_neuro_brain_v10.json",
+            "viblyhz_neuro_brain_v7.json",
+            "viblyhz_neuro_brain_v8.json",
+            "viblyhz_neuro_brain_v9.json",
+            "viblyhz_neuro_brain_v10.json",
             "flow_neuro_content_v1.json",
             "flow_neuro_categories_v1.json",
             "flow_neuro_cowatch_v1.json",

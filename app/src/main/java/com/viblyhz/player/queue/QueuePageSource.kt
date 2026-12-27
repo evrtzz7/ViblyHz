@@ -22,7 +22,7 @@ interface QueuePageSource {
 }
 
 /** A [QueuePageSource] as stored with a saved queue. */
-@Serializable @SerialName("io.github.aedev.flow.player.queue.QueueSourceSpec")
+@Serializable @SerialName("com.viblyhz.player.queue.QueueSourceSpec")
 sealed class QueueSourceSpec {
     /** The playlist's own pages, from the browse continuation [token]. */
     @Serializable

@@ -250,7 +250,7 @@ internal fun restoredOrder(
 /** Newest like first; equal dates keep their stored order. */
 internal fun List<LikedVideoInfo>.newestLikeFirst(): List<LikedVideoInfo> = sortedByDescending { it.likedAt }
 
-@Serializable @SerialName("io.github.aedev.flow.data.local.LikedVideoInfo")
+@Serializable @SerialName("com.viblyhz.data.local.LikedVideoInfo")
 data class LikedVideoInfo(
     val videoId: String,
     val title: String,

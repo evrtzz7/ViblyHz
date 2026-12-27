@@ -11,7 +11,7 @@ import com.viblyhz.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedCon
 import kotlinx.serialization.Serializable
 
 /** What the artwork service answers: the matched song and, when its album has one, the loop. */
-@Serializable @SerialName("io.github.aedev.flow.data.music.artwork.ArtworkAnswer")
+@Serializable @SerialName("com.viblyhz.data.music.artwork.ArtworkAnswer")
 internal data class ArtworkAnswer(
     val name: String? = null,
     val artist: String? = null,
@@ -24,7 +24,7 @@ internal data class ArtworkAnswer(
 }
 
 /** What the artwork service answers for a Canvas: the Spotify song it matched and, when it has one, the video. */
-@Serializable @SerialName("io.github.aedev.flow.data.music.artwork.CanvasAnswer")
+@Serializable @SerialName("com.viblyhz.data.music.artwork.CanvasAnswer")
 internal data class CanvasAnswer(
     val trackId: String? = null,
     val videoUrl: String? = null,
@@ -39,12 +39,12 @@ internal data class CanvasAnswer(
 private const val CANVAS_SCHEME = "https://"
 
 /** What Apple's public catalogue search answers: the songs found and the release each is on. */
-@Serializable @SerialName("io.github.aedev.flow.data.music.artwork.CatalogSearch")
+@Serializable @SerialName("com.viblyhz.data.music.artwork.CatalogSearch")
 internal data class CatalogSearch(
     val results: List<CatalogSong> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.music.artwork.CatalogSong")
+@Serializable @SerialName("com.viblyhz.data.music.artwork.CatalogSong")
 internal data class CatalogSong(
     val trackName: String? = null,
     val artistName: String? = null,

@@ -3,7 +3,7 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.ReturnYouTubeDislikeResponse")
+@Serializable @SerialName("com.viblyhz.innertube.models.ReturnYouTubeDislikeResponse")
 data class ReturnYouTubeDislikeResponse(
     val id: String? = null,
     val dateCreated: String? = null,

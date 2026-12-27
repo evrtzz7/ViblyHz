@@ -3,18 +3,18 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicCarouselShelfRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.MusicCarouselShelfRenderer")
 data class MusicCarouselShelfRenderer(
     val header: Header?,
     val contents: List<Content>,
     val itemSize: String,
     val numItemsPerColumn: Int?,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Header")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Header")
     data class Header(
         val musicCarouselShelfBasicHeaderRenderer: MusicCarouselShelfBasicHeaderRenderer,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.MusicCarouselShelfBasicHeaderRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.MusicCarouselShelfBasicHeaderRenderer")
         data class MusicCarouselShelfBasicHeaderRenderer(
             val strapline: Runs?,
             val title: Runs,
@@ -23,7 +23,7 @@ data class MusicCarouselShelfRenderer(
         )
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.Content")
+    @Serializable @SerialName("com.viblyhz.innertube.models.Content")
     data class Content(
         val musicTwoRowItemRenderer: MusicTwoRowItemRenderer?,
         val musicResponsiveListItemRenderer: MusicResponsiveListItemRenderer?,

@@ -56,7 +56,7 @@ fun MusicTrack.toVideo(): Video =
         uploadDate = "",
     )
 
-@Serializable @SerialName("io.github.aedev.flow.data.music.model.MusicTrack")
+@Serializable @SerialName("com.viblyhz.data.music.model.MusicTrack")
 data class MusicTrack(
     val videoId: String,
     val title: String,
@@ -90,7 +90,7 @@ data class MusicTrack(
                 }
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.music.model.MusicArtist")
+@Serializable @SerialName("com.viblyhz.data.music.model.MusicArtist")
 data class MusicArtist(
     val name: String,
     val id: String? = null,

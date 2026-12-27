@@ -38,7 +38,7 @@ import kotlinx.coroutines.runBlocking
 class PlayerFactory {
     companion object {
         private const val TAG = "PlayerFactory"
-        private const val EVENT_LOG_TAG = "FlowVideoEvents"
+        private const val EVENT_LOG_TAG = "ViblyHzVideoEvents"
         private const val STATS_LOG_TAG = "FlowPlaybackStats"
     }
 

@@ -3,12 +3,12 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Runs")
+@Serializable @SerialName("com.viblyhz.innertube.models.Runs")
 data class Runs(
     val runs: List<Run>?,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Run")
+@Serializable @SerialName("com.viblyhz.innertube.models.Run")
 data class Run(
     val text: String,
     val navigationEndpoint: NavigationEndpoint?,

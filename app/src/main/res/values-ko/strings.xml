@@ -3063,7 +3063,7 @@
     <string name="linked_where_webdav_body">Nextcloud 또는 다른 WebDAV 서버. 폴더의 주소, 사용자 이름 및 비밀번호가 필요합니다.</string>
     <string name="linked_webdav_body">ViblyHz에만 빈 폴더를 사용하세요. 로그인 정보는 이 기기의 보안 저장소에만 보관되며, 연결한 기기로 전달됩니다.</string>
     <string name="linked_webdav_url">폴더 주소</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">사용자 이름</string>
     <string name="linked_webdav_password">비밀번호</string>
     <string name="linked_webdav_password_hint">서버에서 제공하는 경우 앱 비밀번호</string>

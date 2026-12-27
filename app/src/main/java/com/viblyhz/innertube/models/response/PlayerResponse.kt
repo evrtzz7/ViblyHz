@@ -9,7 +9,7 @@ import kotlinx.serialization.json.JsonArray
 /**
  * PlayerResponse with [com.viblyhz.innertube.models.YouTubeClient.WEB_REMIX] client
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerResponse")
+@Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerResponse")
 data class PlayerResponse(
     val responseContext: ResponseContext,
     val playabilityStatus: PlayabilityStatus,
@@ -27,7 +27,7 @@ data class PlayerResponse(
     val heartbeatParams: HeartbeatParams? = null,
 ) {
     /** How often YouTube's player reports back while a stream is live or waiting to start. */
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.HeartbeatParams")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.HeartbeatParams")
     data class HeartbeatParams(
         val intervalMilliseconds: String? = null,
     )
@@ -41,11 +41,11 @@ data class PlayerResponse(
      * the VM runs. This is a descriptor of *what* to attest, bound to one video and one client, and
      * reading it tells us whether YouTube asked this client to prove itself for this video at all.
      */
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Attestation")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Attestation")
     data class Attestation(
         val playerAttestationRenderer: PlayerAttestationRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerAttestationRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerAttestationRenderer")
         data class PlayerAttestationRenderer(
             val challenge: String? = null,
             /** Set by ANDROID_VR: the same challenge may be reused across requests. */
@@ -53,29 +53,29 @@ data class PlayerResponse(
         )
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Storyboards")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Storyboards")
     data class Storyboards(
         val playerStoryboardSpecRenderer: PlayerStoryboardSpecRenderer? = null,
         val playerLiveStoryboardSpecRenderer: PlayerLiveStoryboardSpecRenderer? = null,
     ) {
         /** A live stream's storyboard: `url#width#height#columns#rows`, its sheet number in `$M`. */
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerLiveStoryboardSpecRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerLiveStoryboardSpecRenderer")
         data class PlayerLiveStoryboardSpecRenderer(
             val spec: String? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerStoryboardSpecRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerStoryboardSpecRenderer")
         data class PlayerStoryboardSpecRenderer(
             val spec: String? = null,
             val recommendedLevel: Int? = null,
         )
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Microformat")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Microformat")
     data class Microformat(
         val playerMicroformatRenderer: PlayerMicroformatRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerMicroformatRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerMicroformatRenderer")
         data class PlayerMicroformatRenderer(
             val category: String? = null,
             val likeCount: String? = null,
@@ -87,7 +87,7 @@ data class PlayerResponse(
             val liveBroadcastDetails: LiveBroadcastDetails? = null,
         ) {
             /** A stream's real start and end, as ISO-8601 date-times with an offset. */
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveBroadcastDetails")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.LiveBroadcastDetails")
             data class LiveBroadcastDetails(
                 val isLiveNow: Boolean? = null,
                 val startTimestamp: String? = null,
@@ -96,11 +96,11 @@ data class PlayerResponse(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Captions")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Captions")
     data class Captions(
         val playerCaptionsTracklistRenderer: PlayerCaptionsTracklistRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerCaptionsTracklistRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerCaptionsTracklistRenderer")
         data class PlayerCaptionsTracklistRenderer(
             val captionTracks: List<CaptionTrack>? = null,
             val translationLanguages: List<TranslationLanguage>? = null,
@@ -108,7 +108,7 @@ data class PlayerResponse(
             val defaultAudioTrackIndex: Int? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.CaptionTrack")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.CaptionTrack")
         data class CaptionTrack(
             val baseUrl: String? = null,
             val name: Text? = null,
@@ -124,7 +124,7 @@ data class PlayerResponse(
          * Which caption tracks go with one audio track, as indices into [PlayerCaptionsTracklistRenderer.captionTracks],
          * and whether captions start on while it plays.
          */
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AudioTrack")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.AudioTrack")
         data class AudioTrack(
             val captionTrackIndices: List<Int>? = null,
             val defaultCaptionTrackIndex: Int? = null,
@@ -133,17 +133,17 @@ data class PlayerResponse(
             val captionsInitialState: String? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.TranslationLanguage")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.TranslationLanguage")
         data class TranslationLanguage(
             val languageCode: String? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Text")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.Text")
         data class Text(
             val simpleText: String? = null,
             val runs: List<Run>? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Run")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Run")
             data class Run(
                 val text: String? = null,
             )
@@ -152,7 +152,7 @@ data class PlayerResponse(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayabilityStatus")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayabilityStatus")
     data class PlayabilityStatus(
         val status: String,
         val reason: String?,
@@ -164,21 +164,21 @@ data class PlayerResponse(
         /** The error screen's second line, which says when the refusal is about the viewer's country. */
         val subreason: String? get() = errorScreen?.playerErrorMessageRenderer?.subreason?.text
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ErrorScreen")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ErrorScreen")
         data class ErrorScreen(
             val playerErrorMessageRenderer: PlayerErrorMessageRenderer? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerErrorMessageRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerErrorMessageRenderer")
             data class PlayerErrorMessageRenderer(
                 val subreason: Captions.Text? = null,
             )
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveStreamability")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.LiveStreamability")
         data class LiveStreamability(
             val liveStreamabilityRenderer: LiveStreamabilityRenderer? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveStreamabilityRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.LiveStreamabilityRenderer")
             data class LiveStreamabilityRenderer(
                 val videoId: String? = null,
                 val offlineSlate: OfflineSlate? = null,
@@ -187,11 +187,11 @@ data class PlayerResponse(
                 /** How long YouTube's player waits before asking again while the stream has not started. */
                 val pollDelayMs: String? = null,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.OfflineSlate")
+                @Serializable @SerialName("com.viblyhz.innertube.models.response.OfflineSlate")
                 data class OfflineSlate(
                     val liveStreamOfflineSlateRenderer: LiveStreamOfflineSlateRenderer? = null,
                 ) {
-                    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LiveStreamOfflineSlateRenderer")
+                    @Serializable @SerialName("com.viblyhz.innertube.models.response.LiveStreamOfflineSlateRenderer")
                     data class LiveStreamOfflineSlateRenderer(
                         val scheduledStartTime: String? = null,
                     )
@@ -200,19 +200,19 @@ data class PlayerResponse(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlayerConfig")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.PlayerConfig")
     data class PlayerConfig(
         val audioConfig: AudioConfig? = null,
         val mediaCommonConfig: MediaCommonConfig? = null,
         val livePlayerConfig: LivePlayerConfig? = null,
     ) {
         /** How far behind the newest segment a live stream starts playing. */
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LivePlayerConfig")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.LivePlayerConfig")
         data class LivePlayerConfig(
             val liveReadaheadSeconds: Double? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AudioConfig")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.AudioConfig")
         data class AudioConfig(
             val loudnessDb: Double?,
             val perceptualLoudnessDb: Double?,
@@ -221,7 +221,7 @@ data class PlayerResponse(
             val trackAbsoluteLoudnessLkfs: Double? = null,
             val loudnessNormalizationConfig: LoudnessNormalizationConfig? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.LoudnessNormalizationConfig")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.LoudnessNormalizationConfig")
             data class LoudnessNormalizationConfig(
                 val applyStatefulNormalization: Boolean? = null,
                 val preserveStatefulLoudnessTarget: Boolean? = null,
@@ -230,18 +230,18 @@ data class PlayerResponse(
             )
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.MediaCommonConfig")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.MediaCommonConfig")
         data class MediaCommonConfig(
             val mediaUstreamerRequestConfig: MediaUstreamerRequestConfig? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.MediaUstreamerRequestConfig")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.MediaUstreamerRequestConfig")
             data class MediaUstreamerRequestConfig(
                 val videoPlaybackUstreamerConfig: String? = null,
             )
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.StreamingData")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.StreamingData")
     data class StreamingData(
         val formats: List<Format>? = null,
         val adaptiveFormats: List<Format> = emptyList(),
@@ -250,7 +250,7 @@ data class PlayerResponse(
         val hlsManifestUrl: String? = null,
         val dashManifestUrl: String? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Format")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.Format")
         data class Format(
             val itag: Int,
             val url: String?,
@@ -325,7 +325,7 @@ data class PlayerResponse(
             private val audioContentTags: Map<String, String>
                 get() = xtags?.takeIf { it.isNotBlank() }?.let(AudioXTags::decode).orEmpty()
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AudioTrack")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.AudioTrack")
             data class AudioTrack(
                 val displayName: String?,
                 val id: String?,
@@ -333,7 +333,7 @@ data class PlayerResponse(
                 val audioIsDefault: Boolean? = null,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ColorInfo")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.ColorInfo")
             data class ColorInfo(
                 val transferCharacteristics: String? = null,
             ) {
@@ -344,7 +344,7 @@ data class PlayerResponse(
                             transferCharacteristics == "COLOR_TRANSFER_CHARACTERISTICS_ARIB_STD_B67"
             }
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Range")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Range")
             data class Range(
                 val start: String? = null,
                 val end: String? = null,
@@ -352,7 +352,7 @@ data class PlayerResponse(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.VideoDetails")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.VideoDetails")
     data class VideoDetails(
         val videoId: String,
         val title: String?,
@@ -374,7 +374,7 @@ data class PlayerResponse(
         val allowRatings: Boolean? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.PlaybackTracking")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.PlaybackTracking")
     data class PlaybackTracking(
         @SerialName("videostatsPlaybackUrl")
         val videostatsPlaybackUrl: VideostatsPlaybackUrl?,
@@ -383,19 +383,19 @@ data class PlayerResponse(
         @SerialName("atrUrl")
         val atrUrl: AtrUrl?,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.VideostatsPlaybackUrl")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.VideostatsPlaybackUrl")
         data class VideostatsPlaybackUrl(
             @SerialName("baseUrl")
             val baseUrl: String?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.VideostatsWatchtimeUrl")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.VideostatsWatchtimeUrl")
         data class VideostatsWatchtimeUrl(
             @SerialName("baseUrl")
             val baseUrl: String?,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AtrUrl")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.AtrUrl")
         data class AtrUrl(
             @SerialName("baseUrl")
             val baseUrl: String?,

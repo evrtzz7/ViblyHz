@@ -7,17 +7,17 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.ResponseContext")
+@Serializable @SerialName("com.viblyhz.innertube.models.ResponseContext")
 data class ResponseContext(
     val visitorData: String?,
     val serviceTrackingParams: List<ServiceTrackingParam>?,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.ServiceTrackingParam")
+    @Serializable @SerialName("com.viblyhz.innertube.models.ServiceTrackingParam")
     data class ServiceTrackingParam(
         val params: List<Param>,
         val service: String,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.Param")
+        @Serializable @SerialName("com.viblyhz.innertube.models.Param")
         data class Param(
             val key: String,
             val value: String,

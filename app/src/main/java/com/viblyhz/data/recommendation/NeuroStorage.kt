@@ -50,8 +50,8 @@ internal class NeuroStorage(
     companion object {
         private const val TAG = "FlowNeuroEngine"
         private const val BRAIN_FILENAME = "user_neuro_brain.json"
-        private const val BRAIN_DATASTORE_FILE = "flow_neuro_brain_v10.json"
-        private val PREVIOUS_DATASTORE_FILES = listOf("v9", "v8", "v7").map { "flow_neuro_brain_$it.json" }
+        private const val BRAIN_DATASTORE_FILE = "viblyhz_neuro_brain_v10.json"
+        private val PREVIOUS_DATASTORE_FILES = listOf("v9", "v8", "v7").map { "viblyhz_neuro_brain_$it.json" }
         private const val SCHEMA_VERSION = NeuroMaintenance.TARGET_SCHEMA_VERSION
         private const val PRE_MIGRATION_PREFIX = "neuro_brain_before_v"
 
@@ -74,7 +74,7 @@ internal class NeuroStorage(
 
     // ── Serializable models ──
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableVector")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableVector")
     data class SerializableVector(
         val topics: Map<String, Double> = emptyMap(),
         val duration: Double = 0.5,
@@ -83,19 +83,19 @@ internal class NeuroStorage(
         val isLive: Double = 0.0,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableFeedEntry")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableFeedEntry")
     data class SerializableFeedEntry(
         val lastShown: Long = 0L,
         val showCount: Int = 0,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableRejectionSignal")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableRejectionSignal")
     data class SerializableRejectionSignal(
         val count: Int = 0,
         val lastRejectedAt: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableTopicEvidence")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableTopicEvidence")
     data class SerializableTopicEvidence(
         val positiveSignals: Int = 0,
         val watchSignals: Int = 0,
@@ -107,7 +107,7 @@ internal class NeuroStorage(
         val lastSeenAt: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableBrain")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableBrain")
     data class SerializableBrain(
         val schemaVersion: Int = SCHEMA_VERSION,
         val timeVectors: Map<String, SerializableVector> = emptyMap(),
@@ -154,7 +154,7 @@ internal class NeuroStorage(
         val keyLanguage: String? = null,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableRememberedUpload")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableRememberedUpload")
     data class SerializableRememberedUpload(
         val videoId: String = "",
         val title: String = "",
@@ -165,7 +165,7 @@ internal class NeuroStorage(
         val viewCount: Long = 0L,
     )
 
-    @Serializable @SerialName("io.github.aedev.flow.data.recommendation.SerializableChannelMemoryEntry")
+    @Serializable @SerialName("com.viblyhz.data.recommendation.SerializableChannelMemoryEntry")
     data class SerializableChannelMemoryEntry(
         val name: String = "",
         val lastFetchedAt: Long = 0L,

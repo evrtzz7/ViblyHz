@@ -2657,7 +2657,7 @@
     <string name="linked_where_webdav_body">नेक्स्टक्लाउड या कोई अन्य WebDAV सर्वर। फ़ोल्डर का पता, उपयोगकर्ता नाम और पासवर्ड चाहिए</string>
     <string name="linked_webdav_body">केवल ViblyHz के लिए एक खाली फ़ोल्डर का उपयोग करें। लॉगिन केवल इस डिवाइस के सुरक्षित भंडारण में रखा जाता है, और आपके द्वारा लिंक किए गए डिवाइस को सौंप दिया जाता है।</string>
     <string name="linked_webdav_url">फ़ोल्डर का पता</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">उपयोगकर्ता नाम</string>
     <string name="linked_webdav_password">पासवर्ड</string>
     <string name="linked_webdav_password_hint">यदि आपका सर्वर एक ऐप पासवर्ड प्रदान करता है</string>

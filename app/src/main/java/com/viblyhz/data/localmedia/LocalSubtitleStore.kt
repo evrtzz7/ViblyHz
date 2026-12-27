@@ -15,14 +15,14 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /** A subtitle file someone picked for a video: its document Uri and the name it had. */
-@Serializable @SerialName("io.github.aedev.flow.data.localmedia.PickedSubtitle")
+@Serializable @SerialName("com.viblyhz.data.localmedia.PickedSubtitle")
 data class PickedSubtitle(
     val uri: String,
     val name: String,
 )
 
 /** What is remembered for one video: the subtitle files picked for it and its caption timing. */
-@Serializable @SerialName("io.github.aedev.flow.data.localmedia.VideoSubtitleState")
+@Serializable @SerialName("com.viblyhz.data.localmedia.VideoSubtitleState")
 data class VideoSubtitleState(
     val picks: List<PickedSubtitle> = emptyList(),
     val offsetMs: Long = 0L,

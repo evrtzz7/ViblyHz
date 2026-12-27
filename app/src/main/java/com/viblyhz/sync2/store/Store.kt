@@ -125,14 +125,14 @@ sealed interface Appended {
 }
 
 /** A device asking to join with the admin token, by the name it gave. */
-@Serializable @SerialName("io.github.aedev.flow.sync2.store.JoinRequest")
+@Serializable @SerialName("com.viblyhz.sync2.store.JoinRequest")
 data class JoinRequest(
     val id: String,
     val name: String,
     val expires: Long,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.store.ChangedObject")
+@Serializable @SerialName("com.viblyhz.sync2.store.ChangedObject")
 data class ChangedObject(
     val path: String,
     val size: Long,

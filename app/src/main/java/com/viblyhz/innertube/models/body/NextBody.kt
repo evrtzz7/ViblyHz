@@ -5,7 +5,7 @@ import com.viblyhz.innertube.models.Context
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonObject
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.body.NextBody")
+@Serializable @SerialName("com.viblyhz.innertube.models.body.NextBody")
 data class NextBody(
     val context: Context,
     val videoId: String?,

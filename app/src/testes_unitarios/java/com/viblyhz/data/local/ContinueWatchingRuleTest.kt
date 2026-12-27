@@ -99,7 +99,7 @@ class ContinueWatchingRuleTest {
 
     @Test
     fun `both History list queries carry the clause the mirror reads`() {
-        val dao = File("src/main/java/io/github/aedev/flow/data/local/dao/WatchHistoryDao.kt").readText()
+        val dao = File("src/main/java/com/viblyhz/data/local/dao/WatchHistoryDao.kt").readText()
         val clause =
             """
             AND (NOT :unfinished OR (isShort = 0 AND duration > 0 AND position * 100 >= duration * :startedPercent

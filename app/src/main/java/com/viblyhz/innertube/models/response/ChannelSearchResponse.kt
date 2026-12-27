@@ -8,7 +8,7 @@ import kotlinx.serialization.Serializable
  * Response model for YouTube.com WEB channel-scoped search using the /browse endpoint
  * (browseId = channelId, params = "EgZzZWFyY2g=").
  */
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ChannelSearchResponse")
+@Serializable @SerialName("com.viblyhz.innertube.models.response.ChannelSearchResponse")
 data class ChannelSearchResponse(
     @SerialName("contents")
     val contents: Contents? = null,
@@ -19,7 +19,7 @@ data class ChannelSearchResponse(
 ) {
     // ── Shared item types ────────────────────────────────────────────────────
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.VideoRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.VideoRenderer")
     data class VideoRenderer(
         @SerialName("videoId")
         val videoId: String? = null,
@@ -40,31 +40,31 @@ data class ChannelSearchResponse(
         @SerialName("avatarStackViewModel")
         val avatarStackViewModel: AvatarStackViewModel? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ThumbnailContainer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ThumbnailContainer")
         data class ThumbnailContainer(
             @SerialName("thumbnails")
             val thumbnails: List<Thumbnail>? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Runs")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.Runs")
         data class Runs(
             @SerialName("runs")
             val runs: List<Run>? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Run")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Run")
             data class Run(
                 @SerialName("text")
                 val text: String? = null,
             )
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.SimpleText")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.SimpleText")
         data class SimpleText(
             @SerialName("simpleText")
             val simpleText: String? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ChannelThumbnailSupportedRenderers")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ChannelThumbnailSupportedRenderers")
         data class ChannelThumbnailSupportedRenderers(
             @SerialName("channelThumbnailWithLinkRenderer")
             val channelThumbnailWithLinkRenderer: ChannelThumbnailWithLinkRenderer? = null,
@@ -72,44 +72,44 @@ data class ChannelSearchResponse(
             val avatarStackViewModel: AvatarStackViewModel? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ChannelThumbnailWithLinkRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ChannelThumbnailWithLinkRenderer")
         data class ChannelThumbnailWithLinkRenderer(
             @SerialName("thumbnail")
             val thumbnail: ThumbnailContainer? = null,
             @SerialName("avatarStack")
             val avatarStack: AvatarStack? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AvatarStack")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.AvatarStack")
             data class AvatarStack(
                 @SerialName("avatarStackViewModel")
                 val avatarStackViewModel: AvatarStackViewModel? = null,
             )
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AvatarStackViewModel")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.AvatarStackViewModel")
         data class AvatarStackViewModel(
             @SerialName("avatars")
             val avatars: List<Avatar>? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Avatar")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Avatar")
             data class Avatar(
                 @SerialName("avatarViewModel")
                 val avatarViewModel: AvatarViewModel? = null,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AvatarViewModel")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.AvatarViewModel")
             data class AvatarViewModel(
                 @SerialName("image")
                 val image: Image? = null,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Image")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Image")
             data class Image(
                 @SerialName("sources")
                 val sources: List<Source>? = null,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Source")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Source")
             data class Source(
                 @SerialName("url")
                 val url: String? = null,
@@ -121,7 +121,7 @@ data class ChannelSearchResponse(
         }
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Item")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Item")
     data class Item(
         @SerialName("videoRenderer")
         val videoRenderer: VideoRenderer? = null,
@@ -129,30 +129,30 @@ data class ChannelSearchResponse(
 
     // ── Section item types (sectionListRenderer path) ───────────────────────
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.SectionContent")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.SectionContent")
     data class SectionContent(
         @SerialName("itemSectionRenderer")
         val itemSectionRenderer: ItemSectionRenderer? = null,
         @SerialName("continuationItemRenderer")
         val continuationItemRenderer: ContinuationItemRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ItemSectionRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ItemSectionRenderer")
         data class ItemSectionRenderer(
             @SerialName("contents")
             val contents: List<Item>? = null,
         )
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ContinuationItemRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.ContinuationItemRenderer")
         data class ContinuationItemRenderer(
             @SerialName("continuationEndpoint")
             val continuationEndpoint: ContinuationEndpoint? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ContinuationEndpoint")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.ContinuationEndpoint")
             data class ContinuationEndpoint(
                 @SerialName("continuationCommand")
                 val continuationCommand: ContinuationCommand? = null,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ContinuationCommand")
+                @Serializable @SerialName("com.viblyhz.innertube.models.response.ContinuationCommand")
                 data class ContinuationCommand(
                     @SerialName("token")
                     val token: String? = null,
@@ -163,7 +163,7 @@ data class ChannelSearchResponse(
 
     // ── Rich grid item types (richGridRenderer path) ─────────────────────────
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.RichItem")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.RichItem")
     data class RichItem(
         @SerialName("richItemRenderer")
         val richItemRenderer: RichItemRenderer? = null,
@@ -172,12 +172,12 @@ data class ChannelSearchResponse(
         @SerialName("itemSectionRenderer")
         val itemSectionRenderer: SectionContent.ItemSectionRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.RichItemRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.RichItemRenderer")
         data class RichItemRenderer(
             @SerialName("content")
             val content: RichItemContent? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.RichItemContent")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.RichItemContent")
             data class RichItemContent(
                 @SerialName("videoRenderer")
                 val videoRenderer: VideoRenderer? = null,
@@ -187,24 +187,24 @@ data class ChannelSearchResponse(
 
     // ── Initial-load structure ───────────────────────────────────────────────
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Contents")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.Contents")
     data class Contents(
         @SerialName("twoColumnBrowseResultsRenderer")
         val twoColumnBrowseResultsRenderer: TwoColumnBrowseResultsRenderer? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.TwoColumnBrowseResultsRenderer")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.TwoColumnBrowseResultsRenderer")
         data class TwoColumnBrowseResultsRenderer(
             @SerialName("tabs")
             val tabs: List<Tab>? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Tab")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Tab")
             data class Tab(
                 @SerialName("tabRenderer")
                 val tabRenderer: TabRenderer? = null,
                 @SerialName("expandableTabRenderer")
                 val expandableTabRenderer: TabRenderer? = null,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.TabRenderer")
+                @Serializable @SerialName("com.viblyhz.innertube.models.response.TabRenderer")
                 data class TabRenderer(
                     @SerialName("selected")
                     val selected: Boolean? = null,
@@ -213,17 +213,17 @@ data class ChannelSearchResponse(
                     @SerialName("endpoint")
                     val endpoint: TabEndpoint? = null,
                 ) {
-                    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.TabEndpoint")
+                    @Serializable @SerialName("com.viblyhz.innertube.models.response.TabEndpoint")
                     data class TabEndpoint(
                         @SerialName("commandMetadata")
                         val commandMetadata: CommandMetadata? = null,
                     ) {
-                        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.CommandMetadata")
+                        @Serializable @SerialName("com.viblyhz.innertube.models.response.CommandMetadata")
                         data class CommandMetadata(
                             @SerialName("webCommandMetadata")
                             val webCommandMetadata: WebCommandMetadata? = null,
                         ) {
-                            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.WebCommandMetadata")
+                            @Serializable @SerialName("com.viblyhz.innertube.models.response.WebCommandMetadata")
                             data class WebCommandMetadata(
                                 @SerialName("url")
                                 val url: String? = null,
@@ -231,20 +231,20 @@ data class ChannelSearchResponse(
                         }
                     }
 
-                    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Content")
+                    @Serializable @SerialName("com.viblyhz.innertube.models.response.Content")
                     data class Content(
                         @SerialName("sectionListRenderer")
                         val sectionListRenderer: SectionListRenderer? = null,
                         @SerialName("richGridRenderer")
                         val richGridRenderer: RichGridRenderer? = null,
                     ) {
-                        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.SectionListRenderer")
+                        @Serializable @SerialName("com.viblyhz.innertube.models.response.SectionListRenderer")
                         data class SectionListRenderer(
                             @SerialName("contents")
                             val contents: List<SectionContent>? = null,
                         )
 
-                        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.RichGridRenderer")
+                        @Serializable @SerialName("com.viblyhz.innertube.models.response.RichGridRenderer")
                         data class RichGridRenderer(
                             @SerialName("contents")
                             val contents: List<RichItem>? = null,
@@ -257,26 +257,26 @@ data class ChannelSearchResponse(
 
     // ── Continuation structure ───────────────────────────────────────────────
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.ContinuationContents")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.ContinuationContents")
     data class ContinuationContents(
         @SerialName("sectionListContinuation")
         val sectionListContinuation: SectionListContinuation? = null,
         @SerialName("richGridContinuation")
         val richGridContinuation: RichGridContinuation? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.SectionListContinuation")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.SectionListContinuation")
         data class SectionListContinuation(
             @SerialName("contents")
             val contents: List<SectionContent>? = null,
             @SerialName("continuations")
             val continuations: List<Continuation>? = null,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.Continuation")
+            @Serializable @SerialName("com.viblyhz.innertube.models.response.Continuation")
             data class Continuation(
                 @SerialName("nextContinuationData")
                 val nextContinuationData: NextContinuationData? = null,
             ) {
-                @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.NextContinuationData")
+                @Serializable @SerialName("com.viblyhz.innertube.models.response.NextContinuationData")
                 data class NextContinuationData(
                     @SerialName("continuation")
                     val continuation: String? = null,
@@ -284,19 +284,19 @@ data class ChannelSearchResponse(
             }
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.RichGridContinuation")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.RichGridContinuation")
         data class RichGridContinuation(
             @SerialName("contents")
             val contents: List<RichItem>? = null,
         )
     }
 
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.OnResponseReceivedAction")
+    @Serializable @SerialName("com.viblyhz.innertube.models.response.OnResponseReceivedAction")
     data class OnResponseReceivedAction(
         @SerialName("appendContinuationItemsAction")
         val appendContinuationItemsAction: AppendContinuationItemsAction? = null,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.response.AppendContinuationItemsAction")
+        @Serializable @SerialName("com.viblyhz.innertube.models.response.AppendContinuationItemsAction")
         data class AppendContinuationItemsAction(
             @SerialName("continuationItems")
             val continuationItems: List<RichItem>? = null,

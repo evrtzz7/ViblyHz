@@ -2599,7 +2599,7 @@
     <string name="linked_where_webdav_body">Nextcloud või mõni muu WebDAV-server. Vajab kausta aadressi, kasutajanime ja salasõna</string>
     <string name="linked_webdav_body">Kasutage tühja kausta ainult ViblyHz jaoks. Sisselogimist hoitakse ainult selle seadme turvalises salvestusruumis ja see antakse seadmetele, mille linkite.</string>
     <string name="linked_webdav_url">Kausta aadress</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Kasutajanimi</string>
     <string name="linked_webdav_password">Salasõna</string>
     <string name="linked_webdav_password_hint">Rakenduse salasõna, kui sinu server seda pakub</string>

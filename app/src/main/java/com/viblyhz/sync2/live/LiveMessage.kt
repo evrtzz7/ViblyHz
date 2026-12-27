@@ -6,7 +6,7 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
 /** A live message's content (spec/live.md, Live messages). */
-@Serializable @SerialName("io.github.aedev.flow.sync2.live.LiveMessage")
+@Serializable @SerialName("com.viblyhz.sync2.live.LiveMessage")
 sealed interface LiveMessage {
     /** The sender is online, what it accepts (`play`, `remote`), and which icon shows it. */
     @Serializable

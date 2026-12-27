@@ -3,7 +3,7 @@ package com.viblyhz.data.audio.eq
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqFilterType")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqFilterType")
 enum class EqFilterType(
     val apoCode: String,
 ) {
@@ -18,7 +18,7 @@ enum class EqFilterType(
         get() = this == PEAK || this == LOW_SHELF || this == HIGH_SHELF
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqBand")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqBand")
 data class EqBand(
     val frequency: Double,
     val gain: Double = 0.0,
@@ -27,19 +27,19 @@ data class EqBand(
     val enabled: Boolean = true,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqCurve")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqCurve")
 data class EqCurve(
     val preamp: Double = 0.0,
     val bands: List<EqBand> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqMode")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqMode")
 enum class EqMode {
     PARAMETRIC,
     GRAPHIC,
 }
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqPreset")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqPreset")
 data class EqPreset(
     val id: String,
     val name: String,
@@ -49,7 +49,7 @@ data class EqPreset(
 )
 
 /** How strongly stereo is widened. Stored by name. */
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqSpatialSound")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqSpatialSound")
 enum class EqSpatialSound {
     OFF,
     LOW,
@@ -58,13 +58,13 @@ enum class EqSpatialSound {
 }
 
 /** The curve a mode is playing, and the preset it started from; null once that preset is gone. */
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqWorkingCopy")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqWorkingCopy")
 data class EqWorkingCopy(
     val presetId: String?,
     val curve: EqCurve,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.audio.eq.EqState")
+@Serializable @SerialName("com.viblyhz.data.audio.eq.EqState")
 data class EqState(
     val version: Int = CURRENT_VERSION,
     val enabled: Boolean = true,

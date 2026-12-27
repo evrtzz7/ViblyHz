@@ -3,7 +3,7 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.PlaylistPanelVideoRenderer")
+@Serializable @SerialName("com.viblyhz.innertube.models.PlaylistPanelVideoRenderer")
 data class PlaylistPanelVideoRenderer(
     val title: Runs?,
     val lengthText: Runs?,

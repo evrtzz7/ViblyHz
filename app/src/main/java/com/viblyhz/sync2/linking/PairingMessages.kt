@@ -15,14 +15,14 @@ internal fun <T> canonical(
     value: T,
 ): String = SyncSerialization.canonicalJson(pairingJson.encodeToJsonElement(serializer, value))
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.StoreLocation")
+@Serializable @SerialName("com.viblyhz.sync2.linking.StoreLocation")
 data class StoreLocation(
     val k: String,
     val u: String? = null,
 )
 
 /** What the QR code carries: no long-term secret, only a one-time token and an ephemeral key. */
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.QrCode")
+@Serializable @SerialName("com.viblyhz.sync2.linking.QrCode")
 data class QrCode(
     val v: Int,
     val t: String,
@@ -33,14 +33,14 @@ data class QrCode(
     val l: List<LanEndpoint>? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.DeviceMeta")
+@Serializable @SerialName("com.viblyhz.sync2.linking.DeviceMeta")
 data class DeviceMeta(
     val app: String,
     val name: String,
     val platform: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.WelcomeStore")
+@Serializable @SerialName("com.viblyhz.sync2.linking.WelcomeStore")
 data class WelcomeStore(
     val k: String,
     val u: String? = null,
@@ -50,7 +50,7 @@ data class WelcomeStore(
     val w: String? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.sync2.linking.Message")
+@Serializable @SerialName("com.viblyhz.sync2.linking.Message")
 internal sealed interface Message {
     @Serializable
     @SerialName("join")

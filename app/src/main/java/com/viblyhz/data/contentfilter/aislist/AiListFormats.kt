@@ -17,14 +17,14 @@ internal val aiListJson =
         explicitNulls = false
     }
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListEnvelopeJson")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListEnvelopeJson")
 internal data class AiListEnvelopeJson(
     @SerialName("key_id") val keyId: String? = null,
     val payload: String? = null,
     val sig: String? = null,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListManifest")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListManifest")
 internal data class AiListManifest(
     val schema: Int,
     val list: String,
@@ -34,26 +34,26 @@ internal data class AiListManifest(
     @SerialName("max_delta_chain") val maxDeltaChain: Int = 0,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListFileRef")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListFileRef")
 internal data class AiListFileRef(
     val path: String,
     val sha256: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListDeltaRef")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListDeltaRef")
 internal data class AiListDeltaRef(
     val to: Long,
     val path: String,
     val sha256: String,
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListEntries")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListEntries")
 internal data class AiListEntries(
     val handles: List<String> = emptyList(),
     val ids: List<String> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListSnapshotFile")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListSnapshotFile")
 internal data class AiListSnapshotFile(
     val list: String,
     val version: Long,
@@ -61,19 +61,19 @@ internal data class AiListSnapshotFile(
     val warn: AiListEntries = AiListEntries(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListChanges")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListChanges")
 internal data class AiListChanges(
     val add: List<String> = emptyList(),
     val remove: List<String> = emptyList(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListDeltaSide")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListDeltaSide")
 internal data class AiListDeltaSide(
     val handles: AiListChanges = AiListChanges(),
     val ids: AiListChanges = AiListChanges(),
 )
 
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.AiListDeltaFile")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.AiListDeltaFile")
 internal data class AiListDeltaFile(
     val list: String,
     val from: Long,
@@ -83,7 +83,7 @@ internal data class AiListDeltaFile(
 )
 
 /** What the device keeps: the last good list, its manifest ETag, and when it was taken. */
-@Serializable @SerialName("io.github.aedev.flow.data.contentfilter.aislist.StoredAiList")
+@Serializable @SerialName("com.viblyhz.data.contentfilter.aislist.StoredAiList")
 internal data class StoredAiList(
     val version: Long,
     val etag: String? = null,

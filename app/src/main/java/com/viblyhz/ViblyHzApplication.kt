@@ -153,7 +153,7 @@ class ViblyHzApplication :
     override fun newImageLoader(context: PlatformContext): ImageLoader = imageLoader
 
     companion object {
-        private const val TAG = "FlowApplication"
+        private const val TAG = "ViblyHzApplication"
         lateinit var appContext: Context
             private set
     }
@@ -334,13 +334,13 @@ class ViblyHzApplication :
 
     override fun onLowMemory() {
         super.onLowMemory()
-        ViblyHzCrashHandler.recordPhase("memory", "FlowApplication.onLowMemory")
+        ViblyHzCrashHandler.recordPhase("memory", "ViblyHzApplication.onLowMemory")
         releaseVolatileMemory()
     }
 
     override fun onTrimMemory(level: Int) {
         super.onTrimMemory(level)
-        ViblyHzCrashHandler.recordPhase("memory", "FlowApplication.onTrimMemory level=$level")
+        ViblyHzCrashHandler.recordPhase("memory", "ViblyHzApplication.onTrimMemory level=$level")
         if (AppMemoryTrim.releasesRefetchableCaches(level)) {
             releaseRefetchableCaches()
         }

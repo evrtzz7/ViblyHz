@@ -3,36 +3,36 @@ package com.viblyhz.innertube.models
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Serializable @SerialName("io.github.aedev.flow.innertube.models.Menu")
+@Serializable @SerialName("com.viblyhz.innertube.models.Menu")
 data class Menu(
     val menuRenderer: MenuRenderer,
 ) {
-    @Serializable @SerialName("io.github.aedev.flow.innertube.models.MenuRenderer")
+    @Serializable @SerialName("com.viblyhz.innertube.models.MenuRenderer")
     data class MenuRenderer(
         val items: List<Item>?,
         val topLevelButtons: List<TopLevelButton>?,
     ) {
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.Item")
+        @Serializable @SerialName("com.viblyhz.innertube.models.Item")
         data class Item(
             val menuNavigationItemRenderer: MenuNavigationItemRenderer?,
             val menuServiceItemRenderer: MenuServiceItemRenderer?,
             val toggleMenuServiceItemRenderer: ToggleMenuServiceRenderer?,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.MenuNavigationItemRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.MenuNavigationItemRenderer")
             data class MenuNavigationItemRenderer(
                 val text: Runs,
                 val icon: Icon,
                 val navigationEndpoint: NavigationEndpoint,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.MenuServiceItemRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.MenuServiceItemRenderer")
             data class MenuServiceItemRenderer(
                 val text: Runs,
                 val icon: Icon,
                 val serviceEndpoint: NavigationEndpoint,
             )
 
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.ToggleMenuServiceRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.ToggleMenuServiceRenderer")
             data class ToggleMenuServiceRenderer(
                 val defaultIcon: Icon,
                 val defaultServiceEndpoint: DefaultServiceEndpoint,
@@ -40,11 +40,11 @@ data class Menu(
             )
         }
 
-        @Serializable @SerialName("io.github.aedev.flow.innertube.models.TopLevelButton")
+        @Serializable @SerialName("com.viblyhz.innertube.models.TopLevelButton")
         data class TopLevelButton(
             val buttonRenderer: ButtonRenderer?,
         ) {
-            @Serializable @SerialName("io.github.aedev.flow.innertube.models.ButtonRenderer")
+            @Serializable @SerialName("com.viblyhz.innertube.models.ButtonRenderer")
             data class ButtonRenderer(
                 val icon: Icon,
                 val navigationEndpoint: NavigationEndpoint,

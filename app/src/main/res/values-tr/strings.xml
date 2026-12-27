@@ -4374,7 +4374,7 @@
     <string name="linked_where_webdav_body">Nextcloud veya başka bir WebDAV sunucusu. Klasörün adresi, kullanıcı adı ve parolası gerekir</string>
     <string name="linked_webdav_body">Yalnızca ViblyHz için boş bir klasör kullanın. Giriş bilgileri yalnızca bu cihazın güvenli deposunda tutulur ve bağladığın cihazlara aktarılır.</string>
     <string name="linked_webdav_url">Klasör adresi</string>
-    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
+    <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/viblyhz-sync/</string>
     <string name="linked_webdav_user">Kullanıcı adı</string>
     <string name="linked_webdav_password">Parola</string>
     <string name="linked_webdav_password_hint">Sunucun sunuyorsa bir uygulama parolası</string>

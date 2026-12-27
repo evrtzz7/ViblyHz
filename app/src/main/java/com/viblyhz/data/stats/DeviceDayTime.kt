@@ -10,7 +10,7 @@ import java.time.LocalDate
  * (spec/protocol.md, `watch_time`). [ledger] names the device's recap ledger, not the device: it
  * travels in backups, so a device that links again doesn't count its days twice (#2675).
  */
-@Serializable @SerialName("io.github.aedev.flow.data.stats.DeviceDayTime")
+@Serializable @SerialName("com.viblyhz.data.stats.DeviceDayTime")
 data class DeviceDayTime(
     val ledger: String,
     val date: String,
