@@ -1,22 +1,23 @@
-# Código de Conduta
+# Código de Conduta — ViblyHz
 
 ## Nosso compromisso
 
-No **ViblyHz**, buscamos manter um ambiente respeitoso, colaborativo e acolhedor para todas as pessoas que usam o aplicativo, reportam problemas, sugerem melhorias ou enviam código.
+Queremos manter o ViblyHz um espaço respeitoso, direto e colaborativo para quem usa, testa ou contribui com o projeto.
 
 ## Comportamentos esperados
 
-- Tratar outras pessoas com respeito e objetividade, mesmo em desacordo técnico.
-- Escrever críticas focadas no código ou no comportamento do aplicativo, nunca em ataques pessoais.
-- Compartilhar informações úteis ao abrir issues (modelo do aparelho, versão do Android, passos para reproduzir e logs quando possível).
-- Respeitar licenças de código aberto e dar crédito adequado ao reutilizar bibliotecas de terceiros.
+- Respeitar opiniões e níveis diferentes de experiência técnica.
+- Focar críticas no código, na funcionalidade ou na documentação, nunca na pessoa.
+- Enviar relatos objetivos, com dados reproduzíveis sempre que possível.
+- Avisar com transparência quando uma mudança for experimental ou limitar a compatibilidade.
 
 ## Comportamentos inaceitáveis
 
-- Ofensas, assédio, intimidação, discriminação ou discurso de ódio.
-- Publicação de dados privados de terceiros (e-mails, tokens, cookies, senhas ou chaves de assinatura).
-- Spam, autopromoção sem relação com o projeto ou links maliciosos.
+- Assédio, insultos, discriminação ou ataques pessoais.
+- Publicação de informações privadas, tokens ou dados de terceiros.
+- Spam, autopromoção fora de contexto ou envio deliberado de código malicioso.
+- Divulgação pública irresponsável de falhas de segurança antes da correção.
 
-## Como reportar
+## Aplicação
 
-Se presenciar algum comportamento inadequado em issues ou pull requests do repositório `evrtzz7/ViblyHz`, abra uma issue marcada como `conduta` ou use o canal privado de segurança do GitHub (**Security > Report a vulnerability**).
+Issues, comentários ou Pull Requests que violem este código podem ser editados, fechados ou ter a participação restringida pelos mantenedores do repositório `evrtzz7/ViblyHz`.

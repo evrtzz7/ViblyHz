@@ -1,29 +1,28 @@
-# Como contribuir com o ViblyHz
+# Guia de Contribuição — ViblyHz
 
-Obrigado pelo interesse em melhorar o **ViblyHz**. Qualquer ajuda com correções, desempenho, traduções e organização é bem-vinda.
+Obrigado pelo interesse em contribuir com o ViblyHz.
 
-## Como enviar uma contribuição
+## Como contribuir
 
 1. Faça um fork do repositório `evrtzz7/ViblyHz`.
-2. Crie uma branch descritiva a partir da `main`:
-   ```bash
-   git checkout -b fix/descricao-curta
-   ```
-3. Faça suas alterações mantendo o código limpo em Kotlin e Jetpack Compose.
-4. Confirme que o projeto compila no Android Studio ou no workflow do GitHub Actions.
-5. Envie um Pull Request explicando o problema resolvido, o que foi alterado e, se mudar a interface, inclua capturas de tela.
+2. Crie uma branch descritiva a partir de `main` (ex.: `fix/player` ou `feat/configuracoes`).
+3. Faça alterações pequenas, diretas e testáveis.
+4. Abra um Pull Request explicando o que mudou, por que mudou e como você testou no aparelho.
 
-## Diretrizes do projeto
+## Padrões do projeto
 
-- Mantenha a interface fluida, leve e em português (PT-BR).
-- Não altere segredos de assinatura (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`) nem remova o `versionCode` crescente no `app/build.gradle.kts`.
-- Nunca inclua senhas, cookies pessoais, arquivos `.keystore` ou tokens no commit.
-- Mantenha o código compatível com a licença **GPL-3.0**.
+- **Linguagem e UI:** Kotlin com Jetpack Compose, seguindo a paleta roxa/obsidiana (`#9D6BFF`, `#C0A2FF`, `#0A0A0D`, `#14131E`, `#2D293D`, `#F5F5FA`) e os ícones `VH`.
+- **Versionamento:** mantenha o `versionName` atual (`"0.0.1"`) e incremente sempre o `versionCode` em `app/build.gradle.kts` para permitir atualização por cima sem desinstalar.
+- **Build e assinatura:** nunca commite arquivos `.jks`, `.keystore`, senhas ou tokens. O workflow `.github/workflows/build.yml` usa os 4 secrets fixos (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`) e não deve voltar para assinatura `debug`.
+- **Segurança:** não inclua tokens, chaves privadas ou dados pessoais no código-fonte nem nos logs.
 
-## Reportando bugs
+## Licença das contribuições
 
-Ao abrir uma issue de bug, informe:
+Este repositório disponibiliza os arquivos `LICENSE` (GNU GPL v3.0) e `LICENSE-MIT` (MIT). Ao enviar um Pull Request, você concorda que sua contribuição pode ser distribuída sob os mesmos termos de licenciamento do projeto.
 
-- Modelo do celular e versão do Android.
-- O que você estava fazendo antes do erro acontecer.
-- Mensagem de erro, captura de tela ou log do GitHub Actions (quando for falha de compilação).
+## Relato de bugs
+
+Ao abrir uma Issue de bug, informe:
+- Versão do ViblyHz (`versionName` e `versionCode`).
+- Modelo do aparelho e versão do Android.
+- Passos para reproduzir e captura de tela ou log (sem dados pessoais ou tokens), se houver.
