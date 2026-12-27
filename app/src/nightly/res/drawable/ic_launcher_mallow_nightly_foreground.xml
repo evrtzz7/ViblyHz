@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="@drawable/ic_launcher_mallow_foreground" />
-    <item android:drawable="@drawable/ic_launcher_nightly_badge" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFE6F2" android:pathData="M0,0H108V108H0Z" />
+    <group
+        android:scaleX="2.65"
+        android:scaleY="3.2"
+        android:translateX="22.2"
+        android:translateY="18.2">
+        <path
+            android:fillColor="#FFEEC4DC"
+            android:pathData="M4.3 7.5H6.6L8.2 13.5L9.8 7.5H12.0L9.4 16.5H7.0Z M12.9 7.5H15.0V11.0H17.6V7.5H19.7V16.5H17.6V12.9H15.0V16.5H12.9Z" />
+    </group>
+    <group
+        android:scaleX="2.65"
+        android:scaleY="3.2"
+        android:translateX="22.2"
+        android:translateY="15.6">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFF4B6D6"
+            android:strokeWidth="0.5"
+            android:strokeLineJoin="round"
+            android:pathData="M4.3 7.5H6.6L8.2 13.5L9.8 7.5H12.0L9.4 16.5H7.0Z M12.9 7.5H15.0V11.0H17.6V7.5H19.7V16.5H17.6V12.9H15.0V16.5H12.9Z" />
+    </group>
+</vector>
