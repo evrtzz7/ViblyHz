@@ -13,5 +13,5 @@
     <!-- White F foreground -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M10 7L18 7L17.2 9.5H12.8L12.2 11.5H16L15.2 14H11.5L10.5 17H7.5L10 7Z" />
+        android:pathData="M4.3 7.5H6.6L8.2 13.5L9.8 7.5H12.0L9.4 16.5H7.0Z M12.9 7.5H15.0V11.0H17.6V7.5H19.7V16.5H17.6V12.9H15.0V16.5H12.9Z" />
 </vector>
