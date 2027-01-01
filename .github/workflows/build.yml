@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Validar secrets da keystore fixa
         env:
@@ -37,13 +37,13 @@ jobs:
           done
 
       - name: Setup JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           java-version: '21'
           distribution: 'temurin'
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Restaurar keystore fixa
         env:
@@ -65,7 +65,7 @@ jobs:
           ./gradlew :app:assembleFossRelease --no-daemon --stacktrace
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ViblyHz-release-apk
           path: app/build/outputs/apk/foss/release/*.apk
